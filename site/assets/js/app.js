@@ -10,7 +10,7 @@ const BASE = params.get("data") || "data/";
 const $ = (s, r = document) => r.querySelector(s);
 const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
-const FILES = ["summary", "acs", "geography", "pep", "laus", "qcew", "usaspending", "irs", "ssa", "cameras", "colleges", "municipalities", "broadcast", "projects", "roads", "legislators", "elections", "fec", "votes", "integrity", "notes", "manifest"];
+const FILES = ["summary", "acs", "geography", "pep", "laus", "qcew", "usaspending", "irs", "ssa", "cameras", "colleges", "municipalities", "roomtax", "broadcast", "projects", "roads", "legislators", "elections", "fec", "votes", "integrity", "notes", "manifest"];
 const state = { data: {}, counties: [], byFips: new Map(), topo: null, step: "outline" };
 
 async function load() {
@@ -554,6 +554,30 @@ function roadsSection() {
   $("#roads-source").innerHTML = sourceLine(["wisdot-six-year"], `${F.esc(r.note)} ${r.shared} of these projects also touch another district${r.neighboring_county ? `, including ${r.neighboring_county} listed under a neighboring county` : ""}${r.region_wide ? `, and ${r.region_wide} cover a whole WisDOT region` : ""}.${r.unpriced ? ` ${r.unpriced} have no cost range and are left out of the sums.` : ""} WisDOT last refreshed the list on ${F.longDate(r.as_of)}.`);
 }
 
+// ---------------------------------------------------------------- room (lodging) tax rates
+function roomtaxSection() {
+  const r = state.data.roomtax, box = $("#roomtax");
+  if (!box || !r?.municipalities?.length) return;
+  box.hidden = false;
+  const pc = (v) => `${+v}%`;
+  const s = r.rate_summary;
+  $("#roomtax-lede").innerHTML = `<strong>${F.int(r.count)}</strong> of the district's ${F.int(r.district_municipalities)} cities, villages, and towns reported a room tax on hotel and other short-term stays for ${r.report_year}. The most common rate is <strong>${pc(s.most_common)}</strong> (${F.int(s.most_common_count)} places), and rates run from ${pc(s.min)} to ${pc(s.max)}.`;
+  const t = r.by_type || {};
+  $("#roomtax-stats").innerHTML = [["Cities", t.city], ["Villages", t.village], ["Towns", t.town]].filter(([, n]) => n).map(([k, n]) => `<div><b>${F.int(n)}</b><span>${k} with a room tax</span></div>`).join("")
+    + (r.years?.length > 1 ? `<div><b>${F.int(r.changed)}</b><span>Rate changed since ${Math.min(...r.years)}</span></div>` : "");
+  const counties = [...new Set(r.municipalities.flatMap((m) => m.county.split(", ")))].sort();
+  const sel = $("#roomtax-county");
+  sel.innerHTML = `<option value="">All counties (${r.count})</option>` + counties.map((c) => `<option value="${F.esc(c)}">${F.esc(c)} (${r.municipalities.filter((m) => m.county.split(", ").includes(c)).length})</option>`).join("");
+  const kind = (k) => k.charAt(0).toUpperCase() + k.slice(1);
+  const earlier = (m) => m.changed_since ? `${pc(m.earliest.rate)} in ${m.earliest.year}` : m.earliest?.year < r.report_year ? `Same since ${m.earliest.year}` : "First reported " + r.report_year;
+  const head = `<thead><tr><th>Municipality</th><th>Type</th><th>County</th><th>Rate, ${r.report_year}</th><th>Earlier</th></tr></thead>`;
+  const row = (m) => `<tr><td><b>${F.esc(m.name)}</b>${m.status === "split" ? ' <span class="fine">(partly in the district)</span>' : ""}</td><td>${kind(m.type)}</td><td>${F.esc(m.county)}</td><td>${pc(m.rate)}</td><td>${F.esc(earlier(m))}</td></tr>`;
+  const show = () => { const c = sel.value; $("#roomtax-table").innerHTML = head + `<tbody>${r.municipalities.filter((m) => !c || m.county.split(", ").includes(c)).map(row).join("")}</tbody>`; };
+  sel.onchange = show;
+  show();
+  $("#roomtax-source").innerHTML = sourceLine(["wi-dor-room-tax"], `${F.esc(r.note)}${r.unmatched?.length ? ` ${r.unmatched.length} record${r.unmatched.length > 1 ? "s" : ""} filed under a district county could not be matched to the municipality list and ${r.unmatched.length > 1 ? "are" : "is"} left out.` : ""}`);
+}
+
 // ---------------------------------------------------------------- public works (bridge update)
 function projectsSection() {
   const p = state.data.projects, box = $("#projects");
@@ -1036,6 +1060,7 @@ async function film() {
   collegesSection();
   stationsSection();
   roadsSection();
+  roomtaxSection();
   projectsSection();
   liveNow();
   seat();

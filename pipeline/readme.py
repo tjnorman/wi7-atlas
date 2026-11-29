@@ -245,6 +245,19 @@ def roads_block(r: dict | None) -> str:
             f"<sub>Source: WisDOT, Construction Projects (6 Year), refreshed {r['as_of']}. {r['note']}</sub>\n")
 
 
+def roomtax_block(r: dict | None) -> str:
+    if not r or not r.get("municipalities"):
+        return ""
+    s = r["rate_summary"]
+    pc = lambda v: f"{v:g}%"
+    return (f"\n## 🛏️ Lodging (room) taxes\n\n**{r['count']}** of the district's {r['district_municipalities']} cities, villages, "
+            f"and towns reported a room tax for {r['report_year']}. The most common rate is **{pc(s['most_common'])}** "
+            f"({s['most_common_count']} places); rates run from {pc(s['min'])} to {pc(s['max'])}.\n\n"
+            f"Every municipality and rate is in [`data/wi-07/roomtax.json`](data/wi-07/roomtax.json).\n\n"
+            f"<sub>Source: Wisconsin Department of Revenue, Room Tax Reports (Form SL-304), report year {r['report_year']}, "
+            f"published unaudited. {r['note']}</sub>\n")
+
+
 def projects_block(p: dict | None) -> str:
     out = ""
     for x in (p or {}).get("projects", []):
@@ -486,7 +499,7 @@ def render(d: District) -> str:
         "work_text": work_text(acs, summary),
         "federal_text": fed_text,
         "colleges_block": colleges_block(_data(_load(d, "colleges"))),
-        "stations_block": stations_block(_data(_load(d, "broadcast")), _data(_load(d, "municipalities"))) + roads_block(_data(_load(d, "roads"))) + projects_block(_data(_load(d, "projects"))),
+        "stations_block": stations_block(_data(_load(d, "broadcast")), _data(_load(d, "municipalities"))) + roads_block(_data(_load(d, "roads"))) + roomtax_block(_data(_load(d, "roomtax"))) + projects_block(_data(_load(d, "projects"))),
         "taxes_text": ssa_text(_data(_load(d, "ssa"))) + taxes_text(_data(_load(d, "irs")), d.state_name),
         "agencies_table": agencies,
         "representation_text": representation_text(leg, summary),

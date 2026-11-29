@@ -2,6 +2,11 @@
 
 All notable changes to the WI-7 Atlas. Corrections to data or wording are listed under **Corrections**.
 
+## 1.3.0 — 2026-11-28
+
+### Added
+- Lodging (room) tax rates: every city, village, and town in the district that reported a room tax to the Wisconsin Department of Revenue (Form SL-304), with its rate for the latest complete report year and any change over the five years before, matched to the district's municipality list. Collections are not shown because the department does not publish them as a table. Added at Thomas J. Norman's direction (November 28, 2026).
+
 ## 1.2.0 — 2026-11-24
 
 ### Added

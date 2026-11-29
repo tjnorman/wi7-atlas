@@ -832,3 +832,49 @@ def test_roads_groups_projects_and_sums_ranges(district):
     bad = FakeFetcher([(r"MapServer/1\?", {"name": "Something else", "fields": fields})])
     with pytest.raises(ValueError):
         roads.fetch(bad, district, names)
+
+
+# ---------------------------------------------------------------- room tax (Wisconsin DOR)
+def test_roomtax_rates_matched_to_district_municipalities(district, monkeypatch):
+    from datetime import datetime as real
+    from pipeline.sources import roomtax
+
+    class Now(real):
+        @classmethod
+        def now(cls, tz=None):
+            return real(2026, 11, 28, tzinfo=tz)
+
+    monkeypatch.setattr(roomtax, "datetime", Now)
+    rec = lambda name, county, kind, rate, code: {"municipality": name, "county": county, "municipalityType": kind,
+                                                  "roomTaxRate": rate, "coMuniCode": code, "lastSubmission": "02-27-2026 12:22 PM",
+                                                  "attachmentInfo": [], "auth": "x"}
+    filler = [rec(f"PLACE {i}", "DANE", "TOWN", 5.5, 13000 + i) for i in range(300)]
+    y2025 = filler + [rec("ABBOTSFORD", "CLARK", "CITY", 6.0, 10201), rec("HAYWARD", "SAWYER", "TOWN", 5.5, 57018),
+                      rec("ST CROIX FALLS", "POLK", "CITY", 8.0, 48281), rec("SPARTA", "MONROE", "CITY", 5.0, 41281),
+                      rec("NOWHERE", "CLARK", "TOWN", 3.0, 10099)]
+    y2024 = [rec("ABBOTSFORD", "CLARK", "CITY", 5.5, 10201)]
+    f = FakeFetcher([(r"publish/2025$", {"result": "ok", "subject": {"comunlist": y2025}}),
+                     (r"publish/2024$", {"result": "ok", "subject": {"comunlist": y2024}})])
+    munis = {"data": {"municipalities": [
+        {"name": "Abbotsford", "type": "city", "county": "Clark", "status": "inside"},
+        {"name": "Abbotsford", "type": "city", "county": "Marathon", "status": "inside"},
+        {"name": "Hayward", "type": "town", "county": "Sawyer", "status": "inside"},
+        {"name": "St. Croix Falls", "type": "city", "county": "Polk", "status": "inside"},
+        {"name": "Sparta", "type": "city", "county": "Monroe", "status": "outside"},
+        {"name": "Dane", "type": "town", "county": "Clark", "status": "inside"},
+    ]}}
+    payload, sources, checks = roomtax.fetch(f, district, munis)
+    names = [m["name"] for m in payload["municipalities"]]
+    assert names == ["Abbotsford", "St. Croix Falls", "Hayward"]
+    abb = payload["municipalities"][0]
+    assert abb["county"] == "Clark, Marathon" and abb["rate"] == 6.0 and abb["changed_since"] == "2024"
+    assert abb["rates_by_year"] == {"2024": 5.5, "2025": 6.0}
+    assert payload["years"] == [2024, 2025] and payload["report_year"] == 2025
+    assert payload["rate_summary"]["max"] == 8.0
+    assert checks[0]["id"] == "roomtax-layout" and checks[0]["status"] == "pass"
+    assert checks[1]["status"] == "warn" and "Nowhere" in checks[1]["detail"]
+    assert sources[0].id == "wi-dor-room-tax"
+    import pytest
+    with pytest.raises(ValueError):
+        roomtax.fetch(FakeFetcher([(r"publish/2025$", {"result": "ok", "subject": {}})]), district, munis)
+    assert roomtax.norm("St. Croix Falls") == roomtax.norm("SAINT CROIX FALLS") == "ST CROIX FALLS"
