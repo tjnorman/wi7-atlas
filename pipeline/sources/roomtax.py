@@ -7,6 +7,9 @@ code, county, and the rate it reported. The department labels the information un
 The page reads its list from a public address that returns the same records as JSON; the build reads that address
 for the latest complete report year and the five years before it, so a rate change shows up.
 
+A municipality can file the report with a rate of zero, meaning it imposed no room tax that year; the department
+lists those too. The atlas lists only municipalities with a rate above zero and counts the others.
+
 Collections are not published as a table. They sit inside each municipality's own filed report, one document at a
 time, so the atlas shows rates only and says so.
 
@@ -101,15 +104,16 @@ def fetch(fetcher: Fetcher, d: District, municipalities: dict | None) -> tuple[d
 
     rates = [r["roomTaxRate"] for r in rows]
     numeric = all(isinstance(v, (int, float)) for v in rates)
-    in_range = numeric and all(0 < v <= 15 for v in rates)
+    in_range = numeric and all(0 <= v <= 15 for v in rates)
+    positive = sum(1 for v in rates if numeric and v > 0)
     above_cap = sum(1 for v in rates if numeric and v > 8)
-    layout_ok = len(rows) >= 300 and in_range
+    layout_ok = len(rows) >= 300 and in_range and positive >= 200
     checks = [{
         "id": "roomtax-layout", "title": "Room tax list has the expected shape and believable rates",
         "status": "pass" if layout_ok else "fail", "sources": ["wi-dor-room-tax"],
-        "values": {"statewide_records": len(rows), "rates_numeric": numeric, "above_8_percent": above_cap},
-        "detail": f"Report year {latest}: {len(rows)} municipalities statewide; every rate is "
-                  f"{'between 0 and 15 percent' if in_range else 'NOT between 0 and 15 percent'}. "
+        "values": {"statewide_records": len(rows), "with_a_tax": positive, "rates_numeric": numeric, "above_8_percent": above_cap},
+        "detail": f"Report year {latest}: {len(rows)} municipalities statewide filed a report, {positive} with a rate above zero; "
+                  f"every rate is {'between 0 and 15 percent' if in_range else 'NOT between 0 and 15 percent'}. "
                   f"{above_cap} report a rate above the usual 8 percent cap, which state law allows for taxes in "
                   f"place before May 13, 1994.",
     }]
@@ -121,11 +125,14 @@ def fetch(fetcher: Fetcher, d: District, municipalities: dict | None) -> tuple[d
         for r in rs:
             history.setdefault(code(r["coMuniCode"]), {})[y] = r["roomTaxRate"]
 
-    out, unmatched = [], []
+    out, unmatched, zero = [], [], 0
     for r in rows:
         if str(r["county"]).upper() not in district_counties:
             continue
         parts = match(r, by_county, by_name)
+        if not r["roomTaxRate"]:
+            zero += bool([p for p in parts if p["status"] in ("inside", "split")])
+            continue
         if not parts:
             unmatched.append(f"{str(r['municipality']).title()} ({str(r['municipalityType']).lower()}, {str(r['county']).title()} County)")
             continue
@@ -171,11 +178,13 @@ def fetch(fetcher: Fetcher, d: District, municipalities: dict | None) -> tuple[d
         "rate_summary": {"min": min(vals), "max": max(vals), "median": statistics.median(vals),
                          "most_common": common, "most_common_count": common_n},
         "changed": sum(1 for x in out if x["changed_since"]),
+        "filed_zero": zero,
         "municipalities": out,
         "unmatched": unmatched,
         "note": ("Rates are what each town, village, or city reported on its annual Room Tax Report (Form SL-304), "
-                 "which the Department of Revenue publishes unaudited. A municipality not listed did not report a room "
-                 "tax for the year. Collections are not published as a table, so they are not shown."),
+                 "which the Department of Revenue publishes unaudited. Municipalities that filed a rate of zero imposed no room "
+                 "tax and are counted, not listed; a municipality that did not file is not on the department's list. "
+                 "Collections are not published as a table, so they are not shown."),
     }
     src = Source(
         id="wi-dor-room-tax",

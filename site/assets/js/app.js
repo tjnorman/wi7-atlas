@@ -561,7 +561,7 @@ function roomtaxSection() {
   box.hidden = false;
   const pc = (v) => `${+v}%`;
   const s = r.rate_summary;
-  $("#roomtax-lede").innerHTML = `<strong>${F.int(r.count)}</strong> of the district's ${F.int(r.district_municipalities)} cities, villages, and towns reported a room tax on hotel and other short-term stays for ${r.report_year}. The most common rate is <strong>${pc(s.most_common)}</strong> (${F.int(s.most_common_count)} places), and rates run from ${pc(s.min)} to ${pc(s.max)}.`;
+  $("#roomtax-lede").innerHTML = `<strong>${F.int(r.count)}</strong> of the district's ${F.int(r.district_municipalities)} cities, villages, and towns reported a room tax on hotel and other short-term stays for ${r.report_year}. The most common rate is <strong>${pc(s.most_common)}</strong> (${F.int(s.most_common_count)} places), and rates run from ${pc(s.min)} to ${pc(s.max)}.${r.filed_zero ? ` Another ${F.int(r.filed_zero)} filed a report with no room tax.` : ""}`;
   const t = r.by_type || {};
   $("#roomtax-stats").innerHTML = [["Cities", t.city], ["Villages", t.village], ["Towns", t.town]].filter(([, n]) => n).map(([k, n]) => `<div><b>${F.int(n)}</b><span>${k} with a room tax</span></div>`).join("")
     + (r.years?.length > 1 ? `<div><b>${F.int(r.changed)}</b><span>Rate changed since ${Math.min(...r.years)}</span></div>` : "");
@@ -569,7 +569,7 @@ function roomtaxSection() {
   const sel = $("#roomtax-county");
   sel.innerHTML = `<option value="">All counties (${r.count})</option>` + counties.map((c) => `<option value="${F.esc(c)}">${F.esc(c)} (${r.municipalities.filter((m) => m.county.split(", ").includes(c)).length})</option>`).join("");
   const kind = (k) => k.charAt(0).toUpperCase() + k.slice(1);
-  const earlier = (m) => m.changed_since ? `${pc(m.earliest.rate)} in ${m.earliest.year}` : m.earliest?.year < r.report_year ? `Same since ${m.earliest.year}` : "First reported " + r.report_year;
+  const earlier = (m) => m.changed_since ? (m.earliest.rate ? `${pc(m.earliest.rate)} in ${m.earliest.year}` : `None in ${m.earliest.year}`) : m.earliest?.year < r.report_year ? `Same since ${m.earliest.year}` : "First reported " + r.report_year;
   const head = `<thead><tr><th>Municipality</th><th>Type</th><th>County</th><th>Rate, ${r.report_year}</th><th>Earlier</th></tr></thead>`;
   const row = (m) => `<tr><td><b>${F.esc(m.name)}</b>${m.status === "split" ? ' <span class="fine">(partly in the district)</span>' : ""}</td><td>${kind(m.type)}</td><td>${F.esc(m.county)}</td><td>${pc(m.rate)}</td><td>${F.esc(earlier(m))}</td></tr>`;
   const show = () => { const c = sel.value; $("#roomtax-table").innerHTML = head + `<tbody>${r.municipalities.filter((m) => !c || m.county.split(", ").includes(c)).map(row).join("")}</tbody>`; };

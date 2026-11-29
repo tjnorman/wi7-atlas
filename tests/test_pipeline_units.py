@@ -851,7 +851,7 @@ def test_roomtax_rates_matched_to_district_municipalities(district, monkeypatch)
     filler = [rec(f"PLACE {i}", "DANE", "TOWN", 5.5, 13000 + i) for i in range(300)]
     y2025 = filler + [rec("ABBOTSFORD", "CLARK", "CITY", 6.0, 10201), rec("HAYWARD", "SAWYER", "TOWN", 5.5, 57018),
                       rec("ST CROIX FALLS", "POLK", "CITY", 8.0, 48281), rec("SPARTA", "MONROE", "CITY", 5.0, 41281),
-                      rec("NOWHERE", "CLARK", "TOWN", 3.0, 10099)]
+                      rec("NOWHERE", "CLARK", "TOWN", 3.0, 10099), rec("DANE", "CLARK", "TOWN", 0, 10012)]
     y2024 = [rec("ABBOTSFORD", "CLARK", "CITY", 5.5, 10201)]
     f = FakeFetcher([(r"publish/2025$", {"result": "ok", "subject": {"comunlist": y2025}}),
                      (r"publish/2024$", {"result": "ok", "subject": {"comunlist": y2024}})])
@@ -870,7 +870,7 @@ def test_roomtax_rates_matched_to_district_municipalities(district, monkeypatch)
     assert abb["county"] == "Clark, Marathon" and abb["rate"] == 6.0 and abb["changed_since"] == "2024"
     assert abb["rates_by_year"] == {"2024": 5.5, "2025": 6.0}
     assert payload["years"] == [2024, 2025] and payload["report_year"] == 2025
-    assert payload["rate_summary"]["max"] == 8.0
+    assert payload["rate_summary"]["max"] == 8.0 and payload["filed_zero"] == 1
     assert checks[0]["id"] == "roomtax-layout" and checks[0]["status"] == "pass"
     assert checks[1]["status"] == "warn" and "Nowhere" in checks[1]["detail"]
     assert sources[0].id == "wi-dor-room-tax"
