@@ -155,17 +155,18 @@
    ]
   },
   "roomtax": {
-   "status": "ok",
+   "status": "stale",
    "updated": "2026-11-29T05:17:49+00:00",
-   "error": null,
+   "error": "FetchError: Gave up on https://ww2.revenue.wi.gov/VaultPublic/rest/rt/publish/2025: HTTPSConnectionPool(host='ww2.revenue.wi.gov', port=443): Max retries exceeded with url: /VaultPublic/rest/rt/publish/2025 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ww2.revenue.wi.gov', port=443) at 0x77a60456cef0>, 'Connection to ww2.revenue.wi.gov timed out. (connect timeout=90)'))",
    "sources": [
     "wi-dor-room-tax"
-   ]
+   ],
+   "attempted": "2026-11-29T05:20:24+00:00"
   }
  },
  "district": "wi-07",
  "name": "Wisconsin's 7th Congressional District",
- "built_at": "2026-11-29T05:17:55+00:00",
- "requests": 6,
+ "built_at": "2026-11-29T05:23:27+00:00",
+ "requests": 0,
  "requests_from_cache": 0
 }
