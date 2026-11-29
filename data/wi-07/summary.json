@@ -11,7 +11,7 @@
   "live_proxy": null,
   "congress": 119
  },
- "built_at": "2026-11-27T00:54:06+00:00",
+ "built_at": "2026-11-29T05:14:32+00:00",
  "headline": [
   {
    "id": "population",
@@ -1767,7 +1767,8 @@
   "broadcast": "2026-11-24T17:03:21+00:00",
   "ssa": "2026-11-24T17:00:53+00:00",
   "projects": "2026-11-24T17:03:25+00:00",
-  "roads": "2026-11-24T17:03:25+00:00"
+  "roads": "2026-11-24T17:03:25+00:00",
+  "roomtax": null
  },
  "status": {
   "geography": "ok",
@@ -1787,6 +1788,7 @@
   "broadcast": "ok",
   "ssa": "ok",
   "projects": "ok",
-  "roads": "ok"
+  "roads": "ok",
+  "roomtax": "missing"
  }
 }
