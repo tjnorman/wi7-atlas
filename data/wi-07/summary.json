@@ -11,7 +11,7 @@
   "live_proxy": null,
   "congress": 119
  },
- "built_at": "2026-11-29T05:14:32+00:00",
+ "built_at": "2026-11-29T05:17:55+00:00",
  "headline": [
   {
    "id": "population",
@@ -1705,6 +1705,19 @@
    "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved November 24, 2026, from https://www.usaspending.gov/search"
   },
   {
+   "id": "wi-dor-room-tax",
+   "publisher": "Wisconsin Department of Revenue",
+   "title": "Room tax annual reports (Form SL-304), report year 2025",
+   "url": "https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html",
+   "year": "2026",
+   "kind": "Data set",
+   "query": "https://ww2.revenue.wi.gov/VaultPublic/rest/rt/publish/2025 (and report years 2020–2024 for rate history)",
+   "vintage": "Report year 2025",
+   "accessed": "2026-11-29",
+   "notes": "Unaudited, as the department states. The report page reads the same records from this address. Rates as reported under Wis. Stat. § 66.0615.",
+   "apa": "Wisconsin Department of Revenue. (2026). Room tax annual reports (Form SL-304), report year 2025 [Data set]. Retrieved November 29, 2026, from https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html"
+  },
+  {
    "id": "wisdot-blatnik-faq",
    "publisher": "Wisconsin Department of Transportation",
    "title": "Blatnik Bridge frequently asked questions and fact sheet",
@@ -1745,8 +1758,9 @@
   }
  ],
  "integrity": {
-  "total": 30,
-  "pass": 30,
+  "total": 32,
+  "pass": 31,
+  "warn": 1,
   "ok": true
  },
  "freshness": {
@@ -1768,7 +1782,7 @@
   "ssa": "2026-11-24T17:00:53+00:00",
   "projects": "2026-11-24T17:03:25+00:00",
   "roads": "2026-11-24T17:03:25+00:00",
-  "roomtax": null
+  "roomtax": "2026-11-29T05:17:49+00:00"
  },
  "status": {
   "geography": "ok",
@@ -1789,6 +1803,6 @@
   "ssa": "ok",
   "projects": "ok",
   "roads": "ok",
-  "roomtax": "missing"
+  "roomtax": "ok"
  }
 }

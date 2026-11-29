@@ -155,16 +155,17 @@
    ]
   },
   "roomtax": {
-   "status": "missing",
-   "updated": null,
-   "error": "ValueError: Report year 2025: 976 municipalities statewide; every rate is NOT between 0 and 15 percent. 22 report a rate above the usual 8 percent cap, which state law allows for taxes in place before May 13, 1994.",
-   "sources": [],
-   "attempted": "2026-11-29T05:14:26+00:00"
+   "status": "ok",
+   "updated": "2026-11-29T05:17:49+00:00",
+   "error": null,
+   "sources": [
+    "wi-dor-room-tax"
+   ]
   }
  },
  "district": "wi-07",
  "name": "Wisconsin's 7th Congressional District",
- "built_at": "2026-11-29T05:14:32+00:00",
+ "built_at": "2026-11-29T05:17:55+00:00",
  "requests": 6,
  "requests_from_cache": 0
 }

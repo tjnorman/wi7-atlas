@@ -1,0 +1,2190 @@
+{
+ "generated_at": "2026-11-29T05:17:55+00:00",
+ "sources": [
+  {
+   "id": "wi-dor-room-tax",
+   "publisher": "Wisconsin Department of Revenue",
+   "title": "Room tax annual reports (Form SL-304), report year 2025",
+   "url": "https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html",
+   "year": "2026",
+   "kind": "Data set",
+   "query": "https://ww2.revenue.wi.gov/VaultPublic/rest/rt/publish/2025 (and report years 2020–2024 for rate history)",
+   "vintage": "Report year 2025",
+   "accessed": "2026-11-29",
+   "notes": "Unaudited, as the department states. The report page reads the same records from this address. Rates as reported under Wis. Stat. § 66.0615.",
+   "apa": "Wisconsin Department of Revenue. (2026). Room tax annual reports (Form SL-304), report year 2025 [Data set]. Retrieved November 29, 2026, from https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html"
+  }
+ ],
+ "district": "wi-07",
+ "source_module": "roomtax",
+ "data": {
+  "report_year": 2025,
+  "years": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "count": 96,
+  "by_type": {
+   "town": 55,
+   "city": 32,
+   "village": 9
+  },
+  "district_municipalities": 607,
+  "rate_summary": {
+   "min": 2,
+   "max": 8,
+   "median": 5.5,
+   "most_common": 8,
+   "most_common_count": 18
+  },
+  "changed": 26,
+  "filed_zero": 171,
+  "municipalities": [
+   {
+    "name": "La Pointe",
+    "type": "town",
+    "county": "Ashland",
+    "filed_under_county": "Ashland",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 6.5,
+     "2021": 6.5,
+     "2022": 6.5,
+     "2023": 6.5,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 6.5
+    },
+    "co_muni_code": "02014",
+    "last_submission": "04-28-2026 04:34 PM"
+   },
+   {
+    "name": "Ashland",
+    "type": "city",
+    "county": "Ashland, Bayfield",
+    "filed_under_county": "Ashland",
+    "status": "inside",
+    "rate": 6.5,
+    "rates_by_year": {
+     "2020": 6.5,
+     "2021": 6.5,
+     "2022": 6.5,
+     "2023": 6.5,
+     "2024": 6.5,
+     "2025": 6.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 6.5
+    },
+    "co_muni_code": "02201",
+    "last_submission": "04-28-2026 02:00 PM"
+   },
+   {
+    "name": "Barron",
+    "type": "city",
+    "county": "Barron",
+    "filed_under_county": "Barron",
+    "status": "inside",
+    "rate": 5,
+    "rates_by_year": {
+     "2020": 6,
+     "2021": 6,
+     "2022": 6,
+     "2023": 6,
+     "2024": 5,
+     "2025": 5
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 6
+    },
+    "co_muni_code": "03206",
+    "last_submission": "04-28-2026 10:11 AM"
+   },
+   {
+    "name": "Rice Lake",
+    "type": "city",
+    "county": "Barron",
+    "filed_under_county": "Barron",
+    "status": "inside",
+    "rate": 5.5,
+    "rates_by_year": {
+     "2020": 5.5,
+     "2021": 5.5,
+     "2022": 5.5,
+     "2023": 5.5,
+     "2024": 5.5,
+     "2025": 5.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 5.5
+    },
+    "co_muni_code": "03276",
+    "last_submission": "04-24-2026 11:19 AM"
+   },
+   {
+    "name": "Turtle Lake",
+    "type": "village",
+    "county": "Barron, Polk",
+    "filed_under_county": "Barron",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "03186",
+    "last_submission": "02-17-2026 10:55 AM"
+   },
+   {
+    "name": "Bayfield",
+    "type": "city",
+    "county": "Bayfield",
+    "filed_under_county": "Bayfield",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 8,
+     "2021": 8,
+     "2022": 8,
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 8
+    },
+    "co_muni_code": "04206",
+    "last_submission": "04-30-2026 03:34 PM"
+   },
+   {
+    "name": "Bayfield",
+    "type": "town",
+    "county": "Bayfield",
+    "filed_under_county": "Bayfield",
+    "status": "inside",
+    "rate": 6.5,
+    "rates_by_year": {
+     "2020": 6.5,
+     "2021": 6.5,
+     "2022": 6.5,
+     "2023": 6.5,
+     "2024": 6.5,
+     "2025": 6.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 6.5
+    },
+    "co_muni_code": "04006",
+    "last_submission": "04-30-2026 09:49 PM"
+   },
+   {
+    "name": "Bayview",
+    "type": "town",
+    "county": "Bayfield",
+    "filed_under_county": "Bayfield",
+    "status": "inside",
+    "rate": 6.5,
+    "rates_by_year": {
+     "2020": 6.5,
+     "2021": 6.5,
+     "2022": 6.5,
+     "2023": 6.5,
+     "2024": 6.5,
+     "2025": 6.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 6.5
+    },
+    "co_muni_code": "04008",
+    "last_submission": "04-30-2026 03:23 PM"
+   },
+   {
+    "name": "Cable",
+    "type": "town",
+    "county": "Bayfield",
+    "filed_under_county": "Bayfield",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "04012",
+    "last_submission": "03-17-2026 09:51 AM"
+   },
+   {
+    "name": "Drummond",
+    "type": "town",
+    "county": "Bayfield",
+    "filed_under_county": "Bayfield",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "04018",
+    "last_submission": "04-26-2026 08:31 AM"
+   },
+   {
+    "name": "Eileen",
+    "type": "town",
+    "county": "Bayfield",
+    "filed_under_county": "Bayfield",
+    "status": "inside",
+    "rate": 6.5,
+    "rates_by_year": {
+     "2020": 6.5,
+     "2021": 6.5,
+     "2022": 6.5,
+     "2023": 6.5,
+     "2024": 6.5,
+     "2025": 6.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 6.5
+    },
+    "co_muni_code": "04020",
+    "last_submission": "04-19-2026 02:43 PM"
+   },
+   {
+    "name": "Hughes",
+    "type": "town",
+    "county": "Bayfield",
+    "filed_under_county": "Bayfield",
+    "status": "inside",
+    "rate": 5,
+    "rates_by_year": {
+     "2020": 3,
+     "2021": 3,
+     "2022": 3,
+     "2023": 3,
+     "2024": 3,
+     "2025": 5
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 3
+    },
+    "co_muni_code": "04022",
+    "last_submission": "05-01-2026 03:29 PM"
+   },
+   {
+    "name": "Iron River",
+    "type": "town",
+    "county": "Bayfield",
+    "filed_under_county": "Bayfield",
+    "status": "inside",
+    "rate": 5,
+    "rates_by_year": {
+     "2020": 3,
+     "2021": 3,
+     "2022": 3,
+     "2023": 3,
+     "2024": 5,
+     "2025": 5
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 3
+    },
+    "co_muni_code": "04024",
+    "last_submission": "02-24-2026 12:17 PM"
+   },
+   {
+    "name": "Namakagon",
+    "type": "town",
+    "county": "Bayfield",
+    "filed_under_county": "Bayfield",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "04034",
+    "last_submission": "03-19-2026 10:44 AM"
+   },
+   {
+    "name": "Washburn",
+    "type": "city",
+    "county": "Bayfield",
+    "filed_under_county": "Bayfield",
+    "status": "inside",
+    "rate": 6.5,
+    "rates_by_year": {
+     "2020": 6.5,
+     "2021": 6.5,
+     "2022": 6.5,
+     "2023": 6.5,
+     "2024": 6.5,
+     "2025": 6.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 6.5
+    },
+    "co_muni_code": "04291",
+    "last_submission": "03-13-2026 02:20 PM"
+   },
+   {
+    "name": "Meenon",
+    "type": "town",
+    "county": "Burnett",
+    "filed_under_county": "Burnett",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2023,
+     "rate": 8
+    },
+    "co_muni_code": "07018",
+    "last_submission": "04-20-2026 09:44 AM"
+   },
+   {
+    "name": "Oakland",
+    "type": "town",
+    "county": "Burnett",
+    "filed_under_county": "Burnett",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2023,
+     "rate": 8
+    },
+    "co_muni_code": "07020",
+    "last_submission": "04-07-2026 12:17 PM"
+   },
+   {
+    "name": "Sand Lake",
+    "type": "town",
+    "county": "Burnett",
+    "filed_under_county": "Burnett",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2023,
+     "rate": 8
+    },
+    "co_muni_code": "07026",
+    "last_submission": "04-07-2026 12:15 PM"
+   },
+   {
+    "name": "Siren",
+    "type": "town",
+    "county": "Burnett",
+    "filed_under_county": "Burnett",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2022": 0,
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": "2022",
+    "earliest": {
+     "year": 2022,
+     "rate": 0
+    },
+    "co_muni_code": "07030",
+    "last_submission": "03-29-2026 03:11 PM"
+   },
+   {
+    "name": "Siren",
+    "type": "village",
+    "county": "Burnett",
+    "filed_under_county": "Burnett",
+    "status": "inside",
+    "rate": 5,
+    "rates_by_year": {
+     "2020": 5,
+     "2021": 5,
+     "2022": 5,
+     "2023": 5,
+     "2024": 5,
+     "2025": 5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 5
+    },
+    "co_muni_code": "07181",
+    "last_submission": "02-16-2026 10:01 AM"
+   },
+   {
+    "name": "Swiss",
+    "type": "town",
+    "county": "Burnett",
+    "filed_under_county": "Burnett",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2023": 8,
+     "2024": 0,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2023,
+     "rate": 8
+    },
+    "co_muni_code": "07032",
+    "last_submission": "05-01-2026 08:38 PM"
+   },
+   {
+    "name": "Union",
+    "type": "town",
+    "county": "Burnett",
+    "filed_under_county": "Burnett",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2023": 0,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": "2023",
+    "earliest": {
+     "year": 2023,
+     "rate": 0
+    },
+    "co_muni_code": "07036",
+    "last_submission": "04-30-2026 01:30 PM"
+   },
+   {
+    "name": "Webster",
+    "type": "village",
+    "county": "Burnett",
+    "filed_under_county": "Burnett",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2023": 8,
+     "2024": 0,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2023,
+     "rate": 8
+    },
+    "co_muni_code": "07191",
+    "last_submission": "04-22-2026 03:39 PM"
+   },
+   {
+    "name": "Stanley",
+    "type": "city",
+    "county": "Chippewa, Clark",
+    "filed_under_county": "Chippewa",
+    "status": "inside",
+    "rate": 3,
+    "rates_by_year": {
+     "2020": 3,
+     "2021": 3,
+     "2022": 3,
+     "2023": 3,
+     "2024": 3,
+     "2025": 3
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 3
+    },
+    "co_muni_code": "09281",
+    "last_submission": "05-01-2026 02:53 PM"
+   },
+   {
+    "name": "Neillsville",
+    "type": "city",
+    "county": "Clark",
+    "filed_under_county": "Clark",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2020": 6,
+     "2021": 6,
+     "2022": 6,
+     "2023": 6,
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 6
+    },
+    "co_muni_code": "10261",
+    "last_submission": "04-01-2026 09:45 AM"
+   },
+   {
+    "name": "Thorp",
+    "type": "city",
+    "county": "Clark",
+    "filed_under_county": "Clark",
+    "status": "inside",
+    "rate": 5,
+    "rates_by_year": {
+     "2020": 5,
+     "2021": 5,
+     "2022": 5,
+     "2023": 5,
+     "2024": 5,
+     "2025": 5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 5
+    },
+    "co_muni_code": "10286",
+    "last_submission": "02-17-2026 01:21 PM"
+   },
+   {
+    "name": "Abbotsford",
+    "type": "city",
+    "county": "Clark, Marathon",
+    "filed_under_county": "Clark",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2020": 3,
+     "2021": 6,
+     "2022": 6,
+     "2023": 6,
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 3
+    },
+    "co_muni_code": "10201",
+    "last_submission": "02-27-2026 12:22 PM"
+   },
+   {
+    "name": "Solon Springs",
+    "type": "town",
+    "county": "Douglas",
+    "filed_under_county": "Douglas",
+    "status": "inside",
+    "rate": 3,
+    "rates_by_year": {
+     "2023": 3,
+     "2024": 3,
+     "2025": 3
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2023,
+     "rate": 3
+    },
+    "co_muni_code": "16026",
+    "last_submission": "04-16-2026 11:05 AM"
+   },
+   {
+    "name": "Solon Springs",
+    "type": "village",
+    "county": "Douglas",
+    "filed_under_county": "Douglas",
+    "status": "inside",
+    "rate": 3,
+    "rates_by_year": {
+     "2020": 2,
+     "2021": 2,
+     "2022": 2,
+     "2023": 3,
+     "2024": 3,
+     "2025": 3
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 2
+    },
+    "co_muni_code": "16181",
+    "last_submission": "02-17-2026 03:48 PM"
+   },
+   {
+    "name": "Superior",
+    "type": "city",
+    "county": "Douglas",
+    "filed_under_county": "Douglas",
+    "status": "inside",
+    "rate": 7.5,
+    "rates_by_year": {
+     "2020": 7.5,
+     "2021": 7.5,
+     "2022": 7.5,
+     "2023": 7.5,
+     "2024": 7.5,
+     "2025": 7.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 7.5
+    },
+    "co_muni_code": "16281",
+    "last_submission": "04-24-2026 04:14 PM"
+   },
+   {
+    "name": "Alvin",
+    "type": "town",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2023": 30,
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": "2023",
+    "earliest": {
+     "year": 2023,
+     "rate": 30
+    },
+    "co_muni_code": "21002",
+    "last_submission": "03-17-2026 09:05 AM"
+   },
+   {
+    "name": "Blackwell",
+    "type": "town",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2024,
+     "rate": 6
+    },
+    "co_muni_code": "21008",
+    "last_submission": "02-19-2026 10:40 AM"
+   },
+   {
+    "name": "Caswell",
+    "type": "town",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2024,
+     "rate": 6
+    },
+    "co_muni_code": "21010",
+    "last_submission": "10-12-2026 09:54 AM"
+   },
+   {
+    "name": "Crandon",
+    "type": "city",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "21211",
+    "last_submission": "02-26-2026 08:53 AM"
+   },
+   {
+    "name": "Crandon",
+    "type": "town",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2025": 6
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2025,
+     "rate": 6
+    },
+    "co_muni_code": "21012",
+    "last_submission": "04-29-2026 04:37 PM"
+   },
+   {
+    "name": "Freedom",
+    "type": "town",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2023": 0,
+     "2024": 0,
+     "2025": 6
+    },
+    "changed_since": "2023",
+    "earliest": {
+     "year": 2023,
+     "rate": 0
+    },
+    "co_muni_code": "21014",
+    "last_submission": "04-21-2026 01:26 PM"
+   },
+   {
+    "name": "Hiles",
+    "type": "town",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "21016",
+    "last_submission": "04-16-2026 03:02 PM"
+   },
+   {
+    "name": "Laona",
+    "type": "town",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "21018",
+    "last_submission": "04-22-2026 08:42 AM"
+   },
+   {
+    "name": "Lincoln",
+    "type": "town",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "21020",
+    "last_submission": "04-08-2026 10:34 AM"
+   },
+   {
+    "name": "Nashville",
+    "type": "town",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "21022",
+    "last_submission": "04-30-2026 06:34 AM"
+   },
+   {
+    "name": "Ross",
+    "type": "town",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2024,
+     "rate": 6
+    },
+    "co_muni_code": "21026",
+    "last_submission": "04-26-2026 02:36 PM"
+   },
+   {
+    "name": "Wabeno",
+    "type": "town",
+    "county": "Forest",
+    "filed_under_county": "Forest",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "21028",
+    "last_submission": "04-23-2026 01:43 PM"
+   },
+   {
+    "name": "Hurley",
+    "type": "city",
+    "county": "Iron",
+    "filed_under_county": "Iron",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 5,
+     "2021": 5,
+     "2022": 5,
+     "2023": 5,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 5
+    },
+    "co_muni_code": "26236",
+    "last_submission": "04-09-2026 11:37 AM"
+   },
+   {
+    "name": "Kimball",
+    "type": "town",
+    "county": "Iron",
+    "filed_under_county": "Iron",
+    "status": "inside",
+    "rate": 5,
+    "rates_by_year": {
+     "2020": 5,
+     "2021": 5,
+     "2022": 5,
+     "2023": 5,
+     "2024": 5,
+     "2025": 5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 5
+    },
+    "co_muni_code": "26008",
+    "last_submission": "04-27-2026 09:07 AM"
+   },
+   {
+    "name": "Mercer",
+    "type": "town",
+    "county": "Iron",
+    "filed_under_county": "Iron",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "26012",
+    "last_submission": "04-30-2026 10:04 AM"
+   },
+   {
+    "name": "Montreal",
+    "type": "city",
+    "county": "Iron",
+    "filed_under_county": "Iron",
+    "status": "inside",
+    "rate": 5,
+    "rates_by_year": {
+     "2020": 5,
+     "2021": 5,
+     "2022": 5,
+     "2023": 5,
+     "2024": 5,
+     "2025": 5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 5
+    },
+    "co_muni_code": "26251",
+    "last_submission": "04-23-2026 02:11 PM"
+   },
+   {
+    "name": "Antigo",
+    "type": "city",
+    "county": "Langlade",
+    "filed_under_county": "Langlade",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2020": 6,
+     "2021": 6,
+     "2022": 6,
+     "2023": 6,
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 6
+    },
+    "co_muni_code": "34201",
+    "last_submission": "04-29-2026 06:24 PM"
+   },
+   {
+    "name": "Merrill",
+    "type": "city",
+    "county": "Lincoln",
+    "filed_under_county": "Lincoln",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2020": 6,
+     "2021": 6,
+     "2022": 6,
+     "2023": 6,
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 6
+    },
+    "co_muni_code": "35251",
+    "last_submission": "05-07-2026 05:33 PM"
+   },
+   {
+    "name": "Tomahawk",
+    "type": "city",
+    "county": "Lincoln",
+    "filed_under_county": "Lincoln",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "35286",
+    "last_submission": "04-30-2026 02:35 PM"
+   },
+   {
+    "name": "Mosinee",
+    "type": "city",
+    "county": "Marathon",
+    "filed_under_county": "Marathon",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 8,
+     "2021": 8,
+     "2022": 8,
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 8
+    },
+    "co_muni_code": "37251",
+    "last_submission": "04-28-2026 05:06 PM"
+   },
+   {
+    "name": "Rothschild",
+    "type": "village",
+    "county": "Marathon",
+    "filed_under_county": "Marathon",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 8,
+     "2021": 8,
+     "2022": 8,
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 8
+    },
+    "co_muni_code": "37176",
+    "last_submission": "04-20-2026 01:58 PM"
+   },
+   {
+    "name": "Schofield",
+    "type": "city",
+    "county": "Marathon",
+    "filed_under_county": "Marathon",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 8,
+     "2021": 8,
+     "2022": 8,
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 8
+    },
+    "co_muni_code": "37281",
+    "last_submission": "04-27-2026 02:50 PM"
+   },
+   {
+    "name": "Wausau",
+    "type": "city",
+    "county": "Marathon",
+    "filed_under_county": "Marathon",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 8,
+     "2021": 8,
+     "2022": 8,
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 8
+    },
+    "co_muni_code": "37291",
+    "last_submission": "04-27-2026 05:48 AM"
+   },
+   {
+    "name": "Weston",
+    "type": "village",
+    "county": "Marathon",
+    "filed_under_county": "Marathon",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 8,
+     "2021": 8,
+     "2022": 8,
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 8
+    },
+    "co_muni_code": "37192",
+    "last_submission": "04-30-2026 12:23 PM"
+   },
+   {
+    "name": "Marshfield",
+    "type": "city",
+    "county": "Marathon, Wood",
+    "filed_under_county": "Wood",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 8,
+     "2021": 8,
+     "2022": 8,
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 8
+    },
+    "co_muni_code": "71251",
+    "last_submission": "04-21-2026 03:37 PM"
+   },
+   {
+    "name": "Tomah",
+    "type": "city",
+    "county": "Monroe",
+    "filed_under_county": "Monroe",
+    "status": "split",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 8,
+     "2021": 8,
+     "2022": 8,
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 8
+    },
+    "co_muni_code": "41286",
+    "last_submission": "04-29-2026 10:40 AM"
+   },
+   {
+    "name": "Hazelhurst",
+    "type": "town",
+    "county": "Oneida",
+    "filed_under_county": "Oneida",
+    "status": "inside",
+    "rate": 5.5,
+    "rates_by_year": {
+     "2023": 3,
+     "2024": 5.5,
+     "2025": 5.5
+    },
+    "changed_since": "2023",
+    "earliest": {
+     "year": 2023,
+     "rate": 3
+    },
+    "co_muni_code": "43008",
+    "last_submission": "04-21-2026 01:47 PM"
+   },
+   {
+    "name": "Minocqua",
+    "type": "town",
+    "county": "Oneida",
+    "filed_under_county": "Oneida",
+    "status": "inside",
+    "rate": 5.5,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 5.5,
+     "2024": 5.5,
+     "2025": 5.5
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "43016",
+    "last_submission": "04-17-2026 03:23 PM"
+   },
+   {
+    "name": "Pelican",
+    "type": "town",
+    "county": "Oneida",
+    "filed_under_county": "Oneida",
+    "status": "inside",
+    "rate": 3.5,
+    "rates_by_year": {
+     "2020": 3.5,
+     "2021": 3.5,
+     "2022": 3.5,
+     "2023": 3.5,
+     "2024": 3.5,
+     "2025": 3.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 3.5
+    },
+    "co_muni_code": "43024",
+    "last_submission": "04-18-2026 09:09 AM"
+   },
+   {
+    "name": "Rhinelander",
+    "type": "city",
+    "county": "Oneida",
+    "filed_under_county": "Oneida",
+    "status": "inside",
+    "rate": 5.5,
+    "rates_by_year": {
+     "2020": 5.5,
+     "2021": 5.5,
+     "2022": 5.5,
+     "2023": 5.5,
+     "2024": 5.5,
+     "2025": 5.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 5.5
+    },
+    "co_muni_code": "43276",
+    "last_submission": "04-30-2026 08:29 AM"
+   },
+   {
+    "name": "Three Lakes",
+    "type": "town",
+    "county": "Oneida",
+    "filed_under_county": "Oneida",
+    "status": "inside",
+    "rate": 5.5,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 5.5,
+     "2024": 5.5,
+     "2025": 5.5
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "43036",
+    "last_submission": "04-21-2026 11:45 AM"
+   },
+   {
+    "name": "Woodruff",
+    "type": "town",
+    "county": "Oneida",
+    "filed_under_county": "Oneida",
+    "status": "inside",
+    "rate": 5.5,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 5.5,
+     "2024": 5.5,
+     "2025": 5.5
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "43040",
+    "last_submission": "04-17-2026 01:36 PM"
+   },
+   {
+    "name": "Amery",
+    "type": "city",
+    "county": "Polk",
+    "filed_under_county": "Polk",
+    "status": "inside",
+    "rate": 5,
+    "rates_by_year": {
+     "2020": 5,
+     "2021": 5,
+     "2022": 5,
+     "2023": 5,
+     "2024": 5,
+     "2025": 5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 5
+    },
+    "co_muni_code": "48201",
+    "last_submission": "04-22-2026 09:56 AM"
+   },
+   {
+    "name": "Luck",
+    "type": "village",
+    "county": "Polk",
+    "filed_under_county": "Polk",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 2,
+     "2021": 2,
+     "2022": 2,
+     "2023": 2,
+     "2024": 2,
+     "2025": 4
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 2
+    },
+    "co_muni_code": "48146",
+    "last_submission": "05-05-2026 08:22 AM"
+   },
+   {
+    "name": "Osceola",
+    "type": "village",
+    "county": "Polk",
+    "filed_under_county": "Polk",
+    "status": "inside",
+    "rate": 5,
+    "rates_by_year": {
+     "2020": 5,
+     "2021": 5,
+     "2022": 5,
+     "2023": 5,
+     "2024": 5,
+     "2025": 5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 5
+    },
+    "co_muni_code": "48165",
+    "last_submission": "03-11-2026 02:17 PM"
+   },
+   {
+    "name": "St. Croix Falls",
+    "type": "city",
+    "county": "Polk",
+    "filed_under_county": "Polk",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "48281",
+    "last_submission": "05-06-2026 03:54 PM"
+   },
+   {
+    "name": "Eisenstein",
+    "type": "town",
+    "county": "Price",
+    "filed_under_county": "Price",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "50004",
+    "last_submission": "03-13-2026 02:06 PM"
+   },
+   {
+    "name": "Elk",
+    "type": "town",
+    "county": "Price",
+    "filed_under_county": "Price",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2022,
+     "rate": 4
+    },
+    "co_muni_code": "50006",
+    "last_submission": "04-28-2026 02:29 PM"
+   },
+   {
+    "name": "Lake",
+    "type": "town",
+    "county": "Price",
+    "filed_under_county": "Price",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "50026",
+    "last_submission": "03-04-2026 02:16 PM"
+   },
+   {
+    "name": "Park Falls",
+    "type": "city",
+    "county": "Price",
+    "filed_under_county": "Price",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "50271",
+    "last_submission": "04-20-2026 01:29 PM"
+   },
+   {
+    "name": "Phillips",
+    "type": "city",
+    "county": "Price",
+    "filed_under_county": "Price",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 3,
+     "2021": 3,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 3
+    },
+    "co_muni_code": "50272",
+    "last_submission": "04-30-2026 01:15 PM"
+   },
+   {
+    "name": "Worcester",
+    "type": "town",
+    "county": "Price",
+    "filed_under_county": "Price",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2022,
+     "rate": 4
+    },
+    "co_muni_code": "50034",
+    "last_submission": "04-28-2026 01:15 PM"
+   },
+   {
+    "name": "Ladysmith",
+    "type": "city",
+    "county": "Rusk",
+    "filed_under_county": "Rusk",
+    "status": "inside",
+    "rate": 6,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 6,
+     "2024": 6,
+     "2025": 6
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "54246",
+    "last_submission": "04-28-2026 12:26 PM"
+   },
+   {
+    "name": "Bass Lake",
+    "type": "town",
+    "county": "Sawyer",
+    "filed_under_county": "Sawyer",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2021,
+     "rate": 4
+    },
+    "co_muni_code": "57002",
+    "last_submission": "04-17-2026 06:15 PM"
+   },
+   {
+    "name": "Hayward",
+    "type": "city",
+    "county": "Sawyer",
+    "filed_under_county": "Sawyer",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "57236",
+    "last_submission": "04-20-2026 10:18 AM"
+   },
+   {
+    "name": "Hayward",
+    "type": "town",
+    "county": "Sawyer",
+    "filed_under_county": "Sawyer",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "57010",
+    "last_submission": "04-25-2026 10:21 AM"
+   },
+   {
+    "name": "Hunter",
+    "type": "town",
+    "county": "Sawyer",
+    "filed_under_county": "Sawyer",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "57012",
+    "last_submission": "02-28-2026 10:29 AM"
+   },
+   {
+    "name": "Lenroot",
+    "type": "town",
+    "county": "Sawyer",
+    "filed_under_county": "Sawyer",
+    "status": "inside",
+    "rate": 2,
+    "rates_by_year": {
+     "2020": 2,
+     "2021": 2,
+     "2022": 2,
+     "2023": 2,
+     "2024": 2,
+     "2025": 2
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 2
+    },
+    "co_muni_code": "57014",
+    "last_submission": "05-01-2026 06:36 AM"
+   },
+   {
+    "name": "Round Lake",
+    "type": "town",
+    "county": "Sawyer",
+    "filed_under_county": "Sawyer",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2022,
+     "rate": 4
+    },
+    "co_muni_code": "57024",
+    "last_submission": "04-16-2026 03:26 AM"
+   },
+   {
+    "name": "Medford",
+    "type": "city",
+    "county": "Taylor",
+    "filed_under_county": "Taylor",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "60251",
+    "last_submission": "04-08-2026 09:35 AM"
+   },
+   {
+    "name": "Rib Lake",
+    "type": "village",
+    "county": "Taylor",
+    "filed_under_county": "Taylor",
+    "status": "inside",
+    "rate": 5,
+    "rates_by_year": {
+     "2020": 5,
+     "2021": 5,
+     "2022": 5,
+     "2023": 5,
+     "2024": 5,
+     "2025": 5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 5
+    },
+    "co_muni_code": "60176",
+    "last_submission": "02-18-2026 03:27 PM"
+   },
+   {
+    "name": "Arbor Vitae",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 5.5,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 5.5,
+     "2024": 5.5,
+     "2025": 5.5
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "63002",
+    "last_submission": "04-30-2026 12:30 PM"
+   },
+   {
+    "name": "Boulder Junction",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 5.5,
+    "rates_by_year": {
+     "2020": 5.5,
+     "2021": 5.5,
+     "2022": 5.5,
+     "2023": 5.5,
+     "2024": 5.5,
+     "2025": 5.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 5.5
+    },
+    "co_muni_code": "63004",
+    "last_submission": "04-29-2026 12:46 PM"
+   },
+   {
+    "name": "Cloverland",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2023,
+     "rate": 4.5
+    },
+    "co_muni_code": "63006",
+    "last_submission": "04-27-2026 11:03 AM"
+   },
+   {
+    "name": "Conover",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2024,
+     "rate": 4.5
+    },
+    "co_muni_code": "63008",
+    "last_submission": "04-07-2026 06:41 PM"
+   },
+   {
+    "name": "Eagle River",
+    "type": "city",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "63221",
+    "last_submission": "03-31-2026 08:05 AM"
+   },
+   {
+    "name": "Lincoln",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "63014",
+    "last_submission": "04-23-2026 12:11 PM"
+   },
+   {
+    "name": "Manitowish Waters",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "63016",
+    "last_submission": "04-23-2026 03:44 PM"
+   },
+   {
+    "name": "Phelps",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 2.5,
+    "rates_by_year": {
+     "2024": 2.5,
+     "2025": 2.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2024,
+     "rate": 2.5
+    },
+    "co_muni_code": "63018",
+    "last_submission": "03-24-2026 09:54 AM"
+   },
+   {
+    "name": "Plum Lake",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "63020",
+    "last_submission": "03-04-2026 01:01 PM"
+   },
+   {
+    "name": "Presque Isle",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 4.05,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.05
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "63022",
+    "last_submission": "04-30-2026 10:02 AM"
+   },
+   {
+    "name": "St. Germain",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "63024",
+    "last_submission": "04-25-2026 03:15 PM"
+   },
+   {
+    "name": "Washington",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "63026",
+    "last_submission": "03-06-2026 11:39 AM"
+   },
+   {
+    "name": "Winchester",
+    "type": "town",
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 4.5,
+    "rates_by_year": {
+     "2023": 4.5,
+     "2024": 0,
+     "2025": 4.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2023,
+     "rate": 4.5
+    },
+    "co_muni_code": "63028",
+    "last_submission": "04-28-2026 03:15 PM"
+   },
+   {
+    "name": "Shell Lake",
+    "type": "city",
+    "county": "Washburn",
+    "filed_under_county": "Washburn",
+    "status": "inside",
+    "rate": 5,
+    "rates_by_year": {
+     "2023": 5,
+     "2024": 5,
+     "2025": 5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2023,
+     "rate": 5
+    },
+    "co_muni_code": "65282",
+    "last_submission": "05-01-2026 03:51 PM"
+   },
+   {
+    "name": "Spooner",
+    "type": "city",
+    "county": "Washburn",
+    "filed_under_county": "Washburn",
+    "status": "inside",
+    "rate": 5.5,
+    "rates_by_year": {
+     "2020": 5.5,
+     "2021": 5.5,
+     "2022": 5.5,
+     "2023": 5.5,
+     "2024": 5.5,
+     "2025": 5.5
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 5.5
+    },
+    "co_muni_code": "65281",
+    "last_submission": "02-27-2026 03:41 PM"
+   }
+  ],
+  "unmatched": [
+   "Land O Lakes (town, Vilas County)",
+   "Grand View (town, Bayfield County)",
+   "Rib Mountain (village, Marathon County)"
+  ],
+  "note": "Rates are what each town, village, or city reported on its annual Room Tax Report (Form SL-304), which the Department of Revenue publishes unaudited. Municipalities that filed a rate of zero imposed no room tax and are counted, not listed; a municipality that did not file is not on the department's list. Collections are not published as a table, so they are not shown."
+ }
+}
