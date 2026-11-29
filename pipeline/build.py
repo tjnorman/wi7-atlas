@@ -131,7 +131,16 @@ def run(d: District, only: list[str] | None = None) -> dict:
     # Keep checks contributed by sources that were not re-run in this build.
     previous = load_json(out / "integrity.json") or {}
     run_ids = {c["id"] for c in results}
+    # A source that failed this run keeps its last good file, so it keeps that file's checks too.
+    failed_ids = {sid for name, m in manifest["sources"].items()
+                  if m.get("status") == "stale" and m.get("attempted") and (not only or name in only)
+                  for sid in m.get("sources", [])}
     for c in previous.get("checks", []):
+        if c["id"] not in run_ids and set(c.get("sources", [])) & failed_ids:
+            results.insert(0, dict(c, detail=c["detail"] + " (Kept from the last build that read this source.)"
+                                   if "(Kept from" not in c["detail"] else c["detail"]))
+            run_ids.add(c["id"])
+            continue
         kept = (c["id"] == "acs-labels" and "acs" not in (only or [])) or \
                (c["id"].startswith("irs-") and "irs" not in (only or [])) or \
                (c["id"].startswith("ipeds-") and "colleges" not in (only or [])) or \
