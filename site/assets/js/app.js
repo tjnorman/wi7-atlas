@@ -571,7 +571,7 @@ function roomtaxSection() {
   const kind = (k) => k.charAt(0).toUpperCase() + k.slice(1);
   const earlier = (m) => m.changed_since ? (m.earliest.rate ? `${pc(m.earliest.rate)} in ${m.earliest.year}` : `None in ${m.earliest.year}`) : m.earliest?.year < r.report_year ? `Same since ${m.earliest.year}` : "First reported " + r.report_year;
   const head = `<thead><tr><th>Municipality</th><th>Type</th><th>County</th><th>Rate, ${r.report_year}</th><th>Earlier</th></tr></thead>`;
-  const row = (m) => `<tr><td><b>${F.esc(m.name)}</b>${m.status === "split" ? ' <span class="fine">(partly in the district)</span>' : ""}</td><td>${kind(m.type)}</td><td>${F.esc(m.county)}</td><td>${pc(m.rate)}</td><td>${F.esc(earlier(m))}</td></tr>`;
+  const row = (m) => `<tr><td><b>${F.esc(m.name)}</b>${m.status === "split" ? ' <span class="fine">(partly in the district)</span>' : ""}${m.type_note ? `<br><span class="fine">${F.esc(m.type_note)}</span>` : ""}</td><td>${kind(m.type)}</td><td>${F.esc(m.county)}</td><td>${pc(m.rate)}</td><td>${F.esc(earlier(m))}</td></tr>`;
   const show = () => { const c = sel.value; $("#roomtax-table").innerHTML = head + `<tbody>${r.municipalities.filter((m) => !c || m.county.split(", ").includes(c)).map(row).join("")}</tbody>`; };
   sel.onchange = show;
   show();

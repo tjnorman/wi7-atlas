@@ -851,7 +851,8 @@ def test_roomtax_rates_matched_to_district_municipalities(district, monkeypatch)
     filler = [rec(f"PLACE {i}", "DANE", "TOWN", 5.5, 13000 + i) for i in range(300)]
     y2025 = filler + [rec("ABBOTSFORD", "CLARK", "CITY", 6.0, 10201), rec("HAYWARD", "SAWYER", "TOWN", 5.5, 57018),
                       rec("ST CROIX FALLS", "POLK", "CITY", 8.0, 48281), rec("SPARTA", "MONROE", "CITY", 5.0, 41281),
-                      rec("NOWHERE", "CLARK", "TOWN", 3.0, 10099), rec("DANE", "CLARK", "TOWN", 0, 10012)]
+                      rec("NOWHERE", "CLARK", "TOWN", 3.0, 10099), rec("DANE", "CLARK", "TOWN", 0, 10012),
+                      rec("GRAND VIEW", "BAYFIELD", "TOWN", 6.5, 4024), rec("RIB MOUNTAIN", "MARATHON", "VILLAGE", 5.0, 37150)]
     y2024 = [rec("ABBOTSFORD", "CLARK", "CITY", 5.5, 10201)]
     f = FakeFetcher([(r"publish/2025$", {"result": "ok", "subject": {"comunlist": y2025}}),
                      (r"publish/2024$", {"result": "ok", "subject": {"comunlist": y2024}})])
@@ -862,11 +863,15 @@ def test_roomtax_rates_matched_to_district_municipalities(district, monkeypatch)
         {"name": "St. Croix Falls", "type": "city", "county": "Polk", "status": "inside"},
         {"name": "Sparta", "type": "city", "county": "Monroe", "status": "outside"},
         {"name": "Dane", "type": "town", "county": "Clark", "status": "inside"},
+        {"name": "Grandview", "type": "town", "county": "Bayfield", "status": "inside"},
+        {"name": "Rib Mountain", "type": "town", "county": "Marathon", "status": "inside"},
     ]}}
     payload, sources, checks = roomtax.fetch(f, district, munis)
     names = [m["name"] for m in payload["municipalities"]]
-    assert names == ["Abbotsford", "St. Croix Falls", "Hayward"]
-    abb = payload["municipalities"][0]
+    assert names == ["Grandview", "Abbotsford", "Rib Mountain", "St. Croix Falls", "Hayward"]
+    rib = payload["municipalities"][2]
+    assert rib["type"] == "village" and "village" in rib["type_note"]
+    abb = payload["municipalities"][1]
     assert abb["county"] == "Clark, Marathon" and abb["rate"] == 6.0 and abb["changed_since"] == "2024"
     assert abb["rates_by_year"] == {"2024": 5.5, "2025": 6.0}
     assert payload["years"] == [2024, 2025] and payload["report_year"] == 2025
@@ -878,3 +883,4 @@ def test_roomtax_rates_matched_to_district_municipalities(district, monkeypatch)
     with pytest.raises(ValueError):
         roomtax.fetch(FakeFetcher([(r"publish/2025$", {"result": "ok", "subject": {}})]), district, munis)
     assert roomtax.norm("St. Croix Falls") == roomtax.norm("SAINT CROIX FALLS") == "ST CROIX FALLS"
+    assert roomtax.key("Land O'Lakes") == roomtax.key("LAND O LAKES")

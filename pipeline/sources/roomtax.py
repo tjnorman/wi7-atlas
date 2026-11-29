@@ -44,6 +44,11 @@ def norm(name: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+def key(name: str) -> str:
+    """The name with spaces removed too, so "Grand View" meets "Grandview" and "Land O Lakes" meets "Land O'Lakes"."""
+    return norm(name).replace(" ", "")
+
+
 def records(payload: dict) -> list[dict]:
     """The municipality list inside the department's JSON, or an error that names what changed."""
     subject = payload.get("subject") if isinstance(payload, dict) else None
@@ -64,9 +69,9 @@ def match_index(munis: list[dict]) -> tuple[dict, dict]:
     by_county: dict[tuple[str, str, str], list[dict]] = {}
     by_name: dict[tuple[str, str], list[dict]] = {}
     for m in munis:
-        key = (m["type"], norm(m["name"]))
-        by_county.setdefault((m["county"].upper(),) + key, []).append(m)
-        by_name.setdefault(key, []).append(m)
+        k = (m["type"], key(m["name"]))
+        by_county.setdefault((m["county"].upper(),) + k, []).append(m)
+        by_name.setdefault(k, []).append(m)
     return by_county, by_name
 
 
@@ -74,13 +79,18 @@ def match(rec: dict, by_county: dict, by_name: dict) -> list[dict]:
     kind = TYPES.get(str(rec["municipalityType"]).upper())
     if not kind:
         return []
-    key = (kind, norm(str(rec["municipality"])))
-    hit = by_county.get((str(rec["county"]).upper(),) + key)
+    k = (kind, key(str(rec["municipality"])))
+    county = str(rec["county"]).upper()
+    hit = by_county.get((county,) + k)
     if hit:
         # A city or village in two counties appears once per county in the atlas; keep every part.
-        return by_name[key] if kind != "town" else hit
-    if kind != "town":
-        return by_name.get(key, [])
+        return by_name[k] if kind != "town" else hit
+    if kind != "town" and by_name.get(k):
+        return by_name[k]
+    if kind == "village":
+        # A town that incorporated as a village after the 2020 Census still carries the town's Census record.
+        return [dict(m, incorporated_note=f"The state lists {m['name']} as a village; the 2020 Census geography the atlas uses lists a town.")
+                for m in by_county.get((county, "town", k[1]), [])]
     return []
 
 
@@ -142,7 +152,8 @@ def fetch(fetcher: Fetcher, d: District, municipalities: dict | None) -> tuple[d
         h = history.get(code(r["coMuniCode"]), {})
         first = min(h) if h else latest
         out.append({
-            "name": inside[0]["name"], "type": inside[0]["type"],
+            "name": inside[0]["name"], "type": TYPES.get(str(r["municipalityType"]).upper(), inside[0]["type"]),
+            "type_note": inside[0].get("incorporated_note"),
             "county": ", ".join(sorted({p["county"] for p in inside})),
             "filed_under_county": str(r["county"]).title(),
             "status": "split" if any(p["status"] == "split" for p in inside) else "inside",
