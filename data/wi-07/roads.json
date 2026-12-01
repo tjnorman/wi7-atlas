@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-24T17:03:26+00:00",
+ "generated_at": "2026-12-01T00:13:44+00:00",
  "sources": [
   {
    "id": "wisdot-six-year",
@@ -9,20 +9,20 @@
    "year": "2026",
    "kind": "Data set",
    "query": "https://dotmaps.wi.gov/arcgis/rest/services/agohub/HIGHWAY_PROGRAM_2_4_6_YEAR/MapServer/1/query?where=CONGRESSIONAL_DISTRICT_NUMBERS LIKE '%7%'",
-   "vintage": "Refreshed 2026-11-21",
-   "accessed": "2026-11-24",
+   "vintage": "Refreshed 2026-11-28",
+   "accessed": "2026-12-01",
    "notes": "District tags and cost ranges are WisDOT's. Project counts are by WisDOT project ID.",
-   "apa": "Wisconsin Department of Transportation. (2026). Construction Projects (6 Year), highway improvement program map service [Data set]. Retrieved November 24, 2026, from https://data-wisdot.opendata.arcgis.com/"
+   "apa": "Wisconsin Department of Transportation. (2026). Construction Projects (6 Year), highway improvement program map service [Data set]. Retrieved December 1, 2026, from https://data-wisdot.opendata.arcgis.com/"
   }
  ],
  "district": "wi-07",
  "source_module": "roads",
  "data": {
-  "as_of": "2026-11-21",
+  "as_of": "2026-11-28",
   "total": {
    "projects": 423,
-   "cost_low": 1557050000,
-   "cost_high": 1931049577
+   "cost_low": 1556050000,
+   "cost_high": 1930049577
   },
   "unpriced": 0,
   "by_year": [
@@ -47,8 +47,8 @@
    {
     "year": "2029",
     "projects": 83,
-    "cost_low": 278700000,
-    "cost_high": 353099917
+    "cost_low": 277700000,
+    "cost_high": 352099917
    },
    {
     "year": "2030",
@@ -247,8 +247,8 @@
    {
     "county": "Vilas",
     "projects": 11,
-    "cost_low": 34600000,
-    "cost_high": 43999989
+    "cost_low": 33600000,
+    "cost_high": 42999989
    },
    {
     "county": "Washburn",
@@ -1993,7 +1993,7 @@
     "route": "WIS 040",
     "title": "Bloomer - Bruce",
     "limits": "Sth 64 E To Chippewa/Rusk Co Ln",
-    "miles": 15.04,
+    "miles": 15.1,
     "work": "Construction/rsrf20",
     "cost_low": 7000000,
     "cost_high": 7999999,
@@ -4366,9 +4366,9 @@
     "limits": "St Louis Road - Michigan State Line",
     "miles": 9.65,
     "work": "Const/resurface",
-    "cost_low": 4000000,
-    "cost_high": 4999999,
-    "cost_text": "$4,000,000 - $4,999,999",
+    "cost_low": 3000000,
+    "cost_high": 3999999,
+    "cost_text": "$3,000,000 - $3,999,999",
     "shared_with_districts": []
    },
    {

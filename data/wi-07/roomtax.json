@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T05:17:55+00:00",
+ "generated_at": "2026-12-01T00:13:40+00:00",
  "sources": [
   {
    "id": "wi-dor-room-tax",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://ww2.revenue.wi.gov/VaultPublic/rest/rt/publish/2025 (and report years 2020–2024 for rate history)",
    "vintage": "Report year 2025",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Unaudited, as the department states. The report page reads the same records from this address. Rates as reported under Wis. Stat. § 66.0615.",
-   "apa": "Wisconsin Department of Revenue. (2026). Room tax annual reports (Form SL-304), report year 2025 [Data set]. Retrieved November 29, 2026, from https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html"
+   "apa": "Wisconsin Department of Revenue. (2026). Room tax annual reports (Form SL-304), report year 2025 [Data set]. Retrieved December 1, 2026, from https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html"
   }
  ],
  "district": "wi-07",
@@ -27,11 +27,11 @@
    2024,
    2025
   ],
-  "count": 96,
+  "count": 99,
   "by_type": {
-   "town": 55,
+   "town": 57,
    "city": 32,
-   "village": 9
+   "village": 10
   },
   "district_municipalities": 607,
   "rate_summary": {
@@ -39,14 +39,15 @@
    "max": 8,
    "median": 5.5,
    "most_common": 8,
-   "most_common_count": 18
+   "most_common_count": 20
   },
-  "changed": 26,
+  "changed": 27,
   "filed_zero": 171,
   "municipalities": [
    {
     "name": "La Pointe",
     "type": "town",
+    "type_note": null,
     "county": "Ashland",
     "filed_under_county": "Ashland",
     "status": "inside",
@@ -70,6 +71,7 @@
    {
     "name": "Ashland",
     "type": "city",
+    "type_note": null,
     "county": "Ashland, Bayfield",
     "filed_under_county": "Ashland",
     "status": "inside",
@@ -93,6 +95,7 @@
    {
     "name": "Barron",
     "type": "city",
+    "type_note": null,
     "county": "Barron",
     "filed_under_county": "Barron",
     "status": "inside",
@@ -116,6 +119,7 @@
    {
     "name": "Rice Lake",
     "type": "city",
+    "type_note": null,
     "county": "Barron",
     "filed_under_county": "Barron",
     "status": "inside",
@@ -139,6 +143,7 @@
    {
     "name": "Turtle Lake",
     "type": "village",
+    "type_note": null,
     "county": "Barron, Polk",
     "filed_under_county": "Barron",
     "status": "inside",
@@ -162,6 +167,7 @@
    {
     "name": "Bayfield",
     "type": "city",
+    "type_note": null,
     "county": "Bayfield",
     "filed_under_county": "Bayfield",
     "status": "inside",
@@ -185,6 +191,7 @@
    {
     "name": "Bayfield",
     "type": "town",
+    "type_note": null,
     "county": "Bayfield",
     "filed_under_county": "Bayfield",
     "status": "inside",
@@ -208,6 +215,7 @@
    {
     "name": "Bayview",
     "type": "town",
+    "type_note": null,
     "county": "Bayfield",
     "filed_under_county": "Bayfield",
     "status": "inside",
@@ -231,6 +239,7 @@
    {
     "name": "Cable",
     "type": "town",
+    "type_note": null,
     "county": "Bayfield",
     "filed_under_county": "Bayfield",
     "status": "inside",
@@ -254,6 +263,7 @@
    {
     "name": "Drummond",
     "type": "town",
+    "type_note": null,
     "county": "Bayfield",
     "filed_under_county": "Bayfield",
     "status": "inside",
@@ -277,6 +287,7 @@
    {
     "name": "Eileen",
     "type": "town",
+    "type_note": null,
     "county": "Bayfield",
     "filed_under_county": "Bayfield",
     "status": "inside",
@@ -298,8 +309,33 @@
     "last_submission": "04-19-2026 02:43 PM"
    },
    {
+    "name": "Grandview",
+    "type": "town",
+    "type_note": null,
+    "county": "Bayfield",
+    "filed_under_county": "Bayfield",
+    "status": "inside",
+    "rate": 4,
+    "rates_by_year": {
+     "2020": 4,
+     "2021": 4,
+     "2022": 4,
+     "2023": 4,
+     "2024": 4,
+     "2025": 4
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2020,
+     "rate": 4
+    },
+    "co_muni_code": "04021",
+    "last_submission": "03-17-2026 10:52 AM"
+   },
+   {
     "name": "Hughes",
     "type": "town",
+    "type_note": null,
     "county": "Bayfield",
     "filed_under_county": "Bayfield",
     "status": "inside",
@@ -323,6 +359,7 @@
    {
     "name": "Iron River",
     "type": "town",
+    "type_note": null,
     "county": "Bayfield",
     "filed_under_county": "Bayfield",
     "status": "inside",
@@ -346,6 +383,7 @@
    {
     "name": "Namakagon",
     "type": "town",
+    "type_note": null,
     "county": "Bayfield",
     "filed_under_county": "Bayfield",
     "status": "inside",
@@ -369,6 +407,7 @@
    {
     "name": "Washburn",
     "type": "city",
+    "type_note": null,
     "county": "Bayfield",
     "filed_under_county": "Bayfield",
     "status": "inside",
@@ -392,6 +431,7 @@
    {
     "name": "Meenon",
     "type": "town",
+    "type_note": null,
     "county": "Burnett",
     "filed_under_county": "Burnett",
     "status": "inside",
@@ -412,6 +452,7 @@
    {
     "name": "Oakland",
     "type": "town",
+    "type_note": null,
     "county": "Burnett",
     "filed_under_county": "Burnett",
     "status": "inside",
@@ -432,6 +473,7 @@
    {
     "name": "Sand Lake",
     "type": "town",
+    "type_note": null,
     "county": "Burnett",
     "filed_under_county": "Burnett",
     "status": "inside",
@@ -452,6 +494,7 @@
    {
     "name": "Siren",
     "type": "town",
+    "type_note": null,
     "county": "Burnett",
     "filed_under_county": "Burnett",
     "status": "inside",
@@ -473,6 +516,7 @@
    {
     "name": "Siren",
     "type": "village",
+    "type_note": null,
     "county": "Burnett",
     "filed_under_county": "Burnett",
     "status": "inside",
@@ -496,6 +540,7 @@
    {
     "name": "Swiss",
     "type": "town",
+    "type_note": null,
     "county": "Burnett",
     "filed_under_county": "Burnett",
     "status": "inside",
@@ -516,6 +561,7 @@
    {
     "name": "Union",
     "type": "town",
+    "type_note": null,
     "county": "Burnett",
     "filed_under_county": "Burnett",
     "status": "inside",
@@ -536,6 +582,7 @@
    {
     "name": "Webster",
     "type": "village",
+    "type_note": null,
     "county": "Burnett",
     "filed_under_county": "Burnett",
     "status": "inside",
@@ -556,6 +603,7 @@
    {
     "name": "Stanley",
     "type": "city",
+    "type_note": null,
     "county": "Chippewa, Clark",
     "filed_under_county": "Chippewa",
     "status": "inside",
@@ -579,6 +627,7 @@
    {
     "name": "Neillsville",
     "type": "city",
+    "type_note": null,
     "county": "Clark",
     "filed_under_county": "Clark",
     "status": "inside",
@@ -602,6 +651,7 @@
    {
     "name": "Thorp",
     "type": "city",
+    "type_note": null,
     "county": "Clark",
     "filed_under_county": "Clark",
     "status": "inside",
@@ -625,6 +675,7 @@
    {
     "name": "Abbotsford",
     "type": "city",
+    "type_note": null,
     "county": "Clark, Marathon",
     "filed_under_county": "Clark",
     "status": "inside",
@@ -648,6 +699,7 @@
    {
     "name": "Solon Springs",
     "type": "town",
+    "type_note": null,
     "county": "Douglas",
     "filed_under_county": "Douglas",
     "status": "inside",
@@ -668,6 +720,7 @@
    {
     "name": "Solon Springs",
     "type": "village",
+    "type_note": null,
     "county": "Douglas",
     "filed_under_county": "Douglas",
     "status": "inside",
@@ -691,6 +744,7 @@
    {
     "name": "Superior",
     "type": "city",
+    "type_note": null,
     "county": "Douglas",
     "filed_under_county": "Douglas",
     "status": "inside",
@@ -714,6 +768,7 @@
    {
     "name": "Alvin",
     "type": "town",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -734,6 +789,7 @@
    {
     "name": "Blackwell",
     "type": "town",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -753,6 +809,7 @@
    {
     "name": "Caswell",
     "type": "town",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -772,6 +829,7 @@
    {
     "name": "Crandon",
     "type": "city",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -795,6 +853,7 @@
    {
     "name": "Crandon",
     "type": "town",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -813,6 +872,7 @@
    {
     "name": "Freedom",
     "type": "town",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -833,6 +893,7 @@
    {
     "name": "Hiles",
     "type": "town",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -856,6 +917,7 @@
    {
     "name": "Laona",
     "type": "town",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -879,6 +941,7 @@
    {
     "name": "Lincoln",
     "type": "town",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -902,6 +965,7 @@
    {
     "name": "Nashville",
     "type": "town",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -925,6 +989,7 @@
    {
     "name": "Ross",
     "type": "town",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -944,6 +1009,7 @@
    {
     "name": "Wabeno",
     "type": "town",
+    "type_note": null,
     "county": "Forest",
     "filed_under_county": "Forest",
     "status": "inside",
@@ -967,6 +1033,7 @@
    {
     "name": "Hurley",
     "type": "city",
+    "type_note": null,
     "county": "Iron",
     "filed_under_county": "Iron",
     "status": "inside",
@@ -990,6 +1057,7 @@
    {
     "name": "Kimball",
     "type": "town",
+    "type_note": null,
     "county": "Iron",
     "filed_under_county": "Iron",
     "status": "inside",
@@ -1013,6 +1081,7 @@
    {
     "name": "Mercer",
     "type": "town",
+    "type_note": null,
     "county": "Iron",
     "filed_under_county": "Iron",
     "status": "inside",
@@ -1036,6 +1105,7 @@
    {
     "name": "Montreal",
     "type": "city",
+    "type_note": null,
     "county": "Iron",
     "filed_under_county": "Iron",
     "status": "inside",
@@ -1059,6 +1129,7 @@
    {
     "name": "Antigo",
     "type": "city",
+    "type_note": null,
     "county": "Langlade",
     "filed_under_county": "Langlade",
     "status": "inside",
@@ -1082,6 +1153,7 @@
    {
     "name": "Merrill",
     "type": "city",
+    "type_note": null,
     "county": "Lincoln",
     "filed_under_county": "Lincoln",
     "status": "inside",
@@ -1105,6 +1177,7 @@
    {
     "name": "Tomahawk",
     "type": "city",
+    "type_note": null,
     "county": "Lincoln",
     "filed_under_county": "Lincoln",
     "status": "inside",
@@ -1128,6 +1201,7 @@
    {
     "name": "Mosinee",
     "type": "city",
+    "type_note": null,
     "county": "Marathon",
     "filed_under_county": "Marathon",
     "status": "inside",
@@ -1149,8 +1223,30 @@
     "last_submission": "04-28-2026 05:06 PM"
    },
    {
+    "name": "Rib Mountain",
+    "type": "village",
+    "type_note": "The state lists Rib Mountain as a village; the 2020 Census geography the atlas uses lists a town.",
+    "county": "Marathon",
+    "filed_under_county": "Marathon",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2023": 8,
+     "2024": 8,
+     "2025": 8
+    },
+    "changed_since": null,
+    "earliest": {
+     "year": 2023,
+     "rate": 8
+    },
+    "co_muni_code": "37168",
+    "last_submission": "03-30-2026 03:19 PM"
+   },
+   {
     "name": "Rothschild",
     "type": "village",
+    "type_note": null,
     "county": "Marathon",
     "filed_under_county": "Marathon",
     "status": "inside",
@@ -1174,6 +1270,7 @@
    {
     "name": "Schofield",
     "type": "city",
+    "type_note": null,
     "county": "Marathon",
     "filed_under_county": "Marathon",
     "status": "inside",
@@ -1197,6 +1294,7 @@
    {
     "name": "Wausau",
     "type": "city",
+    "type_note": null,
     "county": "Marathon",
     "filed_under_county": "Marathon",
     "status": "inside",
@@ -1220,6 +1318,7 @@
    {
     "name": "Weston",
     "type": "village",
+    "type_note": null,
     "county": "Marathon",
     "filed_under_county": "Marathon",
     "status": "inside",
@@ -1243,6 +1342,7 @@
    {
     "name": "Marshfield",
     "type": "city",
+    "type_note": null,
     "county": "Marathon, Wood",
     "filed_under_county": "Wood",
     "status": "inside",
@@ -1266,6 +1366,7 @@
    {
     "name": "Tomah",
     "type": "city",
+    "type_note": null,
     "county": "Monroe",
     "filed_under_county": "Monroe",
     "status": "split",
@@ -1289,6 +1390,7 @@
    {
     "name": "Hazelhurst",
     "type": "town",
+    "type_note": null,
     "county": "Oneida",
     "filed_under_county": "Oneida",
     "status": "inside",
@@ -1309,6 +1411,7 @@
    {
     "name": "Minocqua",
     "type": "town",
+    "type_note": null,
     "county": "Oneida",
     "filed_under_county": "Oneida",
     "status": "inside",
@@ -1332,6 +1435,7 @@
    {
     "name": "Pelican",
     "type": "town",
+    "type_note": null,
     "county": "Oneida",
     "filed_under_county": "Oneida",
     "status": "inside",
@@ -1355,6 +1459,7 @@
    {
     "name": "Rhinelander",
     "type": "city",
+    "type_note": null,
     "county": "Oneida",
     "filed_under_county": "Oneida",
     "status": "inside",
@@ -1378,6 +1483,7 @@
    {
     "name": "Three Lakes",
     "type": "town",
+    "type_note": null,
     "county": "Oneida",
     "filed_under_county": "Oneida",
     "status": "inside",
@@ -1401,6 +1507,7 @@
    {
     "name": "Woodruff",
     "type": "town",
+    "type_note": null,
     "county": "Oneida",
     "filed_under_county": "Oneida",
     "status": "inside",
@@ -1424,6 +1531,7 @@
    {
     "name": "Amery",
     "type": "city",
+    "type_note": null,
     "county": "Polk",
     "filed_under_county": "Polk",
     "status": "inside",
@@ -1447,6 +1555,7 @@
    {
     "name": "Luck",
     "type": "village",
+    "type_note": null,
     "county": "Polk",
     "filed_under_county": "Polk",
     "status": "inside",
@@ -1470,6 +1579,7 @@
    {
     "name": "Osceola",
     "type": "village",
+    "type_note": null,
     "county": "Polk",
     "filed_under_county": "Polk",
     "status": "inside",
@@ -1493,6 +1603,7 @@
    {
     "name": "St. Croix Falls",
     "type": "city",
+    "type_note": null,
     "county": "Polk",
     "filed_under_county": "Polk",
     "status": "inside",
@@ -1516,6 +1627,7 @@
    {
     "name": "Eisenstein",
     "type": "town",
+    "type_note": null,
     "county": "Price",
     "filed_under_county": "Price",
     "status": "inside",
@@ -1539,6 +1651,7 @@
    {
     "name": "Elk",
     "type": "town",
+    "type_note": null,
     "county": "Price",
     "filed_under_county": "Price",
     "status": "inside",
@@ -1560,6 +1673,7 @@
    {
     "name": "Lake",
     "type": "town",
+    "type_note": null,
     "county": "Price",
     "filed_under_county": "Price",
     "status": "inside",
@@ -1583,6 +1697,7 @@
    {
     "name": "Park Falls",
     "type": "city",
+    "type_note": null,
     "county": "Price",
     "filed_under_county": "Price",
     "status": "inside",
@@ -1606,6 +1721,7 @@
    {
     "name": "Phillips",
     "type": "city",
+    "type_note": null,
     "county": "Price",
     "filed_under_county": "Price",
     "status": "inside",
@@ -1629,6 +1745,7 @@
    {
     "name": "Worcester",
     "type": "town",
+    "type_note": null,
     "county": "Price",
     "filed_under_county": "Price",
     "status": "inside",
@@ -1650,6 +1767,7 @@
    {
     "name": "Ladysmith",
     "type": "city",
+    "type_note": null,
     "county": "Rusk",
     "filed_under_county": "Rusk",
     "status": "inside",
@@ -1673,6 +1791,7 @@
    {
     "name": "Bass Lake",
     "type": "town",
+    "type_note": null,
     "county": "Sawyer",
     "filed_under_county": "Sawyer",
     "status": "inside",
@@ -1695,6 +1814,7 @@
    {
     "name": "Hayward",
     "type": "city",
+    "type_note": null,
     "county": "Sawyer",
     "filed_under_county": "Sawyer",
     "status": "inside",
@@ -1718,6 +1838,7 @@
    {
     "name": "Hayward",
     "type": "town",
+    "type_note": null,
     "county": "Sawyer",
     "filed_under_county": "Sawyer",
     "status": "inside",
@@ -1741,6 +1862,7 @@
    {
     "name": "Hunter",
     "type": "town",
+    "type_note": null,
     "county": "Sawyer",
     "filed_under_county": "Sawyer",
     "status": "inside",
@@ -1764,6 +1886,7 @@
    {
     "name": "Lenroot",
     "type": "town",
+    "type_note": null,
     "county": "Sawyer",
     "filed_under_county": "Sawyer",
     "status": "inside",
@@ -1787,6 +1910,7 @@
    {
     "name": "Round Lake",
     "type": "town",
+    "type_note": null,
     "county": "Sawyer",
     "filed_under_county": "Sawyer",
     "status": "inside",
@@ -1808,6 +1932,7 @@
    {
     "name": "Medford",
     "type": "city",
+    "type_note": null,
     "county": "Taylor",
     "filed_under_county": "Taylor",
     "status": "inside",
@@ -1831,6 +1956,7 @@
    {
     "name": "Rib Lake",
     "type": "village",
+    "type_note": null,
     "county": "Taylor",
     "filed_under_county": "Taylor",
     "status": "inside",
@@ -1854,6 +1980,7 @@
    {
     "name": "Arbor Vitae",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -1877,6 +2004,7 @@
    {
     "name": "Boulder Junction",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -1900,6 +2028,7 @@
    {
     "name": "Cloverland",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -1920,6 +2049,7 @@
    {
     "name": "Conover",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -1939,6 +2069,7 @@
    {
     "name": "Eagle River",
     "type": "city",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -1960,8 +2091,33 @@
     "last_submission": "03-31-2026 08:05 AM"
    },
    {
+    "name": "Land O'Lakes",
+    "type": "town",
+    "type_note": null,
+    "county": "Vilas",
+    "filed_under_county": "Vilas",
+    "status": "inside",
+    "rate": 8,
+    "rates_by_year": {
+     "2020": 4.5,
+     "2021": 4.5,
+     "2022": 4.5,
+     "2023": 4.5,
+     "2024": 4.5,
+     "2025": 8
+    },
+    "changed_since": "2020",
+    "earliest": {
+     "year": 2020,
+     "rate": 4.5
+    },
+    "co_muni_code": "63012",
+    "last_submission": "04-16-2026 02:06 PM"
+   },
+   {
     "name": "Lincoln",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -1985,6 +2141,7 @@
    {
     "name": "Manitowish Waters",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -2008,6 +2165,7 @@
    {
     "name": "Phelps",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -2027,6 +2185,7 @@
    {
     "name": "Plum Lake",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -2050,6 +2209,7 @@
    {
     "name": "Presque Isle",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -2073,6 +2233,7 @@
    {
     "name": "St. Germain",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -2096,6 +2257,7 @@
    {
     "name": "Washington",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -2119,6 +2281,7 @@
    {
     "name": "Winchester",
     "type": "town",
+    "type_note": null,
     "county": "Vilas",
     "filed_under_county": "Vilas",
     "status": "inside",
@@ -2139,6 +2302,7 @@
    {
     "name": "Shell Lake",
     "type": "city",
+    "type_note": null,
     "county": "Washburn",
     "filed_under_county": "Washburn",
     "status": "inside",
@@ -2159,6 +2323,7 @@
    {
     "name": "Spooner",
     "type": "city",
+    "type_note": null,
     "county": "Washburn",
     "filed_under_county": "Washburn",
     "status": "inside",
@@ -2180,11 +2345,7 @@
     "last_submission": "02-27-2026 03:41 PM"
    }
   ],
-  "unmatched": [
-   "Land O Lakes (town, Vilas County)",
-   "Grand View (town, Bayfield County)",
-   "Rib Mountain (village, Marathon County)"
-  ],
+  "unmatched": [],
   "note": "Rates are what each town, village, or city reported on its annual Room Tax Report (Form SL-304), which the Department of Revenue publishes unaudited. Municipalities that filed a rate of zero imposed no room tax and are counted, not listed; a municipality that did not file is not on the department's list. Collections are not published as a table, so they are not shown."
  }
 }

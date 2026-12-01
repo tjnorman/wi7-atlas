@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T05:27:37+00:00",
+ "generated_at": "2026-12-01T00:13:44+00:00",
  "summary": {
-  "total": 30,
-  "pass": 30,
+  "total": 33,
+  "pass": 33,
   "ok": true
  },
  "checks": [
@@ -105,6 +105,16 @@
    "detail": "SSA states that its 2025 tables use district definitions for the 119th Congress; this atlas uses the 119th."
   },
   {
+   "id": "election-sources-agree",
+   "title": "Two election compilations agree on the same race",
+   "status": "pass",
+   "detail": "2018 general election: MIT Election Lab has Sean P. Duffy with 194,061 votes; the FEC compilation has Sean P. Duffy with 194,061 votes (tolerance 0.2%).",
+   "sources": [
+    "medsl-house",
+    "fec-results"
+   ]
+  },
+  {
    "id": "ipeds-labels",
    "title": "College directory variables match the IPEDS dictionary",
    "status": "pass",
@@ -141,6 +151,34 @@
     "in_district": 607
    },
    "detail": "607 municipalities are in the district or split by its line (51 cities, 90 villages, 466 towns), across 26 of 26 counties."
+  },
+  {
+   "id": "roomtax-layout",
+   "title": "Room tax list has the expected shape and believable rates",
+   "status": "pass",
+   "sources": [
+    "wi-dor-room-tax"
+   ],
+   "values": {
+    "statewide_records": 976,
+    "with_a_tax": 392,
+    "rates_numeric": true,
+    "above_8_percent": 22
+   },
+   "detail": "Report year 2025: 976 municipalities statewide filed a report, 392 with a rate above zero; every rate is between 0 and 15 percent. 22 report a rate above the usual 8 percent cap, which state law allows for taxes in place before May 13, 1994."
+  },
+  {
+   "id": "roomtax-match",
+   "title": "Every room tax record in a district county is placed",
+   "status": "pass",
+   "sources": [
+    "wi-dor-room-tax"
+   ],
+   "values": {
+    "matched_in_district": 99,
+    "unmatched": 0
+   },
+   "detail": "99 district municipalities report a room tax for 2025. Every record filed under a district county matched the atlas's municipality list."
   },
   {
    "id": "fcc-layout",
@@ -306,7 +344,7 @@
    "id": "usaspending-total",
    "title": "Two USAspending endpoints report the same district total for the last full fiscal year",
    "status": "pass",
-   "detail": "FY2026: spending over time $5,736,702,979; spending by geography $5,736,702,979 (tolerance 1%).",
+   "detail": "FY2026: spending over time $5,738,340,566; spending by geography $5,738,340,566 (tolerance 1%).",
    "sources": [
     "usaspending"
    ],

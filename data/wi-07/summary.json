@@ -11,7 +11,7 @@
   "live_proxy": null,
   "congress": 119
  },
- "built_at": "2026-11-29T05:27:37+00:00",
+ "built_at": "2026-12-01T00:13:44+00:00",
  "headline": [
   {
    "id": "population",
@@ -88,7 +88,7 @@
   {
    "id": "federal",
    "label": "Federal awards, FY2026",
-   "value": 5736702979.14,
+   "value": 5738340566.26,
    "display": "$5.74 billion",
    "source": "usaspending",
    "note": "Obligations by place of performance",
@@ -202,7 +202,7 @@
    "jobs": 7864,
    "avg_annual_pay": 53468,
    "top_private_sector": "Education and health services",
-   "federal_awards": 168259747.56
+   "federal_awards": 168425155.65
   },
   {
    "fips": "55005",
@@ -247,7 +247,7 @@
    "jobs": 21222,
    "avg_annual_pay": 49920,
    "top_private_sector": "Manufacturing",
-   "federal_awards": 398985324.5
+   "federal_awards": 399124943.54
   },
   {
    "fips": "55007",
@@ -337,7 +337,7 @@
    "jobs": 5212,
    "avg_annual_pay": 46693,
    "top_private_sector": "Manufacturing",
-   "federal_awards": 208085076.5
+   "federal_awards": 208258771.59
   },
   {
    "fips": "55017",
@@ -382,7 +382,7 @@
    "jobs": 27224,
    "avg_annual_pay": 55235,
    "top_private_sector": "Trade, transportation, and utilities",
-   "federal_awards": 495802321.13
+   "federal_awards": 496423273.51
   },
   {
    "fips": "55019",
@@ -472,7 +472,7 @@
    "jobs": 15643,
    "avg_annual_pay": 53570,
    "top_private_sector": "Trade, transportation, and utilities",
-   "federal_awards": 389150932.86
+   "federal_awards": 390246997.24
   },
   {
    "fips": "55037",
@@ -697,7 +697,7 @@
    "jobs": 9194,
    "avg_annual_pay": 53282,
    "top_private_sector": "Manufacturing",
-   "federal_awards": 249869789.51
+   "federal_awards": 250051214.51
   },
   {
    "fips": "55067",
@@ -832,7 +832,7 @@
    "jobs": 69778,
    "avg_annual_pay": 60545,
    "top_private_sector": "Manufacturing",
-   "federal_awards": 983617992.39
+   "federal_awards": 983680792.91
   },
   {
    "fips": "55081",
@@ -877,7 +877,7 @@
    "jobs": 21034,
    "avg_annual_pay": 55616,
    "top_private_sector": "Trade, transportation, and utilities",
-   "federal_awards": 472955005.5
+   "federal_awards": 473102815.02
   },
   {
    "fips": "55085",
@@ -1388,9 +1388,9 @@
    "kind": "Data set",
    "query": "https://transition.fcc.gov/fcc-bin/fmq?state=WI&serv=FM&status=L&list=4 (and amq, tvq)",
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": "Licensing records as of the retrieval date; the FCC updates them continuously. The output has no column names, so each row's layout is checked before use. Coordinates are transmitter sites.",
-   "apa": "Federal Communications Commission, Media Bureau. (2026). AM Query, FM Query, and TV Query: licensed broadcast stations [Data set]. Retrieved November 24, 2026, from https://www.fcc.gov/media/radio/am-query"
+   "apa": "Federal Communications Commission, Media Bureau. (2026). AM Query, FM Query, and TV Query: licensed broadcast stations [Data set]. Retrieved December 1, 2026, from https://www.fcc.gov/media/radio/am-query"
   },
   {
    "id": "fec",
@@ -1401,9 +1401,9 @@
    "kind": "Data set",
    "query": "https://api.open.fec.gov/v1/candidates/totals/?election_year=...&office=H&state=WI&district=07",
    "vintage": null,
-   "accessed": "2026-11-27",
+   "accessed": "2026-12-01",
    "notes": "Totals cover each candidate's principal campaign committee for the two-year cycle, through its latest report.",
-   "apa": "Federal Election Commission. (2026). Candidate financial totals, U.S. House [Data set]. Retrieved November 27, 2026, from https://www.fec.gov/data/elections/house/WI/07/2026/"
+   "apa": "Federal Election Commission. (2026). Candidate financial totals, U.S. House [Data set]. Retrieved December 1, 2026, from https://www.fec.gov/data/elections/house/WI/07/2026/"
   },
   {
    "id": "fec-results",
@@ -1414,9 +1414,9 @@
    "kind": "Data set",
    "query": "https://www.fec.gov/resources/cms-content/documents/federalelectionsYYYY.xlsx",
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": "Official, certified results as reported by state election offices.",
-   "apa": "Federal Election Commission. (2023). Federal Elections: Election results for the U.S. Senate and the U.S. House of Representatives (2018, 2020, 2022) [Data set]. Retrieved November 24, 2026, from https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/"
+   "apa": "Federal Election Commission. (2023). Federal Elections: Election results for the U.S. Senate and the U.S. House of Representatives (2018, 2020, 2022) [Data set]. Retrieved December 1, 2026, from https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/"
   },
   {
    "id": "irs-soi-cd",
@@ -1427,9 +1427,9 @@
    "kind": "Data set",
    "query": "https://www.irs.gov/pub/irs-soi/23incd.csv",
    "vintage": "Tax year 2023",
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": "Totals from individual income tax returns (Form 1040) filed during the following calendar year. The IRS assigns returns to districts by the ZIP code on the return. Amounts are published in thousands of dollars. This is not all federal tax: employer payroll taxes, corporate, excise, and estate taxes are not published by congressional district.",
-   "apa": "Internal Revenue Service, Statistics of Income Division. (2026). Individual income tax returns: Congressional district data, tax year 2023 [Data set]. Retrieved November 24, 2026, from https://www.irs.gov/statistics/soi-tax-stats-data-by-congressional-district-2023"
+   "apa": "Internal Revenue Service, Statistics of Income Division. (2026). Individual income tax returns: Congressional district data, tax year 2023 [Data set]. Retrieved December 1, 2026, from https://www.irs.gov/statistics/soi-tax-stats-data-by-congressional-district-2023"
   },
   {
    "id": "medsl-house",
@@ -1440,9 +1440,9 @@
    "kind": "Data set",
    "query": "https://raw.githubusercontent.com/MEDSL/constituency-returns/HEAD/1976-2018-house.csv",
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": "Compiled from official state results. General elections only; special elections excluded.",
-   "apa": "MIT Election Data and Science Lab. (2019). U.S. House 1976-2018 (constituency returns) [Data set]. Retrieved November 24, 2026, from https://github.com/MEDSL/constituency-returns"
+   "apa": "MIT Election Data and Science Lab. (2019). U.S. House 1976-2018 (constituency returns) [Data set]. Retrieved December 1, 2026, from https://github.com/MEDSL/constituency-returns"
   },
   {
    "id": "mndot-blatnik-2026-10-30",
@@ -1453,9 +1453,9 @@
    "kind": "Press release",
    "query": null,
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "Minnesota Department of Transportation. (2026, October 30). Pavement marking, traffic signal work coming as part of Blatnik project [Press release]. Retrieved November 24, 2026, from https://www.dot.state.mn.us/news/2026/10/30-d1-blatnik.html"
+   "apa": "Minnesota Department of Transportation. (2026, October 30). Pavement marking, traffic signal work coming as part of Blatnik project [Press release]. Retrieved December 1, 2026, from https://www.dot.state.mn.us/news/2026/10/30-d1-blatnik.html"
   },
   {
    "id": "nces-ipeds-hd",
@@ -1466,9 +1466,9 @@
    "kind": "Data set",
    "query": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
    "vintage": "HD2024",
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": "The directory of institutions that take part in federal student aid programs. An institution appears once, at its main address; branch campuses that do not report separately are not listed.",
-   "apa": "National Center for Education Statistics. (2025). Integrated Postsecondary Education Data System (IPEDS): Institutional Characteristics directory file, HD2024 [Data set]. Retrieved November 24, 2026, from https://nces.ed.gov/ipeds/use-the-data"
+   "apa": "National Center for Education Statistics. (2025). Integrated Postsecondary Education Data System (IPEDS): Institutional Characteristics directory file, HD2024 [Data set]. Retrieved December 1, 2026, from https://nces.ed.gov/ipeds/use-the-data"
   },
   {
    "id": "northland-closure",
@@ -1479,9 +1479,9 @@
    "kind": "Press release",
    "query": null,
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "Northland College. (2025). Northland College Board of Trustees votes to close the college at end of academic year [Press release]. Retrieved November 24, 2026, from https://www.northland.edu/closure"
+   "apa": "Northland College. (2025). Northland College Board of Trustees votes to close the college at end of academic year [Press release]. Retrieved December 1, 2026, from https://www.northland.edu/closure"
   },
   {
    "id": "clerk-members",
@@ -1492,9 +1492,9 @@
    "kind": "Data set",
    "query": null,
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "Office of the Clerk, U.S. House of Representatives. (2026). Member data (XML) [Data set]. Retrieved November 24, 2026, from https://clerk.house.gov/xml/lists/MemberData.xml"
+   "apa": "Office of the Clerk, U.S. House of Representatives. (2026). Member data (XML) [Data set]. Retrieved December 1, 2026, from https://clerk.house.gov/xml/lists/MemberData.xml"
   },
   {
    "id": "clerk-votes",
@@ -1505,9 +1505,9 @@
    "kind": "Data set",
    "query": "https://clerk.house.gov/evs/2017/rollNNN.xml",
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "Office of the Clerk, U.S. House of Representatives. (2026). Roll call votes, 115th to 119th Congresses (2017 to 2026) [Data set]. Retrieved November 24, 2026, from https://clerk.house.gov/Votes"
+   "apa": "Office of the Clerk, U.S. House of Representatives. (2026). Roll call votes, 115th to 119th Congresses (2017 to 2026) [Data set]. Retrieved December 1, 2026, from https://clerk.house.gov/Votes"
   },
   {
    "id": "open-eagle-eye",
@@ -1518,9 +1518,9 @@
    "kind": "Data set",
    "query": "https://raw.githubusercontent.com/stuchapin909/Open-Eagle-Eye/master/cameras.json",
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": "A volunteer-maintained list of public still-image cameras, published under the MIT licence. The atlas keeps name, position, and address only. Images belong to the agency that runs each camera and load from that agency. The registry does not list every camera an agency operates.",
-   "apa": "Open Eagle Eye (stuchapin909). (2026). Public camera registry [Data set]. Retrieved November 24, 2026, from https://github.com/stuchapin909/Open-Eagle-Eye"
+   "apa": "Open Eagle Eye (stuchapin909). (2026). Public camera registry [Data set]. Retrieved December 1, 2026, from https://github.com/stuchapin909/Open-Eagle-Eye"
   },
   {
    "id": "ssa-cong-stats",
@@ -1544,9 +1544,9 @@
    "kind": "Data set",
    "query": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": "Public-domain data maintained by volunteers and cross-checked against the Clerk of the House.",
-   "apa": "The @unitedstates project. (2026). congress-legislators: Members of the United States Congress, 1789 to present [Data set]. Retrieved November 24, 2026, from https://github.com/unitedstates/congress-legislators"
+   "apa": "The @unitedstates project. (2026). congress-legislators: Members of the United States Congress, 1789 to present [Data set]. Retrieved December 1, 2026, from https://github.com/unitedstates/congress-legislators"
   },
   {
    "id": "bls-laus",
@@ -1557,9 +1557,9 @@
    "kind": "Data set",
    "query": "https://api.bls.gov/publicAPI/v1/timeseries/data/ (series LAUCN550030000000003, LAUCN550050000000003, LAUCN550070000000003, ...)",
    "vintage": null,
-   "accessed": "2026-11-27",
+   "accessed": "2026-12-01",
    "notes": "The most recent month is preliminary and is revised the following month.",
-   "apa": "U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: county, state, and national unemployment rates, not seasonally adjusted [Data set]. Retrieved November 27, 2026, from https://www.bls.gov/lau/"
+   "apa": "U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: county, state, and national unemployment rates, not seasonally adjusted [Data set]. Retrieved December 1, 2026, from https://www.bls.gov/lau/"
   },
   {
    "id": "bls-qcew",
@@ -1570,9 +1570,9 @@
    "kind": "Data set",
    "query": "https://data.bls.gov/cew/data/api/2025/a/area/55XXX.csv",
    "vintage": "2025 annual averages",
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": "Covers jobs insured under unemployment insurance; counts jobs by where people work, not where they live.",
-   "apa": "U.S. Bureau of Labor Statistics. (2026). Quarterly Census of Employment and Wages: 2025 annual averages by county [Data set]. Retrieved November 24, 2026, from https://www.bls.gov/cew/"
+   "apa": "U.S. Bureau of Labor Statistics. (2026). Quarterly Census of Employment and Wages: 2025 annual averages by county [Data set]. Retrieved December 1, 2026, from https://www.bls.gov/cew/"
   },
   {
    "id": "census-rel",
@@ -1583,9 +1583,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/cd-sld/tab20_cd11920_county20_st55.txt",
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "U.S. Census Bureau. (2024). 119th Congressional District to 2020 county relationship file (Wisconsin) [Data set]. Retrieved November 24, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html"
+   "apa": "U.S. Census Bureau. (2024). 119th Congressional District to 2020 county relationship file (Wisconsin) [Data set]. Retrieved December 1, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html"
   },
   {
    "id": "census-cousub-rel",
@@ -1596,9 +1596,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/cd-sld/tab20_cd11920_cousub20_st55.txt",
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "U.S. Census Bureau. (2024). 119th Congressional District to 2020 county subdivision relationship file (Wisconsin) [Data set]. Retrieved November 24, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html"
+   "apa": "U.S. Census Bureau. (2024). 119th Congressional District to 2020 county subdivision relationship file (Wisconsin) [Data set]. Retrieved December 1, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html"
   },
   {
    "id": "census-cd119",
@@ -1609,9 +1609,9 @@
    "kind": "Data set",
    "query": "https://api.census.gov/data/2020/dec/cd119?get=NAME,P1_001N&for=county%20(or%20part):*&in=state:55%20congressional%20district:07",
    "vintage": "2020 Census",
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "U.S. Census Bureau. (2025). 2020 Census 119th Congressional District Summary File [Data set]. Retrieved November 24, 2026, from https://api.census.gov/data/2020/dec/cd119"
+   "apa": "U.S. Census Bureau. (2025). 2020 Census 119th Congressional District Summary File [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2020/dec/cd119"
   },
   {
    "id": "census-pl",
@@ -1622,9 +1622,9 @@
    "kind": "Data set",
    "query": null,
    "vintage": "2020 Census",
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "U.S. Census Bureau. (2021). 2020 Census redistricting data (Public Law 94-171) [Data set]. Retrieved November 24, 2026, from https://api.census.gov/data/2020/dec/pl"
+   "apa": "U.S. Census Bureau. (2021). 2020 Census redistricting data (Public Law 94-171) [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2020/dec/pl"
   },
   {
    "id": "census-gaz",
@@ -1635,9 +1635,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_119CDs_national.zip",
    "vintage": "2024_Gazetteer",
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "U.S. Census Bureau. (2024). 2024 Gazetteer files: 119th congressional districts [Data set]. Retrieved November 24, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html"
+   "apa": "U.S. Census Bureau. (2024). 2024 Gazetteer files: 119th congressional districts [Data set]. Retrieved December 1, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html"
   },
   {
    "id": "census-cb",
@@ -1648,9 +1648,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_within_cd119_500k.zip",
    "vintage": "GENZ2025",
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "U.S. Census Bureau. (2025). 2025 cartographic boundary files, 1:500,000: 119th congressional districts, county within 119th congressional district, counties, and states [Data set]. Retrieved November 24, 2026, from https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html"
+   "apa": "U.S. Census Bureau. (2025). 2025 cartographic boundary files, 1:500,000: 119th congressional districts, county within 119th congressional district, counties, and states [Data set]. Retrieved December 1, 2026, from https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html"
   },
   {
    "id": "acs1",
@@ -1661,9 +1661,9 @@
    "kind": "Data set",
    "query": "https://api.census.gov/data/2025/acs/acs1?get=...&for=congressional district:07&in=state:55",
    "vintage": "ACS 2025 1-year",
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": "District, Wisconsin, and United States figures; margins of error at 90% confidence.",
-   "apa": "U.S. Census Bureau. (2026). American Community Survey 1-year estimates, 2025: Detailed tables [Data set]. Retrieved November 24, 2026, from https://api.census.gov/data/2025/acs/acs1"
+   "apa": "U.S. Census Bureau. (2026). American Community Survey 1-year estimates, 2025: Detailed tables [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2025/acs/acs1"
   },
   {
    "id": "acs5",
@@ -1674,9 +1674,9 @@
    "kind": "Data set",
    "query": "https://api.census.gov/data/2024/acs/acs5?get=...&for=county:*&in=state:55",
    "vintage": "ACS 2020-2024 5-year",
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": "County figures (5-year estimates are the most reliable for small counties).",
-   "apa": "U.S. Census Bureau. (2025). American Community Survey 5-year estimates, 2020-2024: Detailed tables [Data set]. Retrieved November 24, 2026, from https://api.census.gov/data/2024/acs/acs5"
+   "apa": "U.S. Census Bureau. (2025). American Community Survey 5-year estimates, 2020-2024: Detailed tables [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2024/acs/acs5"
   },
   {
    "id": "pep",
@@ -1687,9 +1687,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
    "vintage": "Vintage 2025",
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "U.S. Census Bureau. (2026). County population totals and components of change: April 1, 2020 to July 1, 2025 (Vintage 2025) [Data set]. Retrieved November 24, 2026, from https://www.census.gov/programs-surveys/popest/data/tables.html"
+   "apa": "U.S. Census Bureau. (2026). County population totals and components of change: April 1, 2020 to July 1, 2025 (Vintage 2025) [Data set]. Retrieved December 1, 2026, from https://www.census.gov/programs-surveys/popest/data/tables.html"
   },
   {
    "id": "usaspending",
@@ -1700,9 +1700,9 @@
    "kind": "Data set",
    "query": "https://api.usaspending.gov/api/v2/search/spending_over_time/ (place of performance WI-07, current district lines)",
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": "Obligations are commitments to spend, reported by agencies and revised over time. Awards are placed by where the work happens. Some payments to individuals are reported only at county or state level and are not included in district totals.",
-   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved November 24, 2026, from https://www.usaspending.gov/search"
+   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved December 1, 2026, from https://www.usaspending.gov/search"
   },
   {
    "id": "wi-dor-room-tax",
@@ -1713,9 +1713,9 @@
    "kind": "Data set",
    "query": "https://ww2.revenue.wi.gov/VaultPublic/rest/rt/publish/2025 (and report years 2020–2024 for rate history)",
    "vintage": "Report year 2025",
-   "accessed": "2026-11-29",
+   "accessed": "2026-12-01",
    "notes": "Unaudited, as the department states. The report page reads the same records from this address. Rates as reported under Wis. Stat. § 66.0615.",
-   "apa": "Wisconsin Department of Revenue. (2026). Room tax annual reports (Form SL-304), report year 2025 [Data set]. Retrieved November 29, 2026, from https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html"
+   "apa": "Wisconsin Department of Revenue. (2026). Room tax annual reports (Form SL-304), report year 2025 [Data set]. Retrieved December 1, 2026, from https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html"
   },
   {
    "id": "wisdot-blatnik-faq",
@@ -1726,9 +1726,9 @@
    "kind": "Fact sheet",
    "query": null,
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "Wisconsin Department of Transportation. (2024). Blatnik Bridge frequently asked questions and fact sheet [Fact sheet]. Retrieved November 24, 2026, from https://www.wisconsindot.gov/Documents/projects/by-region/nw/blatnikbridge/faqs.pdf"
+   "apa": "Wisconsin Department of Transportation. (2024). Blatnik Bridge frequently asked questions and fact sheet [Fact sheet]. Retrieved December 1, 2026, from https://www.wisconsindot.gov/Documents/projects/by-region/nw/blatnikbridge/faqs.pdf"
   },
   {
    "id": "wisdot-six-year",
@@ -1738,10 +1738,10 @@
    "year": "2026",
    "kind": "Data set",
    "query": "https://dotmaps.wi.gov/arcgis/rest/services/agohub/HIGHWAY_PROGRAM_2_4_6_YEAR/MapServer/1/query?where=CONGRESSIONAL_DISTRICT_NUMBERS LIKE '%7%'",
-   "vintage": "Refreshed 2026-11-21",
-   "accessed": "2026-11-24",
+   "vintage": "Refreshed 2026-11-28",
+   "accessed": "2026-12-01",
    "notes": "District tags and cost ranges are WisDOT's. Project counts are by WisDOT project ID.",
-   "apa": "Wisconsin Department of Transportation. (2026). Construction Projects (6 Year), highway improvement program map service [Data set]. Retrieved November 24, 2026, from https://data-wisdot.opendata.arcgis.com/"
+   "apa": "Wisconsin Department of Transportation. (2026). Construction Projects (6 Year), highway improvement program map service [Data set]. Retrieved December 1, 2026, from https://data-wisdot.opendata.arcgis.com/"
   },
   {
    "id": "wisdot-blatnik-page",
@@ -1752,36 +1752,36 @@
    "kind": "Project page",
    "query": null,
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "Wisconsin Department of Transportation. (n.d.). I-535 and US 53 (Blatnik Bridge), Douglas and St. Louis counties [Project page]. Retrieved November 24, 2026, from https://wisconsindot.gov/Pages/projects/by-region/nw/blatnikbridge/default.aspx"
+   "apa": "Wisconsin Department of Transportation. (n.d.). I-535 and US 53 (Blatnik Bridge), Douglas and St. Louis counties [Project page]. Retrieved December 1, 2026, from https://wisconsindot.gov/Pages/projects/by-region/nw/blatnikbridge/default.aspx"
   }
  ],
  "integrity": {
-  "total": 30,
-  "pass": 30,
+  "total": 33,
+  "pass": 33,
   "ok": true
  },
  "freshness": {
-  "geography": "2026-11-24T16:59:06+00:00",
-  "legislators": "2026-11-24T16:59:13+00:00",
-  "acs": "2026-11-24T16:59:21+00:00",
-  "pep": "2026-11-24T17:00:31+00:00",
-  "laus": "2026-11-27T00:54:05+00:00",
-  "qcew": "2026-11-24T17:00:34+00:00",
-  "usaspending": "2026-11-24T17:00:48+00:00",
-  "elections": "2026-11-24T17:00:53+00:00",
-  "fec": "2026-11-27T00:52:28+00:00",
-  "votes": "2026-11-24T17:00:59+00:00",
-  "irs": "2026-11-24T17:00:49+00:00",
-  "cameras": "2026-11-24T17:03:15+00:00",
-  "colleges": "2026-11-24T17:03:16+00:00",
-  "municipalities": "2026-11-24T17:03:21+00:00",
-  "broadcast": "2026-11-24T17:03:21+00:00",
-  "ssa": "2026-11-24T17:00:53+00:00",
-  "projects": "2026-11-24T17:03:25+00:00",
-  "roads": "2026-11-24T17:03:25+00:00",
-  "roomtax": "2026-11-29T05:17:49+00:00"
+  "geography": "2026-12-01T00:08:56+00:00",
+  "legislators": "2026-12-01T00:09:03+00:00",
+  "acs": "2026-12-01T00:09:11+00:00",
+  "pep": "2026-12-01T00:10:18+00:00",
+  "laus": "2026-12-01T00:10:19+00:00",
+  "qcew": "2026-12-01T00:10:20+00:00",
+  "usaspending": "2026-12-01T00:10:30+00:00",
+  "elections": "2026-12-01T00:10:48+00:00",
+  "fec": "2026-12-01T00:10:51+00:00",
+  "votes": "2026-12-01T00:11:04+00:00",
+  "irs": "2026-12-01T00:10:44+00:00",
+  "cameras": "2026-12-01T00:13:29+00:00",
+  "colleges": "2026-12-01T00:13:30+00:00",
+  "municipalities": "2026-12-01T00:13:34+00:00",
+  "broadcast": "2026-12-01T00:13:40+00:00",
+  "ssa": "2026-12-01T00:10:47+00:00",
+  "projects": "2026-12-01T00:13:43+00:00",
+  "roads": "2026-12-01T00:13:43+00:00",
+  "roomtax": "2026-12-01T00:13:34+00:00"
  },
  "status": {
   "geography": "ok",
@@ -1802,6 +1802,6 @@
   "ssa": "ok",
   "projects": "ok",
   "roads": "ok",
-  "roomtax": "stale"
+  "roomtax": "ok"
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-24T17:03:21+00:00",
+ "generated_at": "2026-12-01T00:13:34+00:00",
  "sources": [
   {
    "id": "census-cousub-rel",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/cd-sld/tab20_cd11920_cousub20_st55.txt",
    "vintage": null,
-   "accessed": "2026-11-24",
+   "accessed": "2026-12-01",
    "notes": null,
-   "apa": "U.S. Census Bureau. (2024). 119th Congressional District to 2020 county subdivision relationship file (Wisconsin) [Data set]. Retrieved November 24, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html"
+   "apa": "U.S. Census Bureau. (2024). 119th Congressional District to 2020 county subdivision relationship file (Wisconsin) [Data set]. Retrieved December 1, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html"
   }
  ],
  "district": "wi-07",

@@ -19,9 +19,9 @@
 [![Tests](https://github.com/tjnorman/wi7-atlas/actions/workflows/tests.yml/badge.svg)](https://github.com/tjnorman/wi7-atlas/actions/workflows/tests.yml)
 [![Data refresh](https://github.com/tjnorman/wi7-atlas/actions/workflows/data.yml/badge.svg)](https://github.com/tjnorman/wi7-atlas/actions/workflows/data.yml)
 [![Deploy to Pages](https://github.com/tjnorman/wi7-atlas/actions/workflows/pages.yml/badge.svg)](https://github.com/tjnorman/wi7-atlas/actions/workflows/pages.yml)
-[![Cross-checks](https://img.shields.io/badge/cross--checks-30_of_30_passing-2e7d32)](#-how-every-number-is-checked)
+[![Cross-checks](https://img.shields.io/badge/cross--checks-33_of_33_passing-2e7d32)](#-how-every-number-is-checked)
 [![Sources](https://img.shields.io/badge/primary_sources-16-0071e3)](#-sources)
-[![Data as of](https://img.shields.io/badge/data_as_of-2026--11--28-555)](data/wi-07/manifest.json)
+[![Data as of](https://img.shields.io/badge/data_as_of-2026--11--30-555)](data/wi-07/manifest.json)
 ![Nonpartisan](https://img.shields.io/badge/nonpartisan-follows_the_seat-555)
 [![License: MIT](https://img.shields.io/badge/code-MIT-1f4e9c)](LICENSE)
 
@@ -67,7 +67,7 @@ Each figure carries its publisher, the exact query, the data vintage, and the da
 <td width="33%" valign="top">
 
 ### 🔁 Refreshed and re-checked
-A scheduled GitHub Action rebuilds the data each week, runs 30 cross-checks between independent sources, and redraws every chart in this README.
+A scheduled GitHub Action rebuilds the data each week, runs 33 cross-checks between independent sources, and redraws every chart in this README.
 
 </td>
 </tr>
@@ -295,7 +295,7 @@ On 368,470 individual returns for tax year 2023, people living in the district r
 
 </details>
 
-<sub>Source: Federal Communications Commission AM, FM, and TV queries, as of 2026-11-24. Listed: licensed stations whose transmitter stands inside the district outline. Translators and boosters are left out. Stations that are received in the district from transmitters outside it are not listed.</sub>
+<sub>Source: Federal Communications Commission AM, FM, and TV queries, as of 2026-12-01. Listed: licensed stations whose transmitter stands inside the district outline. Translators and boosters are left out. Stations that are received in the district from transmitters outside it are not listed.</sub>
 
 ## 🏘 Cities, villages, and towns
 
@@ -312,17 +312,17 @@ The Wisconsin Department of Transportation's six-year program lists **423 projec
 | 2026 | 1 | $7 million to $8 million |
 | 2027 | 89 | $219 million to $283 million |
 | 2028 | 84 | $283 million to $355 million |
-| 2029 | 83 | $279 million to $353 million |
+| 2029 | 83 | $278 million to $352 million |
 | 2030 | 65 | $257 million to $318 million |
 | 2031 - 2032 | 101 | $512 million to $614 million |
 
 Every project, with route, limits, and cost range, is in [`data/wi-07/roads.json`](data/wi-07/roads.json).
 
-<sub>Source: WisDOT, Construction Projects (6 Year), refreshed 2026-11-21. WisDOT gives each project's construction cost as a range, so totals are a low and a high sum. A project that crosses a district line is counted in full here. The program is a plan and changes.</sub>
+<sub>Source: WisDOT, Construction Projects (6 Year), refreshed 2026-11-28. WisDOT gives each project's construction cost as a range, so totals are a low and a high sum. A project that crosses a district line is counted in full here. The program is a plan and changes.</sub>
 
 ## 🛏️ Lodging (room) taxes
 
-**96** of the district's 607 cities, villages, and towns reported a room tax for 2025. The most common rate is **8%** (18 places); rates run from 2% to 8%.
+**99** of the district's 607 cities, villages, and towns reported a room tax for 2025. The most common rate is **8%** (20 places); rates run from 2% to 8%.
 
 Every municipality and rate is in [`data/wi-07/roomtax.json`](data/wi-07/roomtax.json).
 
@@ -489,7 +489,7 @@ Three rules keep the atlas honest:
 2. **A label check before any Census number is used.** Every Census variable's official label is compared with what the atlas says it means. If a table is renumbered, that measure is dropped and the check fails in public.
 3. **Nothing unofficial without a label and a review date.** Hand-written notes (like a race called by news organizations before certification) carry sources, a verification date, and a review-by date; an overdue note turns the check yellow.
 
-**Latest build: 30 of 30 checks passing**.
+**Latest build: 33 of 33 checks passing**.
 
 | | Check | What was compared |
 |---|---|---|
@@ -501,9 +501,12 @@ Three rules keep the atlas honest:
 | ✅ Pass | Wisconsin's districts add up to the state total in the SSA tables | Beneficiaries: 8 districts sum to 1,398,745; state row 1,398,745. Monthly benefits: $2,776,804,000 against $2,776,804,000 (tolerance 1%). |
 | ✅ Pass | Wisconsin's districts add up to the state total for SSI | SSI recipients: districts sum to 107,505; state row 107,505. |
 | ✅ Pass | SSA tables use the current district lines | SSA states that its 2025 tables use district definitions for the 119th Congress; this atlas uses the 119th. |
+| ✅ Pass | Two election compilations agree on the same race | 2018 general election: MIT Election Lab has Sean P. Duffy with 194,061 votes; the FEC compilation has Sean P. Duffy with 194,061 votes (tolerance 0.2%). |
 | ✅ Pass | College directory variables match the IPEDS dictionary | 13 of 13 variables confirmed against the 2024 dictionary. |
 | ✅ Pass | IPEDS district codes agree with the district outline | All 7 institutions inside the outline carry this district's code in IPEDS, and no other Wisconsin institution does. |
 | ✅ Pass | Every county in the district has municipalities in the district | 607 municipalities are in the district or split by its line (51 cities, 90 villages, 466 towns), across 26 of 26 counties. |
+| ✅ Pass | Room tax list has the expected shape and believable rates | Report year 2025: 976 municipalities statewide filed a report, 392 with a rate above zero; every rate is between 0 and 15 percent. 22 report a rate above the usual 8 percent cap, which state law allows for taxes in place before May 13, 1994. |
+| ✅ Pass | Every room tax record in a district county is placed | 99 district municipalities report a room tax for 2025. Every record filed under a district county matched the atlas's municipality list. |
 | ✅ Pass | FCC station records have the expected layout | 720 of 720 rows had hemisphere letters and plausible coordinates in the expected positions. |
 | ✅ Pass | Listening links point at stations in the FCC records | 10 stations carry a link to their broadcaster's listening page, checked on 2026-11-24. |
 | ✅ Pass | Every project fact names an official source | 13 facts across 1 project(s), each tied to a listed page. Read on 2026-11-24; due for re-reading by 2027-03-15. |
@@ -516,7 +519,7 @@ Three rules keep the atlas honest:
 | ✅ Pass | County population estimates start from the 2020 Census counts | 26 counties compared; largest gap between the estimates base and the census count is 0.08% (Clark). Tolerance 1%. |
 | ✅ Pass | Two independent records name the same sitting member | congress-legislators: Thomas P. Tiffany (T000165); Clerk of the House: Thomas P. Tiffany (T000165). |
 | ✅ Pass | The most recent election winner in the results file is the member who took office after it | FEC certified results: Tom Tiffany won in 2022. congress-legislators: term starting 2023-01-03 held by Thomas P. Tiffany. |
-| ✅ Pass | Two USAspending endpoints report the same district total for the last full fiscal year | FY2026: spending over time $5,736,702,979; spending by geography $5,736,702,979 (tolerance 1%). |
+| ✅ Pass | Two USAspending endpoints report the same district total for the last full fiscal year | FY2026: spending over time $5,738,340,566; spending by geography $5,738,340,566 (tolerance 1%). |
 | ✅ Pass | No House roll call is missing from the vote record | 5,092 roll calls read, 2017 to 2026; none missing. |
 | ✅ Pass | Every county has unemployment data through the same latest month | County data through 2026-09. All counties current. National data run through 2026-10; the atlas compares counties, Wisconsin, and the nation in the same month. |
 | ✅ Pass | The sitting member's campaign appears in FEC records for the election they won | 3 candidates with financial activity in the 2022 cycle; found Tiffany. |
@@ -531,7 +534,7 @@ Every data file wraps its numbers with the sources used to make them:
 
 ```json
 {
-  "generated_at": "2026-11-24T17:00:31+00:00",
+  "generated_at": "2026-12-01T00:10:18+00:00",
   "sources": [
     {
       "id": "acs1",
@@ -542,8 +545,8 @@ Every data file wraps its numbers with the sources used to make them:
       "kind": "Data set",
       "query": "https://api.census.gov/data/2025/acs/acs1?get=...&for=congressional district:07&in=state:55",
       "vintage": "ACS 2025 1-year",
-      "accessed": "2026-11-24",
-      "apa": "U.S. Census Bureau. (2026). American Community Survey 1-year estimates, 2025: Detailed tables [Data set]. Retrieved November 24, 2026, from https://api.census.gov/data/2025/acs/acs1"
+      "accessed": "2026-12-01",
+      "apa": "U.S. Census Bureau. (2026). American Community Survey 1-year estimates, 2025: Detailed tables [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2025/acs/acs1"
     }
   ],
   "data": {
@@ -612,38 +615,38 @@ tests/                 pytest unit tests and Playwright site checks
 ## 📚 Sources
 
 - Brennan Center for Justice. (2026, August 3). Wisconsin election certification processes and guardrails.
-- Federal Communications Commission, Media Bureau. (2026). AM Query, FM Query, and TV Query: licensed broadcast stations [Data set]. Retrieved November 24, 2026, from https://www.fcc.gov/media/radio/am-query
-- Federal Election Commission. (2023). Federal Elections: Election results for the U.S. Senate and the U.S. House of Representatives (2018, 2020, 2022) [Data set]. Retrieved November 24, 2026, from https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/
-- Federal Election Commission. (2026). Candidate financial totals, U.S. House [Data set]. Retrieved November 27, 2026, from https://www.fec.gov/data/elections/house/WI/07/2026/
-- Internal Revenue Service, Statistics of Income Division. (2026). Individual income tax returns: Congressional district data, tax year 2023 [Data set]. Retrieved November 24, 2026, from https://www.irs.gov/statistics/soi-tax-stats-data-by-congressional-district-2023
-- MIT Election Data and Science Lab. (2019). U.S. House 1976-2018 (constituency returns) [Data set]. Retrieved November 24, 2026, from https://github.com/MEDSL/constituency-returns
-- Minnesota Department of Transportation. (2026, October 30). Pavement marking, traffic signal work coming as part of Blatnik project [Press release]. Retrieved November 24, 2026, from https://www.dot.state.mn.us/news/2026/10/30-d1-blatnik.html
-- National Center for Education Statistics. (2025). Integrated Postsecondary Education Data System (IPEDS): Institutional Characteristics directory file, HD2024 [Data set]. Retrieved November 24, 2026, from https://nces.ed.gov/ipeds/use-the-data
-- Northland College. (2025). Northland College Board of Trustees votes to close the college at end of academic year [Press release]. Retrieved November 24, 2026, from https://www.northland.edu/closure
-- Office of the Clerk, U.S. House of Representatives. (2026). Member data (XML) [Data set]. Retrieved November 24, 2026, from https://clerk.house.gov/xml/lists/MemberData.xml
-- Office of the Clerk, U.S. House of Representatives. (2026). Roll call votes, 115th to 119th Congresses (2017 to 2026) [Data set]. Retrieved November 24, 2026, from https://clerk.house.gov/Votes
-- Open Eagle Eye (stuchapin909). (2026). Public camera registry [Data set]. Retrieved November 24, 2026, from https://github.com/stuchapin909/Open-Eagle-Eye
+- Federal Communications Commission, Media Bureau. (2026). AM Query, FM Query, and TV Query: licensed broadcast stations [Data set]. Retrieved December 1, 2026, from https://www.fcc.gov/media/radio/am-query
+- Federal Election Commission. (2023). Federal Elections: Election results for the U.S. Senate and the U.S. House of Representatives (2018, 2020, 2022) [Data set]. Retrieved December 1, 2026, from https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/
+- Federal Election Commission. (2026). Candidate financial totals, U.S. House [Data set]. Retrieved December 1, 2026, from https://www.fec.gov/data/elections/house/WI/07/2026/
+- Internal Revenue Service, Statistics of Income Division. (2026). Individual income tax returns: Congressional district data, tax year 2023 [Data set]. Retrieved December 1, 2026, from https://www.irs.gov/statistics/soi-tax-stats-data-by-congressional-district-2023
+- MIT Election Data and Science Lab. (2019). U.S. House 1976-2018 (constituency returns) [Data set]. Retrieved December 1, 2026, from https://github.com/MEDSL/constituency-returns
+- Minnesota Department of Transportation. (2026, October 30). Pavement marking, traffic signal work coming as part of Blatnik project [Press release]. Retrieved December 1, 2026, from https://www.dot.state.mn.us/news/2026/10/30-d1-blatnik.html
+- National Center for Education Statistics. (2025). Integrated Postsecondary Education Data System (IPEDS): Institutional Characteristics directory file, HD2024 [Data set]. Retrieved December 1, 2026, from https://nces.ed.gov/ipeds/use-the-data
+- Northland College. (2025). Northland College Board of Trustees votes to close the college at end of academic year [Press release]. Retrieved December 1, 2026, from https://www.northland.edu/closure
+- Office of the Clerk, U.S. House of Representatives. (2026). Member data (XML) [Data set]. Retrieved December 1, 2026, from https://clerk.house.gov/xml/lists/MemberData.xml
+- Office of the Clerk, U.S. House of Representatives. (2026). Roll call votes, 115th to 119th Congresses (2017 to 2026) [Data set]. Retrieved December 1, 2026, from https://clerk.house.gov/Votes
+- Open Eagle Eye (stuchapin909). (2026). Public camera registry [Data set]. Retrieved December 1, 2026, from https://github.com/stuchapin909/Open-Eagle-Eye
 - Social Security Administration, Office of Retirement and Disability Policy. (2026). Congressional statistics, December 2025: Wisconsin [Data set]. Retrieved November 23, 2026, from https://www.ssa.gov/policy/docs/factsheets/cong_stats/2025/wi.html
-- The @unitedstates project. (2026). congress-legislators: Members of the United States Congress, 1789 to present [Data set]. Retrieved November 24, 2026, from https://github.com/unitedstates/congress-legislators
-- U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: county, state, and national unemployment rates, not seasonally adjusted [Data set]. Retrieved November 27, 2026, from https://www.bls.gov/lau/
-- U.S. Bureau of Labor Statistics. (2026). Quarterly Census of Employment and Wages: 2025 annual averages by county [Data set]. Retrieved November 24, 2026, from https://www.bls.gov/cew/
-- U.S. Census Bureau. (2021). 2020 Census redistricting data (Public Law 94-171) [Data set]. Retrieved November 24, 2026, from https://api.census.gov/data/2020/dec/pl
-- U.S. Census Bureau. (2024). 119th Congressional District to 2020 county relationship file (Wisconsin) [Data set]. Retrieved November 24, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html
-- U.S. Census Bureau. (2024). 119th Congressional District to 2020 county subdivision relationship file (Wisconsin) [Data set]. Retrieved November 24, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html
-- U.S. Census Bureau. (2024). 2024 Gazetteer files: 119th congressional districts [Data set]. Retrieved November 24, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html
+- The @unitedstates project. (2026). congress-legislators: Members of the United States Congress, 1789 to present [Data set]. Retrieved December 1, 2026, from https://github.com/unitedstates/congress-legislators
+- U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: county, state, and national unemployment rates, not seasonally adjusted [Data set]. Retrieved December 1, 2026, from https://www.bls.gov/lau/
+- U.S. Bureau of Labor Statistics. (2026). Quarterly Census of Employment and Wages: 2025 annual averages by county [Data set]. Retrieved December 1, 2026, from https://www.bls.gov/cew/
+- U.S. Census Bureau. (2021). 2020 Census redistricting data (Public Law 94-171) [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2020/dec/pl
+- U.S. Census Bureau. (2024). 119th Congressional District to 2020 county relationship file (Wisconsin) [Data set]. Retrieved December 1, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html
+- U.S. Census Bureau. (2024). 119th Congressional District to 2020 county subdivision relationship file (Wisconsin) [Data set]. Retrieved December 1, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/relationship-files.2020.html
+- U.S. Census Bureau. (2024). 2024 Gazetteer files: 119th congressional districts [Data set]. Retrieved December 1, 2026, from https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html
 - U.S. Census Bureau. (2025). 119th Congress block equivalency files.
-- U.S. Census Bureau. (2025). 2020 Census 119th Congressional District Summary File [Data set]. Retrieved November 24, 2026, from https://api.census.gov/data/2020/dec/cd119
-- U.S. Census Bureau. (2025). 2025 cartographic boundary files, 1:500,000: 119th congressional districts, county within 119th congressional district, counties, and states [Data set]. Retrieved November 24, 2026, from https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html
-- U.S. Census Bureau. (2025). American Community Survey 5-year estimates, 2020-2024: Detailed tables [Data set]. Retrieved November 24, 2026, from https://api.census.gov/data/2024/acs/acs5
-- U.S. Census Bureau. (2026). American Community Survey 1-year estimates, 2025: Detailed tables [Data set]. Retrieved November 24, 2026, from https://api.census.gov/data/2025/acs/acs1
-- U.S. Census Bureau. (2026). County population totals and components of change: April 1, 2020 to July 1, 2025 (Vintage 2025) [Data set]. Retrieved November 24, 2026, from https://www.census.gov/programs-surveys/popest/data/tables.html
+- U.S. Census Bureau. (2025). 2020 Census 119th Congressional District Summary File [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2020/dec/cd119
+- U.S. Census Bureau. (2025). 2025 cartographic boundary files, 1:500,000: 119th congressional districts, county within 119th congressional district, counties, and states [Data set]. Retrieved December 1, 2026, from https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html
+- U.S. Census Bureau. (2025). American Community Survey 5-year estimates, 2020-2024: Detailed tables [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2024/acs/acs5
+- U.S. Census Bureau. (2026). American Community Survey 1-year estimates, 2025: Detailed tables [Data set]. Retrieved December 1, 2026, from https://api.census.gov/data/2025/acs/acs1
+- U.S. Census Bureau. (2026). County population totals and components of change: April 1, 2020 to July 1, 2025 (Vintage 2025) [Data set]. Retrieved December 1, 2026, from https://www.census.gov/programs-surveys/popest/data/tables.html
 - U.S. Const. amend. XX, § 1.
-- U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved November 24, 2026, from https://www.usaspending.gov/search
+- U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved December 1, 2026, from https://www.usaspending.gov/search
 - Wis. Stat. § 7.70 (2025). State canvass.
-- Wisconsin Department of Revenue. (2026). Room tax annual reports (Form SL-304), report year 2025 [Data set]. Retrieved November 29, 2026, from https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html
-- Wisconsin Department of Transportation. (2024). Blatnik Bridge frequently asked questions and fact sheet [Fact sheet]. Retrieved November 24, 2026, from https://www.wisconsindot.gov/Documents/projects/by-region/nw/blatnikbridge/faqs.pdf
-- Wisconsin Department of Transportation. (2026). Construction Projects (6 Year), highway improvement program map service [Data set]. Retrieved November 24, 2026, from https://data-wisdot.opendata.arcgis.com/
-- Wisconsin Department of Transportation. (n.d.). I-535 and US 53 (Blatnik Bridge), Douglas and St. Louis counties [Project page]. Retrieved November 24, 2026, from https://wisconsindot.gov/Pages/projects/by-region/nw/blatnikbridge/default.aspx
+- Wisconsin Department of Revenue. (2026). Room tax annual reports (Form SL-304), report year 2025 [Data set]. Retrieved December 1, 2026, from https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html
+- Wisconsin Department of Transportation. (2024). Blatnik Bridge frequently asked questions and fact sheet [Fact sheet]. Retrieved December 1, 2026, from https://www.wisconsindot.gov/Documents/projects/by-region/nw/blatnikbridge/faqs.pdf
+- Wisconsin Department of Transportation. (2026). Construction Projects (6 Year), highway improvement program map service [Data set]. Retrieved December 1, 2026, from https://data-wisdot.opendata.arcgis.com/
+- Wisconsin Department of Transportation. (n.d.). I-535 and US 53 (Blatnik Bridge), Douglas and St. Louis counties [Project page]. Retrieved December 1, 2026, from https://wisconsindot.gov/Pages/projects/by-region/nw/blatnikbridge/default.aspx
 - Wisconsin Public Radio. (2026, November 4). Republican Michael Alfonso wins northern Wisconsin district.
 - Wisconsin Public Radio. (2026, November). Wisconsin congressional election results, November 2026.
 
@@ -655,4 +658,4 @@ Design inspired by the [Global Intelligence Atlas](https://github.com/Normansrul
 
 Code: MIT License. Text and charts: CC BY 4.0. Federal data are in the public domain; see each source's terms.
 
-<sub>README generated November 28, 2026 from the data in this repository by <code>python -m pipeline readme</code>. Do not edit README.md by hand; edit <code>docs/README.template.md</code>.</sub>
+<sub>README generated November 30, 2026 from the data in this repository by <code>python -m pipeline readme</code>. Do not edit README.md by hand; edit <code>docs/README.template.md</code>.</sub>
