@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:13:30+00:00",
+ "generated_at": "2026-12-08T00:39:23+00:00",
  "sources": [
   {
    "id": "open-eagle-eye",
@@ -10,16 +10,16 @@
    "kind": "Data set",
    "query": "https://raw.githubusercontent.com/stuchapin909/Open-Eagle-Eye/master/cameras.json",
    "vintage": null,
-   "accessed": "2026-12-01",
+   "accessed": "2026-12-08",
    "notes": "A volunteer-maintained list of public still-image cameras, published under the MIT licence. The atlas keeps name, position, and address only. Images belong to the agency that runs each camera and load from that agency. The registry does not list every camera an agency operates.",
-   "apa": "Open Eagle Eye (stuchapin909). (2026). Public camera registry [Data set]. Retrieved December 1, 2026, from https://github.com/stuchapin909/Open-Eagle-Eye"
+   "apa": "Open Eagle Eye (stuchapin909). (2026). Public camera registry [Data set]. Retrieved December 8, 2026, from https://github.com/stuchapin909/Open-Eagle-Eye"
   }
  ],
  "district": "wi-07",
  "source_module": "cameras",
  "data": {
-  "count": 6,
-  "registry_total": 30724,
+  "count": 24,
+  "registry_total": 43574,
   "rejected_inside_district": {},
   "cameras": [
    {
@@ -47,6 +47,30 @@
     "operator": "State transportation department (CARS program)"
    },
    {
+    "id": "us-minnesota-mndot-C2-216",
+    "name": "T.H.2 EB W of Garfield Ave",
+    "lat": 46.72091,
+    "lon": -92.11861,
+    "image_url": "https://public.carsprogram.org/cameras/MN/C2-216",
+    "kind": "highway",
+    "county_fips": "031",
+    "county": "Douglas",
+    "host": "public.carsprogram.org",
+    "operator": "State transportation department (CARS program)"
+   },
+   {
+    "id": "wi-9",
+    "name": "I-39/US 51 at Grand Ave",
+    "lat": 44.86353,
+    "lon": -89.64102,
+    "image_url": "https://511wi.gov/map/Cctv/945",
+    "kind": "highway",
+    "county_fips": "073",
+    "county": "Marathon",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
     "id": "wi-437",
     "name": "I-39/US 51 at WIS 29E",
     "lat": 44.89487,
@@ -67,6 +91,78 @@
     "kind": "highway",
     "county_fips": "073",
     "county": "Marathon",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-260",
+    "name": "US 51 at County N",
+    "lat": 44.91151,
+    "lon": -89.65108,
+    "image_url": "https://511wi.gov/map/Cctv/1196",
+    "kind": "highway",
+    "county_fips": "073",
+    "county": "Marathon",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-261",
+    "name": "US 51 at County NN",
+    "lat": 44.93162,
+    "lon": -89.66456,
+    "image_url": "https://511wi.gov/map/Cctv/1197",
+    "kind": "highway",
+    "county_fips": "073",
+    "county": "Marathon",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-262",
+    "name": "US 51 at Sherman St",
+    "lat": 44.95326,
+    "lon": -89.66701,
+    "image_url": "https://511wi.gov/map/Cctv/1198",
+    "kind": "highway",
+    "county_fips": "073",
+    "county": "Marathon",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-263",
+    "name": "US 51 at WIS 29 W/WIS 52",
+    "lat": 44.96515,
+    "lon": -89.65664,
+    "image_url": "https://511wi.gov/map/Cctv/1199",
+    "kind": "highway",
+    "county_fips": "073",
+    "county": "Marathon",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-203",
+    "name": "I-94 at County EW Warrens",
+    "lat": 44.12438,
+    "lon": -90.534,
+    "image_url": "https://511wi.gov/map/Cctv/1139",
+    "kind": "highway",
+    "county_fips": "081",
+    "county": "Monroe",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-294",
+    "name": "I-94 at WIS 21",
+    "lat": 44.01878,
+    "lon": -90.49678,
+    "image_url": "https://511wi.gov/map/Cctv/1230",
+    "kind": "highway",
+    "county_fips": "081",
+    "county": "Monroe",
     "host": "511wi.gov",
     "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
    },
@@ -93,6 +189,126 @@
     "county": "St. Croix",
     "host": "public.carsprogram.org",
     "operator": "State transportation department (CARS program)"
+   },
+   {
+    "id": "wi-23",
+    "name": "I-94 at 14th St",
+    "lat": 44.96315,
+    "lon": -92.73936,
+    "image_url": "https://511wi.gov/map/Cctv/959",
+    "kind": "highway",
+    "county_fips": "109",
+    "county": "St. Croix",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-1419-i-94-at-carmichael-rd",
+    "name": "I-94 at Carmichael Rd",
+    "lat": 44.96395,
+    "lon": -92.72086,
+    "image_url": "https://511wi.gov/map/Cctv/1419",
+    "kind": "highway",
+    "county_fips": "109",
+    "county": "St. Croix",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-24",
+    "name": "I-94 at County B",
+    "lat": 44.93448,
+    "lon": -92.27796,
+    "image_url": "https://511wi.gov/map/Cctv/960",
+    "kind": "highway",
+    "county_fips": "109",
+    "county": "St. Croix",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-25",
+    "name": "I-94 at County T",
+    "lat": 44.94266,
+    "lon": -92.43579,
+    "image_url": "https://511wi.gov/map/Cctv/961",
+    "kind": "highway",
+    "county_fips": "109",
+    "county": "St. Croix",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-26",
+    "name": "I-94 at US 12",
+    "lat": 44.9636,
+    "lon": -92.68011,
+    "image_url": "https://511wi.gov/map/Cctv/962",
+    "kind": "highway",
+    "county_fips": "109",
+    "county": "St. Croix",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-27",
+    "name": "I-94 at US 63",
+    "lat": 44.93732,
+    "lon": -92.37501,
+    "image_url": "https://511wi.gov/map/Cctv/963",
+    "kind": "highway",
+    "county_fips": "109",
+    "county": "St. Croix",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-31",
+    "name": "I-94 at WIS 128",
+    "lat": 44.9332,
+    "lon": -92.19687,
+    "image_url": "https://511wi.gov/map/Cctv/967",
+    "kind": "highway",
+    "county_fips": "109",
+    "county": "St. Croix",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-33",
+    "name": "I-94 at WIS 35/2nd St",
+    "lat": 44.96297,
+    "lon": -92.75306,
+    "image_url": "https://511wi.gov/map/Cctv/969",
+    "kind": "highway",
+    "county_fips": "109",
+    "county": "St. Croix",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-34",
+    "name": "I-94 at WIS 65",
+    "lat": 44.95982,
+    "lon": -92.55954,
+    "image_url": "https://511wi.gov/map/Cctv/970",
+    "kind": "highway",
+    "county_fips": "109",
+    "county": "St. Croix",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
+   },
+   {
+    "id": "wi-14",
+    "name": "US 53 at US 63 Trego",
+    "lat": 45.89991,
+    "lon": -91.82752,
+    "image_url": "https://511wi.gov/map/Cctv/950",
+    "kind": "highway",
+    "county_fips": "129",
+    "county": "Washburn",
+    "host": "511wi.gov",
+    "operator": "Wisconsin Department of Transportation (511 Wisconsin)"
    }
   ],
   "boundary_note": "Cameras are placed with the simplified district outline, so one that sits on the line may be counted on either side."

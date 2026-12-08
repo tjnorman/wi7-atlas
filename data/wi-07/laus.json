@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:10:20+00:00",
+ "generated_at": "2026-12-08T00:36:23+00:00",
  "sources": [
   {
    "id": "bls-laus",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://api.bls.gov/publicAPI/v1/timeseries/data/ (series LAUCN550030000000003, LAUCN550050000000003, LAUCN550070000000003, ...)",
    "vintage": null,
-   "accessed": "2026-12-01",
+   "accessed": "2026-12-08",
    "notes": "The most recent month is preliminary and is revised the following month.",
-   "apa": "U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: county, state, and national unemployment rates, not seasonally adjusted [Data set]. Retrieved December 1, 2026, from https://www.bls.gov/lau/"
+   "apa": "U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: county, state, and national unemployment rates, not seasonally adjusted [Data set]. Retrieved December 8, 2026, from https://www.bls.gov/lau/"
   }
  ],
  "district": "wi-07",
@@ -658,6 +658,11 @@
     {
      "date": "2026-09",
      "rate": 2.9,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 2.9,
      "preliminary": true
     }
    ],
@@ -1299,6 +1304,11 @@
     },
     {
      "date": "2026-09",
+     "rate": 2.8,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
      "rate": 2.8,
      "preliminary": true
     }
@@ -1942,6 +1952,11 @@
     {
      "date": "2026-09",
      "rate": 3.0,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 2.9,
      "preliminary": true
     }
    ],
@@ -2584,6 +2599,11 @@
     {
      "date": "2026-09",
      "rate": 3.3,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.0,
      "preliminary": true
     }
    ],
@@ -3226,6 +3246,11 @@
     {
      "date": "2026-09",
      "rate": 2.7,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 2.5,
      "preliminary": true
     }
    ],
@@ -3868,6 +3893,11 @@
     {
      "date": "2026-09",
      "rate": 2.3,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 2.2,
      "preliminary": true
     }
    ],
@@ -4510,6 +4540,11 @@
     {
      "date": "2026-09",
      "rate": 3.5,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.4,
      "preliminary": true
     }
    ],
@@ -5152,6 +5187,11 @@
     {
      "date": "2026-09",
      "rate": 3.4,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.7,
      "preliminary": true
     }
    ],
@@ -5794,6 +5834,11 @@
     {
      "date": "2026-09",
      "rate": 2.9,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.3,
      "preliminary": true
     }
    ],
@@ -6436,6 +6481,11 @@
     {
      "date": "2026-09",
      "rate": 4.0,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.8,
      "preliminary": true
     }
    ],
@@ -7078,6 +7128,11 @@
     {
      "date": "2026-09",
      "rate": 3.1,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.0,
      "preliminary": true
     }
    ],
@@ -7719,6 +7774,11 @@
     },
     {
      "date": "2026-09",
+     "rate": 3.0,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
      "rate": 3.0,
      "preliminary": true
     }
@@ -8362,6 +8422,11 @@
     {
      "date": "2026-09",
      "rate": 3.0,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.1,
      "preliminary": true
     }
    ],
@@ -9003,6 +9068,11 @@
     },
     {
      "date": "2026-09",
+     "rate": 2.9,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
      "rate": 2.9,
      "preliminary": true
     }
@@ -9646,6 +9716,11 @@
     {
      "date": "2026-09",
      "rate": 2.5,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 2.4,
      "preliminary": true
     }
    ],
@@ -10288,6 +10363,11 @@
     {
      "date": "2026-09",
      "rate": 2.6,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 2.5,
      "preliminary": true
     }
    ],
@@ -10930,6 +11010,11 @@
     {
      "date": "2026-09",
      "rate": 2.6,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 2.6,
      "preliminary": true
     }
    ],
@@ -11571,7 +11656,12 @@
     },
     {
      "date": "2026-09",
-     "rate": 3.0,
+     "rate": 3.1,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.1,
      "preliminary": true
     }
    ],
@@ -12214,6 +12304,11 @@
     {
      "date": "2026-09",
      "rate": 3.3,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.0,
      "preliminary": true
     }
    ],
@@ -12856,6 +12951,11 @@
     {
      "date": "2026-09",
      "rate": 3.5,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.8,
      "preliminary": true
     }
    ],
@@ -13498,6 +13598,11 @@
     {
      "date": "2026-09",
      "rate": 3.2,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.4,
      "preliminary": true
     }
    ],
@@ -14140,6 +14245,11 @@
     {
      "date": "2026-09",
      "rate": 2.8,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 2.7,
      "preliminary": true
     }
    ],
@@ -14781,6 +14891,11 @@
     },
     {
      "date": "2026-09",
+     "rate": 2.5,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
      "rate": 2.5,
      "preliminary": true
     }
@@ -15424,6 +15539,11 @@
     {
      "date": "2026-09",
      "rate": 3.0,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 3.0,
      "preliminary": true
     }
    ],
@@ -16065,6 +16185,11 @@
     },
     {
      "date": "2026-09",
+     "rate": 3.2,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
      "rate": 3.2,
      "preliminary": true
     }
@@ -16708,6 +16833,11 @@
     {
      "date": "2026-09",
      "rate": 2.9,
+     "preliminary": false
+    },
+    {
+     "date": "2026-10",
+     "rate": 2.8,
      "preliminary": true
     }
    ],
@@ -18003,12 +18133,17 @@
      "date": "2026-10",
      "rate": 3.9,
      "preliminary": false
+    },
+    {
+     "date": "2026-11",
+     "rate": 3.8,
+     "preliminary": false
     }
    ]
   },
-  "latest_month": "2026-09",
+  "latest_month": "2026-10",
   "seasonally_adjusted": false,
-  "national_latest_month": "2026-10",
+  "national_latest_month": "2026-11",
   "series_ids": {
    "003": "LAUCN550030000000003",
    "005": "LAUCN550050000000003",

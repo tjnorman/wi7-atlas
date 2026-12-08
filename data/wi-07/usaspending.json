@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:10:44+00:00",
+ "generated_at": "2026-12-08T00:36:57+00:00",
  "sources": [
   {
    "id": "usaspending",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://api.usaspending.gov/api/v2/search/spending_over_time/ (place of performance WI-07, current district lines)",
    "vintage": null,
-   "accessed": "2026-12-01",
+   "accessed": "2026-12-08",
    "notes": "Obligations are commitments to spend, reported by agencies and revised over time. Awards are placed by where the work happens. Some payments to individuals are reported only at county or state level and are not included in district totals.",
-   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved December 1, 2026, from https://www.usaspending.gov/search"
+   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved December 8, 2026, from https://www.usaspending.gov/search"
   }
  ],
  "district": "wi-07",
@@ -48,241 +48,205 @@
   "years": [
    {
     "fy": 2018,
-    "total": 3467927857.6,
-    "contracts": 52191070.91,
-    "grants": 191451697.61,
-    "direct": 3064283589.95,
-    "loans": 6181055.56,
+    "total": 2153117367.73,
+    "contracts": 213051380.22,
+    "grants": 434099502.36,
+    "direct": 1452023023.43,
+    "loans": 82181.48,
     "idv": 0,
-    "other": 153820443.57
+    "other": 53861280.24
    },
    {
     "fy": 2019,
-    "total": 3675446293.43,
-    "contracts": 70934885.45,
-    "grants": 184765352.93,
-    "direct": 3267327820.41,
-    "loans": 1663406.72,
+    "total": 2996308264.8100004,
+    "contracts": 149220365.12,
+    "grants": 230415188.34,
+    "direct": 2543186828.07,
+    "loans": -1692346.42,
     "idv": 0,
-    "other": 150754827.92
+    "other": 75178229.7
    },
    {
     "fy": 2020,
-    "total": 5120553032.4800005,
-    "contracts": 103260164.34,
-    "grants": 286555347.39,
-    "direct": 3574042848.59,
-    "loans": 1015077340.65,
+    "total": 2110151426.51,
+    "contracts": 78048630.42,
+    "grants": 265974436.42,
+    "direct": 1439179091.99,
+    "loans": 256823897.59,
     "idv": 0,
-    "other": 141617331.51
+    "other": 70125370.09
    },
    {
     "fy": 2021,
-    "total": 5033726370.23,
-    "contracts": 77322048.74,
-    "grants": 377026913.98,
-    "direct": 4005421225.77,
-    "loans": 426050306.89,
+    "total": 3095626947.03,
+    "contracts": 77693722.05,
+    "grants": 670223700.77,
+    "direct": 2188248952.28,
+    "loans": 107435864.01,
     "idv": 0,
-    "other": 147905874.85
+    "other": 52024707.92
    },
    {
     "fy": 2022,
-    "total": 4503773431.31,
-    "contracts": 53214523.41,
-    "grants": 383746824.21,
-    "direct": 3828687637.27,
-    "loans": 16475198.39,
+    "total": 3270748618.75,
+    "contracts": 74383347.65,
+    "grants": 232418981.54,
+    "direct": 2899349891.21,
+    "loans": -361344.2,
     "idv": 0,
-    "other": 221649248.03
+    "other": 64957742.55
    },
    {
     "fy": 2023,
-    "total": 4720925280.91,
-    "contracts": 62574367.81,
-    "grants": 309482192.48,
-    "direct": 4275702741.34,
-    "loans": -1021620.8,
+    "total": 15129227961.67,
+    "contracts": 71565914.09,
+    "grants": 6919478541.91,
+    "direct": 8119537092.77,
+    "loans": -3859350.99,
     "idv": 0,
-    "other": 74187600.08
+    "other": 22505763.89
    },
    {
     "fy": 2024,
-    "total": 5089862028.17,
-    "contracts": 115845861.91,
-    "grants": 370697521.94,
-    "direct": 4566861784.17,
-    "loans": 5218309.14,
+    "total": 4041257866.12,
+    "contracts": 61773156.54,
+    "grants": 399348904.15,
+    "direct": 3558148144.25,
+    "loans": 2092987.68,
     "idv": 0,
-    "other": 31238551.009999998
+    "other": 19894673.5
    },
    {
     "fy": 2025,
-    "total": 5432043835.08,
-    "contracts": 70822266.31,
-    "grants": 300475695.16,
-    "direct": 5035752848.39,
-    "loans": 4208530.72,
+    "total": 1445134187.5,
+    "contracts": 53011701.29,
+    "grants": 495556858.77,
+    "direct": 886114109.99,
+    "loans": -2913925.81,
     "idv": 0,
-    "other": 20784494.5
+    "other": 13365443.26
    },
    {
     "fy": 2026,
-    "total": 5738340566.26,
-    "contracts": 86173409.94,
-    "grants": 306453088.64,
-    "direct": 5313733173.26,
-    "loans": 1649571.33,
+    "total": 3613075655.14,
+    "contracts": 111837173.37,
+    "grants": 456235389.29,
+    "direct": 3040897864.47,
+    "loans": -1546273.63,
     "idv": 0,
-    "other": 30331323.09
+    "other": 5651501.640000001
    }
   ],
   "top_agencies": [
    {
+    "name": "Department of Health and Human Services",
+    "code": "HHS",
+    "amount": 2488525697.46
+   },
+   {
     "name": "Social Security Administration",
     "code": "SSA",
-    "amount": 4554418020.0
+    "amount": 384029230.0
    },
    {
     "name": "Department of Veterans Affairs",
     "code": "VA",
-    "amount": 468584982.83
-   },
-   {
-    "name": "Department of Transportation",
-    "code": "DOT",
-    "amount": 175382803.49
-   },
-   {
-    "name": "Department of Health and Human Services",
-    "code": "HHS",
-    "amount": 122418172.65
-   },
-   {
-    "name": "Department of Agriculture",
-    "code": "USDA",
-    "amount": 115167040.62
-   },
-   {
-    "name": "Department of the Interior",
-    "code": "DOI",
-    "amount": 64493436.16
-   },
-   {
-    "name": "Railroad Retirement Board",
-    "code": "RRB",
-    "amount": 64319492.33
-   },
-   {
-    "name": "Department of Housing and Urban Development",
-    "code": "HUD",
-    "amount": 59640673.69
+    "amount": 218585264.21
    },
    {
     "name": "Department of Education",
     "code": "ED",
-    "amount": 43800561.7
+    "amount": 217796605.02
+   },
+   {
+    "name": "Department of Transportation",
+    "code": "DOT",
+    "amount": 125460425.41
+   },
+   {
+    "name": "Department of Agriculture",
+    "code": "USDA",
+    "amount": 46536244.23
+   },
+   {
+    "name": "Department of the Interior",
+    "code": "DOI",
+    "amount": 33912897.26
    },
    {
     "name": "Department of Defense",
     "code": "DOD",
-    "amount": 38888749.71
+    "amount": 23069718.43
+   },
+   {
+    "name": "Department of Housing and Urban Development",
+    "code": "HUD",
+    "amount": 16456577.51
+   },
+   {
+    "name": "National Science Foundation",
+    "code": "NSF",
+    "amount": 15732647.0
    }
   ],
   "top_programs": [
    {
+    "name": "Medicare Hospital Insurance",
+    "code": "93.773",
+    "amount": 2388690304.27
+   },
+   {
     "name": "Social Security Retirement Insurance",
     "code": "96.002",
-    "amount": 3839374990.0
+    "amount": 373098983.0
+   },
+   {
+    "name": "Special Education Grants to States",
+    "code": "84.027",
+    "amount": 164807409.0
    },
    {
     "name": "Veterans Compensation for Service-Connected Disability",
     "code": "64.109",
-    "amount": 399556309.0
-   },
-   {
-    "name": "Social Security Disability Insurance",
-    "code": "96.001",
-    "amount": 390268499.0
-   },
-   {
-    "name": "Social Security Survivors Insurance",
-    "code": "96.004",
-    "amount": 245228348.0
-   },
-   {
-    "name": "Supplemental Security Income",
-    "code": "96.006",
-    "amount": 79546183.0
-   },
-   {
-    "name": "Social Insurance for Railroad Workers",
-    "code": "57.001",
-    "amount": 64319492.33
+    "amount": 120893642.0
    },
    {
     "name": "National Highway Performance Program (NHPP)",
     "code": "20.279",
-    "amount": 60585812.73
+    "amount": 54334332.98
    },
    {
-    "name": "Supplemental Disaster Relief Program",
-    "code": "10.988",
-    "amount": 39071387.31
+    "name": "Federal Pell Grant Program",
+    "code": "84.063",
+    "amount": 48967100.48
    },
    {
     "name": "Surface Transportation Block Grant Program",
     "code": "20.287",
-    "amount": 39012857.47
+    "amount": 23032093.38
    },
    {
-    "name": "Head Start",
-    "code": "93.600",
-    "amount": 31353932.03
+    "name": "WIC Special Supplemental Nutrition Program for Women, Infants, and Children ",
+    "code": "10.557",
+    "amount": 21978147.0
+   },
+   {
+    "name": "Strengthening Public Health Systems and Services through National Partnerships to Improve and Protect the Nation’s Health",
+    "code": "93.421",
+    "amount": 12263708.74
+   },
+   {
+    "name": "Indian Rights Protection",
+    "code": "15.036",
+    "amount": 11407619.0
    }
   ],
   "counties_whole": {
-   "099": {
-    "name": "Price County",
-    "amount": 141439207.7,
-    "per_capita": 10063.98,
-    "population": 14054
-   },
-   "073": {
-    "name": "Marathon County",
-    "amount": 983680792.91,
-    "per_capita": 7127.45,
-    "population": 138013
-   },
-   "081": {
-    "name": "Monroe County",
-    "amount": 473102815.02,
-    "per_capita": 10223.94,
-    "population": 46274
-   },
-   "141": {
-    "name": "Wood County",
-    "amount": 1577499839.29,
-    "per_capita": 21258.1,
-    "population": 74207
-   },
    "053": {
     "name": "Jackson County",
-    "amount": 153743768.48,
-    "per_capita": 7270.93,
+    "amount": 153865048.68,
+    "per_capita": 7276.66,
     "population": 21145
-   },
-   "113": {
-    "name": "Sawyer County",
-    "amount": 220799364.61,
-    "per_capita": 12216.41,
-    "population": 18074
-   },
-   "037": {
-    "name": "Florence County",
-    "amount": 49819579.05,
-    "per_capita": 10930.14,
-    "population": 4558
    },
    "107": {
     "name": "Rusk County",
@@ -290,89 +254,17 @@
     "per_capita": 8842.07,
     "population": 14188
    },
-   "125": {
-    "name": "Vilas County",
-    "amount": 290648774.14,
-    "per_capita": 12611.13,
-    "population": 23047
-   },
-   "007": {
-    "name": "Bayfield County",
-    "amount": 193221542.55,
-    "per_capita": 11912.55,
-    "population": 16220
-   },
-   "085": {
-    "name": "Oneida County",
-    "amount": 391591129.41,
-    "per_capita": 10347.24,
-    "population": 37845
-   },
-   "003": {
-    "name": "Ashland County",
-    "amount": 168425155.65,
-    "per_capita": 10508.84,
-    "population": 16027
-   },
    "017": {
     "name": "Chippewa County",
     "amount": 496423273.51,
     "per_capita": 7487.87,
     "population": 66297
    },
-   "129": {
-    "name": "Washburn County",
-    "amount": 187610361.99,
-    "per_capita": 11286.19,
-    "population": 16623
-   },
-   "109": {
-    "name": "St. Croix County",
-    "amount": 627618209.36,
-    "per_capita": 6709.91,
-    "population": 93536
-   },
-   "119": {
-    "name": "Taylor County",
-    "amount": 131712493.27,
-    "per_capita": 6614.4,
-    "population": 19913
-   },
-   "019": {
-    "name": "Clark County",
-    "amount": 218394538.03,
-    "per_capita": 6301.24,
-    "population": 34659
-   },
-   "041": {
-    "name": "Forest County",
-    "amount": 99533267.35,
-    "per_capita": 10843.59,
-    "population": 9179
-   },
-   "095": {
-    "name": "Polk County",
-    "amount": 380145759.73,
-    "per_capita": 8452.0,
-    "population": 44977
-   },
-   "013": {
-    "name": "Burnett County",
-    "amount": 208258771.59,
-    "per_capita": 12601.89,
-    "population": 16526
-   },
-   "057": {
-    "name": "Juneau County",
-    "amount": 250051214.51,
-    "per_capita": 9358.9,
-    "population": 26718
-   },
-   "031": {
-    "name": "Douglas County",
-    "amount": 390246997.24,
-    "per_capita": 8810.18,
-    "population": 44295
+   "113": {
+    "name": "Sawyer County",
+    "amount": 220799364.61,
+    "per_capita": 12216.41,
+    "population": 18074
    },
    "005": {
     "name": "Barron County",
@@ -380,11 +272,119 @@
     "per_capita": 8544.56,
     "population": 46711
    },
+   "037": {
+    "name": "Florence County",
+    "amount": 49819579.05,
+    "per_capita": 10930.14,
+    "population": 4558
+   },
+   "031": {
+    "name": "Douglas County",
+    "amount": 390400629.24,
+    "per_capita": 8813.65,
+    "population": 44295
+   },
+   "085": {
+    "name": "Oneida County",
+    "amount": 391591129.41,
+    "per_capita": 10347.24,
+    "population": 37845
+   },
+   "041": {
+    "name": "Forest County",
+    "amount": 99533267.35,
+    "per_capita": 10843.59,
+    "population": 9179
+   },
+   "057": {
+    "name": "Juneau County",
+    "amount": 251907365.4,
+    "per_capita": 9428.38,
+    "population": 26718
+   },
+   "109": {
+    "name": "St. Croix County",
+    "amount": 627628897.32,
+    "per_capita": 6710.02,
+    "population": 93536
+   },
+   "099": {
+    "name": "Price County",
+    "amount": 141439207.7,
+    "per_capita": 10063.98,
+    "population": 14054
+   },
+   "119": {
+    "name": "Taylor County",
+    "amount": 131712493.27,
+    "per_capita": 6614.4,
+    "population": 19913
+   },
+   "007": {
+    "name": "Bayfield County",
+    "amount": 193221542.55,
+    "per_capita": 11912.55,
+    "population": 16220
+   },
    "067": {
     "name": "Langlade County",
-    "amount": 186323025.94,
-    "per_capita": 9559.44,
+    "amount": 186324465.94,
+    "per_capita": 9559.51,
     "population": 19491
+   },
+   "125": {
+    "name": "Vilas County",
+    "amount": 290649510.22,
+    "per_capita": 12611.16,
+    "population": 23047
+   },
+   "129": {
+    "name": "Washburn County",
+    "amount": 187649974.73,
+    "per_capita": 11288.57,
+    "population": 16623
+   },
+   "095": {
+    "name": "Polk County",
+    "amount": 380145759.73,
+    "per_capita": 8452.0,
+    "population": 44977
+   },
+   "141": {
+    "name": "Wood County",
+    "amount": 1577499839.29,
+    "per_capita": 21258.1,
+    "population": 74207
+   },
+   "003": {
+    "name": "Ashland County",
+    "amount": 168425363.34,
+    "per_capita": 10508.85,
+    "population": 16027
+   },
+   "013": {
+    "name": "Burnett County",
+    "amount": 209998784.59,
+    "per_capita": 12707.18,
+    "population": 16526
+   },
+   "081": {
+    "name": "Monroe County",
+    "amount": 470102459.51,
+    "per_capita": 10159.11,
+    "population": 46274
+   },
+   "073": {
+    "name": "Marathon County",
+    "amount": 983569189.15,
+    "per_capita": 7126.64,
+    "population": 138013
+   },
+   "019": {
+    "name": "Clark County",
+    "amount": 218394538.03,
+    "per_capita": 6301.24,
+    "population": 34659
    },
    "051": {
     "name": "Iron County",
@@ -399,7 +399,7 @@
     "population": 28415
    }
   },
-  "district_total_by_geography": 5738340566.26,
-  "as_of": "2026-12-01"
+  "district_total_by_geography": 3613075655.14,
+  "as_of": "2026-12-08"
  }
 }

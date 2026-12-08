@@ -1,11 +1,38 @@
 {
- "generated_at": "2026-12-01T00:13:44+00:00",
+ "generated_at": "2026-12-08T00:40:19+00:00",
  "summary": {
   "total": 33,
-  "pass": 33,
+  "pass": 31,
+  "skip": 1,
+  "warn": 1,
   "ok": true
  },
  "checks": [
+  {
+   "id": "station-links",
+   "title": "Listening links point at stations in the FCC records",
+   "status": "pass",
+   "sources": [
+    "fcc-queries"
+   ],
+   "values": {
+    "linked": 10
+   },
+   "detail": "10 stations carry a link to their broadcaster's listening page, checked on 2026-11-24. (Kept from the last build that read this source.)"
+  },
+  {
+   "id": "fcc-layout",
+   "title": "FCC station records have the expected layout",
+   "status": "pass",
+   "sources": [
+    "fcc-queries"
+   ],
+   "values": {
+    "rows": 720,
+    "readable": 720
+   },
+   "detail": "720 of 720 rows had hemisphere letters and plausible coordinates in the expected positions. (Kept from the last build that read this source.)"
+  },
   {
    "id": "acs-labels",
    "title": "Every Census variable means what the atlas says it means",
@@ -181,31 +208,6 @@
    "detail": "99 district municipalities report a room tax for 2025. Every record filed under a district county matched the atlas's municipality list."
   },
   {
-   "id": "fcc-layout",
-   "title": "FCC station records have the expected layout",
-   "status": "pass",
-   "sources": [
-    "fcc-queries"
-   ],
-   "values": {
-    "rows": 720,
-    "readable": 720
-   },
-   "detail": "720 of 720 rows had hemisphere letters and plausible coordinates in the expected positions."
-  },
-  {
-   "id": "station-links",
-   "title": "Listening links point at stations in the FCC records",
-   "status": "pass",
-   "sources": [
-    "fcc-queries"
-   ],
-   "values": {
-    "linked": 10
-   },
-   "detail": "10 stations carry a link to their broadcaster's listening page, checked on 2026-11-24."
-  },
-  {
    "id": "projects-sourced",
    "title": "Every project fact names an official source",
    "status": "pass",
@@ -227,11 +229,11 @@
     "wisdot-six-year"
    ],
    "values": {
-    "rows": 423,
-    "projects": 423,
+    "rows": 424,
+    "projects": 424,
     "unpriced": 0
    },
-   "detail": "423 projects from 423 rows carry WisDOT's tag for district 7; 0 have no readable cost range. 5 are region-wide and 14 are in a neighboring county. Every project listed under a neighboring county is shared with another district."
+   "detail": "424 projects from 424 rows carry WisDOT's tag for district 7; 0 have no readable cost range. 5 are region-wide and 14 are in a neighboring county. Every project listed under a neighboring county is shared with another district."
   },
   {
    "id": "county-list",
@@ -310,8 +312,8 @@
   {
    "id": "pep-base",
    "title": "County population estimates start from the 2020 Census counts",
-   "status": "pass",
-   "detail": "26 counties compared; largest gap between the estimates base and the census count is 0.08% (Clark). Tolerance 1%.",
+   "status": "skip",
+   "detail": "Not run: 2020 Census county counts unavailable in this build.",
    "sources": [
     "pep",
     "census-pl"
@@ -344,7 +346,7 @@
    "id": "usaspending-total",
    "title": "Two USAspending endpoints report the same district total for the last full fiscal year",
    "status": "pass",
-   "detail": "FY2026: spending over time $5,738,340,566; spending by geography $5,738,340,566 (tolerance 1%).",
+   "detail": "FY2026: spending over time $3,613,075,655; spending by geography $3,613,075,655 (tolerance 1%).",
    "sources": [
     "usaspending"
    ],
@@ -354,7 +356,7 @@
    "id": "roll-calls",
    "title": "No House roll call is missing from the vote record",
    "status": "pass",
-   "detail": "5,092 roll calls read, 2017 to 2026; none missing.",
+   "detail": "5,104 roll calls read, 2017 to 2026; none missing.",
    "sources": [
     "clerk-votes"
    ],
@@ -364,7 +366,7 @@
    "id": "laus-current",
    "title": "Every county has unemployment data through the same latest month",
    "status": "pass",
-   "detail": "County data through 2026-09. All counties current. National data run through 2026-10; the atlas compares counties, Wisconsin, and the nation in the same month.",
+   "detail": "County data through 2026-10. All counties current. National data run through 2026-11; the atlas compares counties, Wisconsin, and the nation in the same month.",
    "sources": [
     "bls-laus"
    ],
@@ -384,8 +386,8 @@
   {
    "id": "note-election-2026",
    "title": "Curated note reviewed on schedule: 2026 general election",
-   "status": "pass",
-   "detail": "Status unofficial; verified 2026-11-20; review by 2026-12-02.",
+   "status": "warn",
+   "detail": "Status unofficial; verified 2026-11-20; review by 2026-12-02. Overdue for review.",
    "sources": [
     "wpr-2026-alfonso",
     "wis-stat-7-70",

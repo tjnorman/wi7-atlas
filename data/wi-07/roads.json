@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:13:44+00:00",
+ "generated_at": "2026-12-08T00:40:19+00:00",
  "sources": [
   {
    "id": "wisdot-six-year",
@@ -9,20 +9,20 @@
    "year": "2026",
    "kind": "Data set",
    "query": "https://dotmaps.wi.gov/arcgis/rest/services/agohub/HIGHWAY_PROGRAM_2_4_6_YEAR/MapServer/1/query?where=CONGRESSIONAL_DISTRICT_NUMBERS LIKE '%7%'",
-   "vintage": "Refreshed 2026-11-28",
-   "accessed": "2026-12-01",
+   "vintage": "Refreshed 2026-12-05",
+   "accessed": "2026-12-08",
    "notes": "District tags and cost ranges are WisDOT's. Project counts are by WisDOT project ID.",
-   "apa": "Wisconsin Department of Transportation. (2026). Construction Projects (6 Year), highway improvement program map service [Data set]. Retrieved December 1, 2026, from https://data-wisdot.opendata.arcgis.com/"
+   "apa": "Wisconsin Department of Transportation. (2026). Construction Projects (6 Year), highway improvement program map service [Data set]. Retrieved December 8, 2026, from https://data-wisdot.opendata.arcgis.com/"
   }
  ],
  "district": "wi-07",
  "source_module": "roads",
  "data": {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-05",
   "total": {
-   "projects": 423,
-   "cost_low": 1556050000,
-   "cost_high": 1930049577
+   "projects": 424,
+   "cost_low": 1556550000,
+   "cost_high": 1932299576
   },
   "unpriced": 0,
   "by_year": [
@@ -34,9 +34,9 @@
    },
    {
     "year": "2027",
-    "projects": 89,
-    "cost_low": 219300000,
-    "cost_high": 283249911
+    "projects": 88,
+    "cost_low": 217550000,
+    "cost_high": 280499912
    },
    {
     "year": "2028",
@@ -47,20 +47,20 @@
    {
     "year": "2029",
     "projects": 83,
-    "cost_low": 277700000,
-    "cost_high": 352099917
+    "cost_low": 277950000,
+    "cost_high": 353099917
    },
    {
     "year": "2030",
-    "projects": 65,
-    "cost_low": 256600000,
-    "cost_high": 318249935
+    "projects": 67,
+    "cost_low": 260600000,
+    "cost_high": 324249933
    },
    {
     "year": "2031 - 2032",
     "projects": 101,
-    "cost_low": 512200000,
-    "cost_high": 613699899
+    "cost_low": 510200000,
+    "cost_high": 611699899
    }
   ],
   "by_county": [
@@ -115,8 +115,8 @@
    {
     "county": "Eau Claire",
     "projects": 4,
-    "cost_low": 10500000,
-    "cost_high": 12249996
+    "cost_low": 10750000,
+    "cost_high": 13249996
    },
    {
     "county": "Florence",
@@ -150,21 +150,21 @@
    },
    {
     "county": "Langlade",
-    "projects": 18,
-    "cost_low": 41000000,
-    "cost_high": 57499982
+    "projects": 19,
+    "cost_low": 43000000,
+    "cost_high": 60499981
    },
    {
     "county": "Lincoln",
     "projects": 30,
-    "cost_low": 118200000,
-    "cost_high": 145999970
+    "cost_low": 122200000,
+    "cost_high": 149999970
    },
    {
     "county": "Marathon",
-    "projects": 62,
-    "cost_low": 218350000,
-    "cost_high": 273199938
+    "projects": 63,
+    "cost_low": 219600000,
+    "cost_high": 275449937
    },
    {
     "county": "Monroe",
@@ -199,8 +199,8 @@
    {
     "county": "Polk",
     "projects": 20,
-    "cost_low": 84350000,
-    "cost_high": 102249980
+    "cost_low": 79350000,
+    "cost_high": 97249980
    },
    {
     "county": "Portage",
@@ -234,9 +234,9 @@
    },
    {
     "county": "Taylor",
-    "projects": 15,
-    "cost_low": 45850000,
-    "cost_high": 56999985
+    "projects": 14,
+    "cost_low": 43850000,
+    "cost_high": 53999986
    },
    {
     "county": "Trempealeau",
@@ -1128,9 +1128,9 @@
     "limits": "Cth N/Rib Mountain Dr Interchange",
     "miles": 0.09,
     "work": "Const/hsip",
-    "cost_low": 500000,
-    "cost_high": 749999,
-    "cost_text": "$500,000 - $749,999",
+    "cost_low": 750000,
+    "cost_high": 999999,
+    "cost_text": "$750,000 - $999,999",
     "shared_with_districts": []
    },
    {
@@ -1497,22 +1497,6 @@
     "shared_with_districts": [
      3
     ]
-   },
-   {
-    "id": "88870372",
-    "year": "2027",
-    "counties": [
-     "Taylor"
-    ],
-    "route": "County A",
-    "title": "Lublin - Stetsonville",
-    "limits": "N Butternut St To N Jefferson St",
-    "miles": 0.61,
-    "work": "Construction/reconstruction",
-    "cost_low": 2000000,
-    "cost_high": 2999999,
-    "cost_text": "$2,000,000 - $2,999,999",
-    "shared_with_districts": []
    },
    {
     "id": "95450374",
@@ -3426,9 +3410,9 @@
     "limits": "Bridge Deck Sealing (Var)",
     "miles": 0.0,
     "work": "Construction/bridge deck sealing",
-    "cost_low": 750000,
-    "cost_high": 999999,
-    "cost_text": "$750,000 - $999,999",
+    "cost_low": 1000000,
+    "cost_high": 1999999,
+    "cost_text": "$1,000,000 - $1,999,999",
     "shared_with_districts": [
      3
     ],
@@ -4697,6 +4681,22 @@
     ]
    },
    {
+    "id": "93600274",
+    "year": "2030",
+    "counties": [
+     "Langlade"
+    ],
+    "route": "County B",
+    "title": "Ush 45 - Sth 52",
+    "limits": "Hill Road To Cth S",
+    "miles": 1.01,
+    "work": "Const/recst",
+    "cost_low": 2000000,
+    "cost_high": 2999999,
+    "cost_text": "$2,000,000 - $2,999,999",
+    "shared_with_districts": []
+   },
+   {
     "id": "16021170",
     "year": "2030",
     "counties": [
@@ -4984,6 +4984,22 @@
     "cost_low": 1000000,
     "cost_high": 1999999,
     "cost_text": "$1,000,000 - $1,999,999",
+    "shared_with_districts": []
+   },
+   {
+    "id": "94790672",
+    "year": "2030",
+    "counties": [
+     "Marathon"
+    ],
+    "route": "County A",
+    "title": "Cth H - Sth 107",
+    "limits": "Cth H To Deer Creek Lane",
+    "miles": 3.85,
+    "work": "Const/pvrpla",
+    "cost_low": 2000000,
+    "cost_high": 2999999,
+    "cost_text": "$2,000,000 - $2,999,999",
     "shared_with_districts": []
    },
    {
@@ -6236,10 +6252,10 @@
     "title": "Merrill - Rhinelander",
     "limits": "Big Hay Meadow Cr To Stillwell Rd",
     "miles": 15.87,
-    "work": "To be determined",
-    "cost_low": 4000000,
-    "cost_high": 4999999,
-    "cost_text": "$4,000,000 - $4,999,999",
+    "work": "Const/psrs",
+    "cost_low": 8000000,
+    "cost_high": 8999999,
+    "cost_text": "$8,000,000 - $8,999,999",
     "shared_with_districts": []
    },
    {
@@ -6413,9 +6429,9 @@
     "limits": "Bus 51 South Curb Ramp Improvements",
     "miles": 2.32,
     "work": "Per wisdot ada trans plan 175 ramps",
-    "cost_low": 2000000,
-    "cost_high": 2999999,
-    "cost_text": "$2,000,000 - $2,999,999",
+    "cost_low": 1000000,
+    "cost_high": 1999999,
+    "cost_text": "$1,000,000 - $1,999,999",
     "shared_with_districts": []
    },
    {
@@ -6698,12 +6714,12 @@
     ],
     "route": "US 008",
     "title": "St Croix Falls - Turtle Lake",
-    "limits": "B-48-0071 & B-48-0072",
+    "limits": "St Croix River B-48-0071",
     "miles": 0.05,
     "work": "To be determined",
-    "cost_low": 30000000,
-    "cost_high": 34999999,
-    "cost_text": "$30,000,000 - $34,999,999",
+    "cost_low": 25000000,
+    "cost_high": 29999999,
+    "cost_text": "$25,000,000 - $29,999,999",
     "shared_with_districts": []
    },
    {

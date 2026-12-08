@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T00:13:40+00:00",
+ "generated_at": "2026-12-08T00:39:34+00:00",
  "sources": [
   {
    "id": "wi-dor-room-tax",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://ww2.revenue.wi.gov/VaultPublic/rest/rt/publish/2025 (and report years 2020–2024 for rate history)",
    "vintage": "Report year 2025",
-   "accessed": "2026-12-01",
+   "accessed": "2026-12-08",
    "notes": "Unaudited, as the department states. The report page reads the same records from this address. Rates as reported under Wis. Stat. § 66.0615.",
-   "apa": "Wisconsin Department of Revenue. (2026). Room tax annual reports (Form SL-304), report year 2025 [Data set]. Retrieved December 1, 2026, from https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html"
+   "apa": "Wisconsin Department of Revenue. (2026). Room tax annual reports (Form SL-304), report year 2025 [Data set]. Retrieved December 8, 2026, from https://ww2.revenue.wi.gov/VaultPublic/publish/rt/report.html"
   }
  ],
  "district": "wi-07",
