@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:40:19+00:00",
+ "generated_at": "2026-12-15T08:50:20+00:00",
  "sources": [
   {
    "id": "wisdot-six-year",
@@ -9,20 +9,20 @@
    "year": "2026",
    "kind": "Data set",
    "query": "https://dotmaps.wi.gov/arcgis/rest/services/agohub/HIGHWAY_PROGRAM_2_4_6_YEAR/MapServer/1/query?where=CONGRESSIONAL_DISTRICT_NUMBERS LIKE '%7%'",
-   "vintage": "Refreshed 2026-12-05",
-   "accessed": "2026-12-08",
+   "vintage": "Refreshed 2026-12-12",
+   "accessed": "2026-12-15",
    "notes": "District tags and cost ranges are WisDOT's. Project counts are by WisDOT project ID.",
-   "apa": "Wisconsin Department of Transportation. (2026). Construction Projects (6 Year), highway improvement program map service [Data set]. Retrieved December 8, 2026, from https://data-wisdot.opendata.arcgis.com/"
+   "apa": "Wisconsin Department of Transportation. (2026). Construction Projects (6 Year), highway improvement program map service [Data set]. Retrieved December 15, 2026, from https://data-wisdot.opendata.arcgis.com/"
   }
  ],
  "district": "wi-07",
  "source_module": "roads",
  "data": {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-12",
   "total": {
    "projects": 424,
-   "cost_low": 1556550000,
-   "cost_high": 1932299576
+   "cost_low": 1560800000,
+   "cost_high": 1936549576
   },
   "unpriced": 0,
   "by_year": [
@@ -34,33 +34,33 @@
    },
    {
     "year": "2027",
-    "projects": 88,
-    "cost_low": 217550000,
-    "cost_high": 280499912
+    "projects": 86,
+    "cost_low": 218050000,
+    "cost_high": 280499914
    },
    {
     "year": "2028",
-    "projects": 84,
-    "cost_low": 283250000,
-    "cost_high": 354749916
+    "projects": 85,
+    "cost_low": 280000000,
+    "cost_high": 350999915
    },
    {
     "year": "2029",
-    "projects": 83,
-    "cost_low": 277950000,
-    "cost_high": 353099917
+    "projects": 82,
+    "cost_low": 269950000,
+    "cost_high": 344099918
    },
    {
     "year": "2030",
-    "projects": 67,
-    "cost_low": 260600000,
-    "cost_high": 324249933
+    "projects": 68,
+    "cost_low": 268600000,
+    "cost_high": 333249932
    },
    {
     "year": "2031 - 2032",
-    "projects": 101,
-    "cost_low": 510200000,
-    "cost_high": 611699899
+    "projects": 102,
+    "cost_low": 517200000,
+    "cost_high": 619699898
    }
   ],
   "by_county": [
@@ -85,8 +85,8 @@
    {
     "county": "Burnett",
     "projects": 9,
-    "cost_low": 49000000,
-    "cost_high": 58999991
+    "cost_low": 51000000,
+    "cost_high": 60999991
    },
    {
     "county": "Chippewa",
@@ -163,8 +163,8 @@
    {
     "county": "Marathon",
     "projects": 63,
-    "cost_low": 219600000,
-    "cost_high": 275449937
+    "cost_low": 219850000,
+    "cost_high": 275699937
    },
    {
     "county": "Monroe",
@@ -229,8 +229,8 @@
    {
     "county": "St. Croix",
     "projects": 23,
-    "cost_low": 77500000,
-    "cost_high": 98249977
+    "cost_low": 79500000,
+    "cost_high": 100249977
    },
    {
     "county": "Taylor",
@@ -281,38 +281,6 @@
     "cost_low": 7000000,
     "cost_high": 7999999,
     "cost_text": "$7,000,000 - $7,999,999",
-    "shared_with_districts": []
-   },
-   {
-    "id": "89950018",
-    "year": "2027",
-    "counties": [
-     "Ashland"
-    ],
-    "route": "LOC STR",
-    "title": "C Ashland, 3Rd Street West",
-    "limits": "Sth 112 To Sth 13",
-    "miles": 1.36,
-    "work": "Construction/resurface",
-    "cost_low": 500000,
-    "cost_high": 749999,
-    "cost_text": "$500,000 - $749,999",
-    "shared_with_districts": []
-   },
-   {
-    "id": "89950020",
-    "year": "2027",
-    "counties": [
-     "Ashland"
-    ],
-    "route": "LOC STR",
-    "title": "C Ashland, Beaser Avenue",
-    "limits": "Maple Lane To Ush 2",
-    "miles": 1.49,
-    "work": "Construction/resurface",
-    "cost_low": 250000,
-    "cost_high": 499999,
-    "cost_text": "$250,000 - $499,999",
     "shared_with_districts": []
    },
    {
@@ -388,7 +356,7 @@
     "route": "LOC STR",
     "title": "T Clinton, 15Th Avenue",
     "limits": "Pond Creek Bridge B-03-0223",
-    "miles": 0.0,
+    "miles": 0.06,
     "work": "Construction/brrpl",
     "cost_low": 500000,
     "cost_high": 749999,
@@ -822,7 +790,7 @@
     "route": "US 012",
     "title": "Eau Claire - Fairchild",
     "limits": "Schoolhouse Creek B-27-0187",
-    "miles": 0.05,
+    "miles": 0.09,
     "work": "Construction/bridge replacement",
     "cost_low": 1000000,
     "cost_high": 1999999,
@@ -1016,9 +984,9 @@
     "limits": "Mcgivern Creek Bridge, B-37-0496",
     "miles": 0.03,
     "work": "Const/replacement",
-    "cost_low": 500000,
-    "cost_high": 749999,
-    "cost_text": "$500,000 - $749,999",
+    "cost_low": 750000,
+    "cost_high": 999999,
+    "cost_text": "$750,000 - $999,999",
     "shared_with_districts": []
    },
    {
@@ -1473,11 +1441,11 @@
     "route": "County E",
     "title": "T St Joseph, Cth E",
     "limits": "Cth I & E Intersection",
-    "miles": 0.01,
+    "miles": 0.25,
     "work": "Construction/safety",
-    "cost_low": 1000000,
-    "cost_high": 1999999,
-    "cost_text": "$1,000,000 - $1,999,999",
+    "cost_low": 2000000,
+    "cost_high": 2999999,
+    "cost_text": "$2,000,000 - $2,999,999",
     "shared_with_districts": []
    },
    {
@@ -1725,6 +1693,38 @@
     "shared_with_districts": []
    },
    {
+    "id": "89950018",
+    "year": "2028",
+    "counties": [
+     "Ashland"
+    ],
+    "route": "LOC STR",
+    "title": "C Ashland, 3Rd Street West",
+    "limits": "Sth 112 To Sth 13",
+    "miles": 1.36,
+    "work": "Construction/resurface",
+    "cost_low": 500000,
+    "cost_high": 749999,
+    "cost_text": "$500,000 - $749,999",
+    "shared_with_districts": []
+   },
+   {
+    "id": "89950020",
+    "year": "2028",
+    "counties": [
+     "Ashland"
+    ],
+    "route": "LOC STR",
+    "title": "C Ashland, Beaser Avenue",
+    "limits": "Maple Lane To Ush 2",
+    "miles": 1.49,
+    "work": "Construction/resurface",
+    "cost_low": 250000,
+    "cost_high": 499999,
+    "cost_text": "$250,000 - $499,999",
+    "shared_with_districts": []
+   },
+   {
     "id": "89950028",
     "year": "2028",
     "counties": [
@@ -1863,22 +1863,6 @@
     "limits": "Cth K S To Yellow Rvr Br B-07-0019",
     "miles": 5.16,
     "work": "Construction/resurface",
-    "cost_low": 5000000,
-    "cost_high": 5999999,
-    "cost_text": "$5,000,000 - $5,999,999",
-    "shared_with_districts": []
-   },
-   {
-    "id": "85600174",
-    "year": "2028",
-    "counties": [
-     "Burnett"
-    ],
-    "route": "WIS 077",
-    "title": "St Croix River - Danbury",
-    "limits": "Mn/Wi State Ln To Sth 35 S",
-    "miles": 3.97,
-    "work": "Construction/pavement replacement",
     "cost_low": 5000000,
     "cost_high": 5999999,
     "cost_text": "$5,000,000 - $5,999,999",
@@ -2853,9 +2837,9 @@
     "limits": "Cth T To Cth Bb (Eb & Wb)",
     "miles": 5.66,
     "work": "Construction/resurface",
-    "cost_low": 11000000,
-    "cost_high": 11999999,
-    "cost_text": "$11,000,000 - $11,999,999",
+    "cost_low": 12000000,
+    "cost_high": 12999999,
+    "cost_text": "$12,000,000 - $12,999,999",
     "shared_with_districts": []
    },
    {
@@ -3362,22 +3346,6 @@
     "cost_low": 3000000,
     "cost_high": 3999999,
     "cost_text": "$3,000,000 - $3,999,999",
-    "shared_with_districts": []
-   },
-   {
-    "id": "80100077",
-    "year": "2029",
-    "counties": [
-     "Douglas"
-    ],
-    "route": "WIS 035",
-    "title": "Dairyland - Superior",
-    "limits": "Cth B S To 69Th St",
-    "miles": 8.54,
-    "work": "Construction/cir",
-    "cost_low": 8000000,
-    "cost_high": 8999999,
-    "cost_text": "$8,000,000 - $8,999,999",
     "shared_with_districts": []
    },
    {
@@ -4136,8 +4104,8 @@
     ],
     "route": "WIS 073",
     "title": "Thorp - Ingram",
-    "limits": "Crazy Horse Creek Bridge B-54-0New",
-    "miles": 0.0,
+    "limits": "Crazy Horse Creek Bridge B-54-0142",
+    "miles": 0.03,
     "work": "Construction/brrrpl",
     "cost_low": 750000,
     "cost_high": 999999,
@@ -4312,8 +4280,8 @@
     ],
     "route": "WIS 073",
     "title": "Thorp - Ingram",
-    "limits": "Fisher River Culvert C-60-0New",
-    "miles": 0.01,
+    "limits": "Fisher River Culvert C-60-0022",
+    "miles": 0.04,
     "work": "Construction/culvert replacement",
     "cost_low": 750000,
     "cost_high": 999999,
@@ -4593,6 +4561,22 @@
     "cost_low": 1000000,
     "cost_high": 1999999,
     "cost_text": "$1,000,000 - $1,999,999",
+    "shared_with_districts": []
+   },
+   {
+    "id": "80100077",
+    "year": "2030",
+    "counties": [
+     "Douglas"
+    ],
+    "route": "WIS 035",
+    "title": "Dairyland - Superior",
+    "limits": "Cth B S To 69Th St",
+    "miles": 8.54,
+    "work": "Construction/cir",
+    "cost_low": 8000000,
+    "cost_high": 8999999,
+    "cost_text": "$8,000,000 - $8,999,999",
     "shared_with_districts": []
    },
    {
@@ -5775,6 +5759,22 @@
     "cost_low": 750000,
     "cost_high": 999999,
     "cost_text": "$750,000 - $999,999",
+    "shared_with_districts": []
+   },
+   {
+    "id": "85600174",
+    "year": "2031 - 2032",
+    "counties": [
+     "Burnett"
+    ],
+    "route": "WIS 077",
+    "title": "St Croix River - Danbury",
+    "limits": "Mn/Wi State Ln To Sth 35 S",
+    "miles": 3.97,
+    "work": "Construction/pavement replacement",
+    "cost_low": 7000000,
+    "cost_high": 7999999,
+    "cost_text": "$7,000,000 - $7,999,999",
     "shared_with_districts": []
    },
    {

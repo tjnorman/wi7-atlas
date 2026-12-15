@@ -2,7 +2,7 @@
  "sources": {
   "geography": {
    "status": "ok",
-   "updated": "2026-12-08T00:35:00+00:00",
+   "updated": "2026-12-15T08:45:27+00:00",
    "error": null,
    "sources": [
     "census-cb",
@@ -14,7 +14,7 @@
   },
   "legislators": {
    "status": "ok",
-   "updated": "2026-12-08T00:35:06+00:00",
+   "updated": "2026-12-15T08:45:34+00:00",
    "error": null,
    "sources": [
     "congress-legislators",
@@ -23,7 +23,7 @@
   },
   "acs": {
    "status": "ok",
-   "updated": "2026-12-08T00:35:14+00:00",
+   "updated": "2026-12-15T08:45:40+00:00",
    "error": null,
    "sources": [
     "acs1",
@@ -32,7 +32,7 @@
   },
   "pep": {
    "status": "ok",
-   "updated": "2026-12-08T00:36:22+00:00",
+   "updated": "2026-12-15T08:46:54+00:00",
    "error": null,
    "sources": [
     "pep"
@@ -40,7 +40,7 @@
   },
   "laus": {
    "status": "ok",
-   "updated": "2026-12-08T00:36:22+00:00",
+   "updated": "2026-12-15T08:46:54+00:00",
    "error": null,
    "sources": [
     "bls-laus"
@@ -48,7 +48,7 @@
   },
   "qcew": {
    "status": "ok",
-   "updated": "2026-12-08T00:36:23+00:00",
+   "updated": "2026-12-15T08:46:55+00:00",
    "error": null,
    "sources": [
     "bls-qcew"
@@ -56,7 +56,7 @@
   },
   "usaspending": {
    "status": "ok",
-   "updated": "2026-12-08T00:36:35+00:00",
+   "updated": "2026-12-15T08:47:07+00:00",
    "error": null,
    "sources": [
     "usaspending"
@@ -64,7 +64,7 @@
   },
   "elections": {
    "status": "ok",
-   "updated": "2026-12-08T00:37:01+00:00",
+   "updated": "2026-12-15T08:47:21+00:00",
    "error": null,
    "sources": [
     "medsl-house",
@@ -73,7 +73,7 @@
   },
   "fec": {
    "status": "ok",
-   "updated": "2026-12-08T00:37:04+00:00",
+   "updated": "2026-12-15T08:47:24+00:00",
    "error": null,
    "sources": [
     "fec"
@@ -81,7 +81,7 @@
   },
   "votes": {
    "status": "ok",
-   "updated": "2026-12-08T00:37:06+00:00",
+   "updated": "2026-12-15T08:47:25+00:00",
    "error": null,
    "sources": [
     "clerk-votes"
@@ -89,7 +89,7 @@
   },
   "irs": {
    "status": "ok",
-   "updated": "2026-12-08T00:36:57+00:00",
+   "updated": "2026-12-15T08:47:18+00:00",
    "error": null,
    "sources": [
     "irs-soi-cd"
@@ -97,7 +97,7 @@
   },
   "cameras": {
    "status": "ok",
-   "updated": "2026-12-08T00:39:22+00:00",
+   "updated": "2026-12-15T08:50:03+00:00",
    "error": null,
    "sources": [
     "open-eagle-eye"
@@ -105,7 +105,7 @@
   },
   "colleges": {
    "status": "ok",
-   "updated": "2026-12-08T00:39:23+00:00",
+   "updated": "2026-12-15T08:50:04+00:00",
    "error": null,
    "sources": [
     "nces-ipeds-hd",
@@ -114,24 +114,23 @@
   },
   "municipalities": {
    "status": "ok",
-   "updated": "2026-12-08T00:39:25+00:00",
+   "updated": "2026-12-15T08:50:07+00:00",
    "error": null,
    "sources": [
     "census-cousub-rel"
    ]
   },
   "broadcast": {
-   "status": "stale",
-   "updated": "2026-12-01T00:13:40+00:00",
-   "error": "FetchError: Gave up on https://transition.fcc.gov/fcc-bin/amq?state=WI&status=L&list=4: HTTP 503 for https://transition.fcc.gov/fcc-bin/amq?state=WI&status=L&list=4",
+   "status": "ok",
+   "updated": "2026-12-15T08:50:15+00:00",
+   "error": null,
    "sources": [
     "fcc-queries"
-   ],
-   "attempted": "2026-12-08T00:39:34+00:00"
+   ]
   },
   "ssa": {
    "status": "ok",
-   "updated": "2026-12-08T00:37:01+00:00",
+   "updated": "2026-12-15T08:47:21+00:00",
    "error": null,
    "sources": [
     "ssa-cong-stats"
@@ -139,7 +138,7 @@
   },
   "projects": {
    "status": "ok",
-   "updated": "2026-12-08T00:40:18+00:00",
+   "updated": "2026-12-15T08:50:19+00:00",
    "error": null,
    "sources": [
     "mndot-blatnik-2026-10-30",
@@ -149,7 +148,7 @@
   },
   "roads": {
    "status": "ok",
-   "updated": "2026-12-08T00:40:18+00:00",
+   "updated": "2026-12-15T08:50:19+00:00",
    "error": null,
    "sources": [
     "wisdot-six-year"
@@ -157,7 +156,7 @@
   },
   "roomtax": {
    "status": "ok",
-   "updated": "2026-12-08T00:39:26+00:00",
+   "updated": "2026-12-15T08:50:08+00:00",
    "error": null,
    "sources": [
     "wi-dor-room-tax"
@@ -166,7 +165,7 @@
  },
  "district": "wi-07",
  "name": "Wisconsin's 7th Congressional District",
- "built_at": "2026-12-08T00:40:19+00:00",
- "requests": 5353,
+ "built_at": "2026-12-15T08:50:20+00:00",
+ "requests": 5375,
  "requests_from_cache": 4792
 }
