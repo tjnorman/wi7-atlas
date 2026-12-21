@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:50:04+00:00",
+ "generated_at": "2026-12-21T20:22:22+00:00",
  "sources": [
   {
    "id": "open-eagle-eye",
@@ -10,16 +10,16 @@
    "kind": "Data set",
    "query": "https://raw.githubusercontent.com/stuchapin909/Open-Eagle-Eye/master/cameras.json",
    "vintage": null,
-   "accessed": "2026-12-15",
+   "accessed": "2026-12-21",
    "notes": "A volunteer-maintained list of public still-image cameras, published under the MIT licence. The atlas keeps name, position, and address only. Images belong to the agency that runs each camera and load from that agency. The registry does not list every camera an agency operates.",
-   "apa": "Open Eagle Eye (stuchapin909). (2026). Public camera registry [Data set]. Retrieved December 15, 2026, from https://github.com/stuchapin909/Open-Eagle-Eye"
+   "apa": "Open Eagle Eye (stuchapin909). (2026). Public camera registry [Data set]. Retrieved December 21, 2026, from https://github.com/stuchapin909/Open-Eagle-Eye"
   }
  ],
  "district": "wi-07",
  "source_module": "cameras",
  "data": {
   "count": 24,
-  "registry_total": 36301,
+  "registry_total": 27132,
   "rejected_inside_district": {},
   "cameras": [
    {

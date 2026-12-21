@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:46:54+00:00",
+ "generated_at": "2026-12-21T20:19:16+00:00",
  "sources": [
   {
    "id": "pep",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv",
    "vintage": "Vintage 2025",
-   "accessed": "2026-12-15",
+   "accessed": "2026-12-21",
    "notes": null,
-   "apa": "U.S. Census Bureau. (2026). County population totals and components of change: April 1, 2020 to July 1, 2025 (Vintage 2025) [Data set]. Retrieved December 15, 2026, from https://www.census.gov/programs-surveys/popest/data/tables.html"
+   "apa": "U.S. Census Bureau. (2026). County population totals and components of change: April 1, 2020 to July 1, 2025 (Vintage 2025) [Data set]. Retrieved December 21, 2026, from https://www.census.gov/programs-surveys/popest/data/tables.html"
   }
  ],
  "district": "wi-07",
