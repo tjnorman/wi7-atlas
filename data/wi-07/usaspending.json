@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:19:41+00:00",
+ "generated_at": "2026-12-28T21:35:55+00:00",
  "sources": [
   {
    "id": "usaspending",
@@ -10,9 +10,9 @@
    "kind": "Data set",
    "query": "https://api.usaspending.gov/api/v2/search/spending_over_time/ (place of performance WI-07, current district lines)",
    "vintage": null,
-   "accessed": "2026-12-21",
+   "accessed": "2026-12-28",
    "notes": "Obligations are commitments to spend, reported by agencies and revised over time. Awards are placed by where the work happens. Some payments to individuals are reported only at county or state level and are not included in district totals.",
-   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved December 21, 2026, from https://www.usaspending.gov/search"
+   "apa": "U.S. Department of the Treasury, Bureau of the Fiscal Service. (2026). USAspending.gov award obligations by place of performance [Data set]. Retrieved December 28, 2026, from https://www.usaspending.gov/search"
   }
  ],
  "district": "wi-07",
@@ -48,100 +48,100 @@
   "years": [
    {
     "fy": 2018,
-    "total": 2158003749.4700003,
+    "total": 2158377417.61,
     "contracts": 215240575.96,
-    "grants": 436796688.36,
-    "direct": 1452023023.43,
+    "grants": 436732530.36,
+    "direct": 1452460849.57,
     "loans": 82181.48,
     "idv": 0,
     "other": 53861280.24
    },
    {
     "fy": 2019,
-    "total": 2962727482.1400003,
+    "total": 2962019808.75,
     "contracts": 117026930.98,
-    "grants": 229027839.81,
-    "direct": 2543186828.07,
+    "grants": 227934713.81,
+    "direct": 2543572280.68,
     "loans": -1692346.42,
     "idv": 0,
     "other": 75178229.7
    },
    {
     "fy": 2020,
-    "total": 2127238864.35,
+    "total": 2127458390.54,
     "contracts": 88817308.06,
-    "grants": 272293196.62,
-    "direct": 1439179091.99,
+    "grants": 272090796.62,
+    "direct": 1439601018.18,
     "loans": 256823897.59,
     "idv": 0,
     "other": 70125370.09
    },
    {
     "fy": 2021,
-    "total": 3067814780.2900004,
+    "total": 3065727010.2700005,
     "contracts": 39786695.3,
-    "grants": 680316222.34,
-    "direct": 2188248952.28,
+    "grants": 677777848.32,
+    "direct": 2188699556.28,
     "loans": 107438202.45,
     "idv": 0,
     "other": 52024707.92
    },
    {
     "fy": 2022,
-    "total": 3238898661.45,
+    "total": 3236718363.75,
     "contracts": 32249463.72,
-    "grants": 242702908.17,
-    "direct": 2899349891.21,
+    "grants": 240134897.38,
+    "direct": 2899737604.3,
     "loans": -361344.2,
     "idv": 0,
     "other": 64957742.55
    },
    {
     "fy": 2023,
-    "total": 15136491099.9,
+    "total": 15055285428.91,
     "contracts": 69709092.44,
-    "grants": 6928598501.79,
-    "direct": 8119537092.77,
+    "grants": 6846955828.04,
+    "direct": 8119974095.53,
     "loans": -3859350.99,
     "idv": 0,
     "other": 22505763.89
    },
    {
     "fy": 2024,
-    "total": 4092533969.07,
-    "contracts": 99264566.81,
-    "grants": 412993677.83,
-    "direct": 3558288063.25,
+    "total": 4091499068.15,
+    "contracts": 99217350.81,
+    "grants": 411224732.2,
+    "direct": 3559069323.96,
     "loans": 2092987.68,
     "idv": 0,
     "other": 19894673.5
    },
    {
     "fy": 2025,
-    "total": 1446060248.82,
-    "contracts": 40489387.56,
-    "grants": 514843049.77,
-    "direct": 880276294.04,
-    "loans": -2913925.81,
+    "total": 1440388015.62,
+    "contracts": 40988893.56,
+    "grants": 507993417.57,
+    "direct": 880980737.04,
+    "loans": -2940475.81,
     "idv": 0,
     "other": 13365443.26
    },
    {
     "fy": 2026,
-    "total": 3537408041.64,
-    "contracts": 72354217.39,
-    "grants": 449286718.79,
-    "direct": 3011664783.7,
-    "loans": -1549179.88,
+    "total": 3525194967.76,
+    "contracts": 72473718.57,
+    "grants": 436856300.26,
+    "direct": 3011646518.96,
+    "loans": -1526803.71,
     "idv": 0,
-    "other": 5651501.640000001
+    "other": 5745233.68
    }
   ],
   "top_agencies": [
    {
     "name": "Department of Health and Human Services",
     "code": "HHS",
-    "amount": 2488274969.02
+    "amount": 2478961096.02
    },
    {
     "name": "Social Security Administration",
@@ -156,7 +156,7 @@
    {
     "name": "Department of Veterans Affairs",
     "code": "VA",
-    "amount": 149890857.11
+    "amount": 147104415.93
    },
    {
     "name": "Department of Transportation",
@@ -166,7 +166,7 @@
    {
     "name": "Department of Agriculture",
     "code": "USDA",
-    "amount": 65675569.35
+    "amount": 65773412.82
    },
    {
     "name": "Department of the Interior",
@@ -176,12 +176,12 @@
    {
     "name": "Department of Defense",
     "code": "DOD",
-    "amount": 27158526.55
+    "amount": 27278027.73
    },
    {
     "name": "Department of Housing and Urban Development",
     "code": "HUD",
-    "amount": 18870704.51
+    "amount": 19013332.51
    },
    {
     "name": "Environmental Protection Agency",
@@ -242,59 +242,11 @@
    }
   ],
   "counties_whole": {
-   "095": {
-    "name": "Polk County",
-    "amount": 381594964.15,
-    "per_capita": 8484.22,
-    "population": 44977
-   },
-   "107": {
-    "name": "Rusk County",
-    "amount": 125451305.23,
-    "per_capita": 8842.07,
-    "population": 14188
-   },
-   "109": {
-    "name": "St. Croix County",
-    "amount": 627632660.58,
-    "per_capita": 6710.07,
-    "population": 93536
-   },
-   "003": {
-    "name": "Ashland County",
-    "amount": 168427449.59,
-    "per_capita": 10508.98,
-    "population": 16027
-   },
-   "057": {
-    "name": "Juneau County",
-    "amount": 254518585.82,
-    "per_capita": 9526.11,
-    "population": 26718
-   },
-   "141": {
-    "name": "Wood County",
-    "amount": 1577499839.29,
-    "per_capita": 21258.1,
-    "population": 74207
-   },
-   "125": {
-    "name": "Vilas County",
-    "amount": 290649510.22,
-    "per_capita": 12611.16,
-    "population": 23047
-   },
-   "113": {
-    "name": "Sawyer County",
-    "amount": 220799364.61,
-    "per_capita": 12216.41,
-    "population": 18074
-   },
-   "053": {
-    "name": "Jackson County",
-    "amount": 153865048.68,
-    "per_capita": 7276.66,
-    "population": 21145
+   "041": {
+    "name": "Forest County",
+    "amount": 99533267.35,
+    "per_capita": 10843.59,
+    "population": 9179
    },
    "037": {
     "name": "Florence County",
@@ -302,35 +254,23 @@
     "per_capita": 10930.14,
     "population": 4558
    },
-   "085": {
-    "name": "Oneida County",
-    "amount": 391608186.07,
-    "per_capita": 10347.69,
-    "population": 37845
+   "073": {
+    "name": "Marathon County",
+    "amount": 983576076.13,
+    "per_capita": 7126.69,
+    "population": 138013
    },
-   "051": {
-    "name": "Iron County",
-    "amount": 65316337.42,
-    "per_capita": 10643.04,
-    "population": 6137
+   "057": {
+    "name": "Juneau County",
+    "amount": 272114802.88,
+    "per_capita": 10184.7,
+    "population": 26718
    },
-   "119": {
-    "name": "Taylor County",
-    "amount": 131712493.27,
-    "per_capita": 6614.4,
-    "population": 19913
-   },
-   "081": {
-    "name": "Monroe County",
-    "amount": 483892942.78,
-    "per_capita": 10457.12,
-    "population": 46274
-   },
-   "005": {
-    "name": "Barron County",
-    "amount": 399124943.54,
-    "per_capita": 8544.56,
-    "population": 46711
+   "109": {
+    "name": "St. Croix County",
+    "amount": 627646577.44,
+    "per_capita": 6710.21,
+    "population": 93536
    },
    "019": {
     "name": "Clark County",
@@ -338,47 +278,11 @@
     "per_capita": 6301.24,
     "population": 34659
    },
-   "017": {
-    "name": "Chippewa County",
-    "amount": 496573584.84,
-    "per_capita": 7490.14,
-    "population": 66297
-   },
-   "099": {
-    "name": "Price County",
-    "amount": 141439207.7,
-    "per_capita": 10063.98,
-    "population": 14054
-   },
-   "073": {
-    "name": "Marathon County",
-    "amount": 983576076.13,
-    "per_capita": 7126.69,
-    "population": 138013
-   },
-   "013": {
-    "name": "Burnett County",
-    "amount": 210180758.59,
-    "per_capita": 12718.19,
-    "population": 16526
-   },
    "129": {
     "name": "Washburn County",
-    "amount": 187682284.23,
-    "per_capita": 11290.52,
+    "amount": 187691791.75,
+    "per_capita": 11291.09,
     "population": 16623
-   },
-   "067": {
-    "name": "Langlade County",
-    "amount": 186324465.94,
-    "per_capita": 9559.51,
-    "population": 19491
-   },
-   "031": {
-    "name": "Douglas County",
-    "amount": 390400629.24,
-    "per_capita": 8813.65,
-    "population": 44295
    },
    "069": {
     "name": "Lincoln County",
@@ -386,20 +290,116 @@
     "per_capita": 9113.89,
     "population": 28415
    },
-   "041": {
-    "name": "Forest County",
-    "amount": 99533267.35,
-    "per_capita": 10843.59,
-    "population": 9179
+   "113": {
+    "name": "Sawyer County",
+    "amount": 220799364.61,
+    "per_capita": 12216.41,
+    "population": 18074
+   },
+   "095": {
+    "name": "Polk County",
+    "amount": 381675964.15,
+    "per_capita": 8486.03,
+    "population": 44977
+   },
+   "005": {
+    "name": "Barron County",
+    "amount": 399124943.54,
+    "per_capita": 8544.56,
+    "population": 46711
+   },
+   "067": {
+    "name": "Langlade County",
+    "amount": 186324465.94,
+    "per_capita": 9559.51,
+    "population": 19491
+   },
+   "099": {
+    "name": "Price County",
+    "amount": 141439207.7,
+    "per_capita": 10063.98,
+    "population": 14054
+   },
+   "125": {
+    "name": "Vilas County",
+    "amount": 290649510.22,
+    "per_capita": 12611.16,
+    "population": 23047
+   },
+   "031": {
+    "name": "Douglas County",
+    "amount": 390400629.24,
+    "per_capita": 8813.65,
+    "population": 44295
+   },
+   "085": {
+    "name": "Oneida County",
+    "amount": 391608186.07,
+    "per_capita": 10347.69,
+    "population": 37845
+   },
+   "017": {
+    "name": "Chippewa County",
+    "amount": 496573584.84,
+    "per_capita": 7490.14,
+    "population": 66297
+   },
+   "081": {
+    "name": "Monroe County",
+    "amount": 489653918.98,
+    "per_capita": 10581.62,
+    "population": 46274
+   },
+   "003": {
+    "name": "Ashland County",
+    "amount": 168429842.39,
+    "per_capita": 10509.13,
+    "population": 16027
+   },
+   "013": {
+    "name": "Burnett County",
+    "amount": 210180758.59,
+    "per_capita": 12718.19,
+    "population": 16526
+   },
+   "141": {
+    "name": "Wood County",
+    "amount": 1577499839.29,
+    "per_capita": 21258.1,
+    "population": 74207
    },
    "007": {
     "name": "Bayfield County",
     "amount": 193221542.55,
     "per_capita": 11912.55,
     "population": 16220
+   },
+   "053": {
+    "name": "Jackson County",
+    "amount": 153865048.68,
+    "per_capita": 7276.66,
+    "population": 21145
+   },
+   "051": {
+    "name": "Iron County",
+    "amount": 65316337.42,
+    "per_capita": 10643.04,
+    "population": 6137
+   },
+   "107": {
+    "name": "Rusk County",
+    "amount": 125451305.23,
+    "per_capita": 8842.07,
+    "population": 14188
+   },
+   "119": {
+    "name": "Taylor County",
+    "amount": 131712493.27,
+    "per_capita": 6614.4,
+    "population": 19913
    }
   },
-  "district_total_by_geography": 3537408041.64,
-  "as_of": "2026-12-21"
+  "district_total_by_geography": 3525194967.76,
+  "as_of": "2026-12-28"
  }
 }
