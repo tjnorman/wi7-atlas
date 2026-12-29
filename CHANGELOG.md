@@ -2,6 +2,11 @@
 
 All notable changes to the WI-7 Atlas. Corrections to data or wording are listed under **Corrections**.
 
+## 1.3.1 — 2026-12-28
+
+### Corrections
+- 2026 general election note: now gives the Wisconsin Elections Commission's certified results (certified November 30, 2026): Michael Alfonso 191,846 (56.3%), Fred Clark 148,645 (43.6%), 298 scattered, 340,789 cast. It previously described the race as an unofficial election-night call. The 26 county totals in the commission's ward-by-ward report add to the certified district total.
+
 ## 1.3.0 — 2026-11-28
 
 ### Added

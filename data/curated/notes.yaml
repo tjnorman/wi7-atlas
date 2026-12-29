@@ -9,17 +9,26 @@
 notes:
   - id: election-2026
     section: representation
-    status: unofficial
+    status: verified
     title: 2026 general election
     text: >-
-      The Associated Press called the November 3, 2026 race for the open
-      7th District seat for Republican Michael Alfonso over Democrat Fred
-      Clark on election night. Results stay unofficial until the Wisconsin
-      Elections Commission completes the state canvass, which state law
-      requires on or before December 1, 2026.
-    verified_on: 2026-11-20
-    review_by: 2026-12-02
+      Certified results: Republican Michael Alfonso won the November 3, 2026
+      race for the open 7th District seat with 191,846 votes (56.3%) to
+      148,645 (43.6%) for Democrat Fred Clark, of 340,789 cast, including 298
+      scattered votes. The Wisconsin Elections Commission certified the
+      results on November 30, 2026. Alfonso takes office January 3, 2027.
+      Updated December 28, 2026: this note previously reported the
+      election-night call as unofficial.
+    verified_on: 2026-12-28
+    review_by: 2027-01-15
     sources:
+      - id: wec-2026-general-canvass
+        label: WEC, certified Nov 30, 2026
+        apa: >-
+          Wisconsin Elections Commission. (2026, November 30). November 3,
+          2026 general election results [Statement of canvass; ward by ward
+          report].
+        url: https://elections.wi.gov/election-result/november-3-2026-general-election-results
       - id: wpr-2026-alfonso
         label: WPR, Nov 4, 2026
         apa: >-
