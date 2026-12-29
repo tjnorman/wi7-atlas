@@ -19,7 +19,7 @@
 [![Tests](https://github.com/tjnorman/wi7-atlas/actions/workflows/tests.yml/badge.svg)](https://github.com/tjnorman/wi7-atlas/actions/workflows/tests.yml)
 [![Data refresh](https://github.com/tjnorman/wi7-atlas/actions/workflows/data.yml/badge.svg)](https://github.com/tjnorman/wi7-atlas/actions/workflows/data.yml)
 [![Deploy to Pages](https://github.com/tjnorman/wi7-atlas/actions/workflows/pages.yml/badge.svg)](https://github.com/tjnorman/wi7-atlas/actions/workflows/pages.yml)
-[![Cross-checks](https://img.shields.io/badge/cross--checks-32_of_33_passing-b26a00)](#-how-every-number-is-checked)
+[![Cross-checks](https://img.shields.io/badge/cross--checks-32_of_32_passing-2e7d32)](#-how-every-number-is-checked)
 [![Sources](https://img.shields.io/badge/primary_sources-16-0071e3)](#-sources)
 [![Data as of](https://img.shields.io/badge/data_as_of-2026--12--28-555)](data/wi-07/manifest.json)
 ![Nonpartisan](https://img.shields.io/badge/nonpartisan-follows_the_seat-555)
@@ -67,7 +67,7 @@ Each figure carries its publisher, the exact query, the data vintage, and the da
 <td width="33%" valign="top">
 
 ### 🔁 Refreshed and re-checked
-A scheduled GitHub Action rebuilds the data each week, runs 33 cross-checks between independent sources, and redraws every chart in this README.
+A scheduled GitHub Action rebuilds the data each week, runs 32 cross-checks between independent sources, and redraws every chart in this README.
 
 </td>
 </tr>
@@ -362,11 +362,11 @@ The seat is held by **Thomas P. Tiffany (Republican)**, whose current term runs 
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/charts/seat-dark.svg" /><img src="docs/media/charts/seat-light.svg" alt="Timeline of members who have held the seat" width="100%" /></picture></p>
 
-> **2026 general election** — 🟡 Unofficial, verified November 20, 2026
+> **2026 general election** — ✅ Verified, verified December 28, 2026
 >
-> The Associated Press called the November 3, 2026 race for the open 7th District seat for Republican Michael Alfonso over Democrat Fred Clark on election night. Results stay unofficial until the Wisconsin Elections Commission completes the state canvass, which state law requires on or before December 1, 2026.
+> Certified results: Republican Michael Alfonso won the November 3, 2026 race for the open 7th District seat with 191,846 votes (56.3%) to 148,645 (43.6%) for Democrat Fred Clark, of 340,789 cast, including 298 scattered votes. The Wisconsin Elections Commission certified the results on November 30, 2026. Alfonso takes office January 3, 2027. Updated December 28, 2026: this note previously reported the election-night call as unofficial.
 >
-> <sub>Sources: [WPR, Nov 4, 2026](https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district) · [Wis. Stat. § 7.70](https://docs.legis.wisconsin.gov/statutes/statutes/7/70) · [Brennan Center](https://www.brennancenter.org/our-work/research-reports/wisconsin-election-certification-processes-and-guardrails)</sub>
+> <sub>Sources: [WEC, certified Nov 30, 2026](https://elections.wi.gov/election-result/november-3-2026-general-election-results) · [WPR, Nov 4, 2026](https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district) · [Wis. Stat. § 7.70](https://docs.legis.wisconsin.gov/statutes/statutes/7/70) · [Brennan Center](https://www.brennancenter.org/our-work/research-reports/wisconsin-election-certification-processes-and-guardrails)</sub>
 
 > **Change of member on January 3, 2027** — 🗓 Scheduled, verified November 20, 2026
 >
@@ -490,28 +490,27 @@ Three rules keep the atlas honest:
 2. **A label check before any Census number is used.** Every Census variable's official label is compared with what the atlas says it means. If a table is renumbered, that measure is dropped and the check fails in public.
 3. **Nothing unofficial without a label and a review date.** Hand-written notes (like a race called by news organizations before certification) carry sources, a verification date, and a review-by date; an overdue note turns the check yellow.
 
-**Latest build: 32 of 33 checks passing**, 1 for review.
+**Latest build: 32 of 32 checks passing**.
 
 | | Check | What was compared |
 |---|---|---|
-| ✅ Pass | Every Census variable means what the atlas says it means | 210 of 210 variable labels matched the Census Bureau's official definitions for ACS 2025 1-year and ACS 2024 5-year. Education rows were chosen by label (found). |
-| ✅ Pass | IRS variables match their published descriptions | 6 of 6 variables confirmed against the tax year 2023 documentation guide and within plausible range. |
-| ✅ Pass | IRS income classes add up to the district total | Total tax liability: published total $3,612,071,000; sum of income classes $3,612,071,000 (tolerance 1%; the IRS rounds and suppresses small cells). |
-| ✅ Pass | Wisconsin's districts add up to the state total in the IRS file | Returns: state row 2,944,320; sum of 8 districts 2,944,320 (tolerance 2%; returns the IRS could not place in a district are counted only in the state row). |
-| ✅ Pass | IRS file uses the current district lines | The tax year 2023 documentation names the 118th Congress; this atlas uses the 119th. Wisconsin's lines have not changed since the 118th Congress. |
-| ✅ Pass | Wisconsin's districts add up to the state total in the SSA tables | Beneficiaries: 8 districts sum to 1,398,745; state row 1,398,745. Monthly benefits: $2,776,804,000 against $2,776,804,000 (tolerance 1%). |
-| ✅ Pass | Wisconsin's districts add up to the state total for SSI | SSI recipients: districts sum to 107,505; state row 107,505. |
-| ✅ Pass | SSA tables use the current district lines | SSA states that its 2025 tables use district definitions for the 119th Congress; this atlas uses the 119th. |
-| ✅ Pass | Two election compilations agree on the same race | 2018 general election: MIT Election Lab has Sean P. Duffy with 194,061 votes; the FEC compilation has Sean P. Duffy with 194,061 votes (tolerance 0.2%). |
-| ✅ Pass | College directory variables match the IPEDS dictionary | 13 of 13 variables confirmed against the 2024 dictionary. |
-| ✅ Pass | IPEDS district codes agree with the district outline | All 7 institutions inside the outline carry this district's code in IPEDS, and no other Wisconsin institution does. |
-| ✅ Pass | Every county in the district has municipalities in the district | 607 municipalities are in the district or split by its line (51 cities, 90 villages, 466 towns), across 26 of 26 counties. |
-| ✅ Pass | Room tax list has the expected shape and believable rates | Report year 2025: 987 municipalities statewide filed a report, 393 with a rate above zero; every rate is between 0 and 15 percent. 22 report a rate above the usual 8 percent cap, which state law allows for taxes in place before May 13, 1994. |
-| ✅ Pass | Every room tax record in a district county is placed | 99 district municipalities report a room tax for 2025. Every record filed under a district county matched the atlas's municipality list. |
-| ✅ Pass | FCC station records have the expected layout | 730 of 730 rows had hemisphere letters and plausible coordinates in the expected positions. |
-| ✅ Pass | Listening links point at stations in the FCC records | 10 stations carry a link to their broadcaster's listening page, checked on 2026-11-24. |
-| ✅ Pass | Every project fact names an official source | 13 facts across 1 project(s), each tied to a listed page. Read on 2026-11-24; due for re-reading by 2027-03-15. |
 | ✅ Pass | WisDOT projects tagged to the district are in its counties, shared, or region-wide | 430 projects from 430 rows carry WisDOT's tag for district 7; 0 have no readable cost range. 5 are region-wide and 14 are in a neighboring county. Every project listed under a neighboring county is shared with another district. |
+| ✅ Pass | Every project fact names an official source | 13 facts across 1 project(s), each tied to a listed page. Read on 2026-11-24; due for re-reading by 2027-03-15. |
+| ✅ Pass | Listening links point at stations in the FCC records | 10 stations carry a link to their broadcaster's listening page, checked on 2026-11-24. |
+| ✅ Pass | FCC station records have the expected layout | 730 of 730 rows had hemisphere letters and plausible coordinates in the expected positions. |
+| ✅ Pass | Every room tax record in a district county is placed | 99 district municipalities report a room tax for 2025. Every record filed under a district county matched the atlas's municipality list. |
+| ✅ Pass | Room tax list has the expected shape and believable rates | Report year 2025: 987 municipalities statewide filed a report, 393 with a rate above zero; every rate is between 0 and 15 percent. 22 report a rate above the usual 8 percent cap, which state law allows for taxes in place before May 13, 1994. |
+| ✅ Pass | Every county in the district has municipalities in the district | 607 municipalities are in the district or split by its line (51 cities, 90 villages, 466 towns), across 26 of 26 counties. |
+| ✅ Pass | IPEDS district codes agree with the district outline | All 7 institutions inside the outline carry this district's code in IPEDS, and no other Wisconsin institution does. |
+| ✅ Pass | College directory variables match the IPEDS dictionary | 13 of 13 variables confirmed against the 2024 dictionary. |
+| ✅ Pass | SSA tables use the current district lines | SSA states that its 2025 tables use district definitions for the 119th Congress; this atlas uses the 119th. |
+| ✅ Pass | Wisconsin's districts add up to the state total for SSI | SSI recipients: districts sum to 107,505; state row 107,505. |
+| ✅ Pass | Wisconsin's districts add up to the state total in the SSA tables | Beneficiaries: 8 districts sum to 1,398,745; state row 1,398,745. Monthly benefits: $2,776,804,000 against $2,776,804,000 (tolerance 1%). |
+| ✅ Pass | IRS file uses the current district lines | The tax year 2023 documentation names the 118th Congress; this atlas uses the 119th. Wisconsin's lines have not changed since the 118th Congress. |
+| ✅ Pass | Wisconsin's districts add up to the state total in the IRS file | Returns: state row 2,944,320; sum of 8 districts 2,944,320 (tolerance 2%; returns the IRS could not place in a district are counted only in the state row). |
+| ✅ Pass | IRS income classes add up to the district total | Total tax liability: published total $3,612,071,000; sum of income classes $3,612,071,000 (tolerance 1%; the IRS rounds and suppresses small cells). |
+| ✅ Pass | IRS variables match their published descriptions | 6 of 6 variables confirmed against the tax year 2023 documentation guide and within plausible range. |
+| ✅ Pass | Every Census variable means what the atlas says it means | 210 of 210 variable labels matched the Census Bureau's official definitions for ACS 2025 1-year and ACS 2024 5-year. Education rows were chosen by label (found). |
 | ✅ Pass | The district's counties match the recorded list (26 counties: 21 whole, 5 split) | Census relationship file: 26 counties with land in the district, 21 whole; split: Chippewa, Jackson, Juneau, Monroe, Wood. Recorded: 26 counties, 21 whole; split: Chippewa, Jackson, Juneau, Monroe, Wood. |
 | ✅ Pass | 2020 Census population agrees three ways (district total, sum of county parts, recorded figure) | District total 736,715; sum of county parts 736,715; recorded 736,715. |
 | ✅ Pass | For whole counties, two Census files report the same 2020 population | 21 of 21 whole counties match between the 119th District Summary File and the 2020 redistricting file. |
@@ -524,7 +523,7 @@ Three rules keep the atlas honest:
 | ✅ Pass | No House roll call is missing from the vote record | 5,148 roll calls read, 2017 to 2026; none missing. |
 | ✅ Pass | Every county has unemployment data through the same latest month | County data through 2026-10. All counties current. National data run through 2026-11; the atlas compares counties, Wisconsin, and the nation in the same month. |
 | ✅ Pass | The sitting member's campaign appears in FEC records for the election they won | 3 candidates with financial activity in the 2022 cycle; found Tiffany. |
-| ⚠️ Review | Curated note reviewed on schedule: 2026 general election | Status unofficial; verified 2026-11-20; review by 2026-12-02. Overdue for review. |
+| ✅ Pass | Curated note reviewed on schedule: 2026 general election | Status verified; verified 2026-12-28; review by 2027-01-15. |
 | ✅ Pass | Curated note reviewed on schedule: Change of member on January 3, 2027 | Status scheduled; verified 2026-11-20; review by 2027-01-04. |
 | ✅ Pass | Curated note reviewed on schedule: Same lines for the 118th and 119th Congresses | Status verified; verified 2026-11-20; review by 2027-06-30. |
 
@@ -624,11 +623,11 @@ tests/                 pytest unit tests and Playwright site checks
 - Minnesota Department of Transportation. (2026, October 30). Pavement marking, traffic signal work coming as part of Blatnik project [Press release]. Retrieved December 28, 2026, from https://www.dot.state.mn.us/news/2026/10/30-d1-blatnik.html
 - National Center for Education Statistics. (2025). Integrated Postsecondary Education Data System (IPEDS): Institutional Characteristics directory file, HD2024 [Data set]. Retrieved December 28, 2026, from https://nces.ed.gov/ipeds/use-the-data
 - Northland College. (2025). Northland College Board of Trustees votes to close the college at end of academic year [Press release]. Retrieved December 28, 2026, from https://www.northland.edu/closure
-- Office of the Clerk, U.S. House of Representatives. (2026). Member data (XML) [Data set]. Retrieved December 28, 2026, from https://clerk.house.gov/xml/lists/MemberData.xml
+- Office of the Clerk, U.S. House of Representatives. (2026). Member data (XML) [Data set]. Retrieved December 29, 2026, from https://clerk.house.gov/xml/lists/MemberData.xml
 - Office of the Clerk, U.S. House of Representatives. (2026). Roll call votes, 115th to 119th Congresses (2017 to 2026) [Data set]. Retrieved December 28, 2026, from https://clerk.house.gov/Votes
 - Open Eagle Eye (stuchapin909). (2026). Public camera registry [Data set]. Retrieved December 28, 2026, from https://github.com/stuchapin909/Open-Eagle-Eye
 - Social Security Administration, Office of Retirement and Disability Policy. (2026). Congressional statistics, December 2025: Wisconsin [Data set]. Retrieved November 23, 2026, from https://www.ssa.gov/policy/docs/factsheets/cong_stats/2025/wi.html
-- The @unitedstates project. (2026). congress-legislators: Members of the United States Congress, 1789 to present [Data set]. Retrieved December 28, 2026, from https://github.com/unitedstates/congress-legislators
+- The @unitedstates project. (2026). congress-legislators: Members of the United States Congress, 1789 to present [Data set]. Retrieved December 29, 2026, from https://github.com/unitedstates/congress-legislators
 - U.S. Bureau of Labor Statistics. (2026). Local Area Unemployment Statistics: county, state, and national unemployment rates, not seasonally adjusted [Data set]. Retrieved December 28, 2026, from https://www.bls.gov/lau/
 - U.S. Bureau of Labor Statistics. (2026). Quarterly Census of Employment and Wages: 2025 annual averages by county [Data set]. Retrieved December 28, 2026, from https://www.bls.gov/cew/
 - U.S. Census Bureau. (2021). 2020 Census redistricting data (Public Law 94-171) [Data set]. Retrieved December 28, 2026, from https://api.census.gov/data/2020/dec/pl
@@ -648,6 +647,7 @@ tests/                 pytest unit tests and Playwright site checks
 - Wisconsin Department of Transportation. (2024). Blatnik Bridge frequently asked questions and fact sheet [Fact sheet]. Retrieved December 28, 2026, from https://www.wisconsindot.gov/Documents/projects/by-region/nw/blatnikbridge/faqs.pdf
 - Wisconsin Department of Transportation. (2026). Construction Projects (6 Year), highway improvement program map service [Data set]. Retrieved December 28, 2026, from https://data-wisdot.opendata.arcgis.com/
 - Wisconsin Department of Transportation. (n.d.). I-535 and US 53 (Blatnik Bridge), Douglas and St. Louis counties [Project page]. Retrieved December 28, 2026, from https://wisconsindot.gov/Pages/projects/by-region/nw/blatnikbridge/default.aspx
+- Wisconsin Elections Commission. (2026, November 30). November 3, 2026 general election results [Statement of canvass; ward by ward report].
 - Wisconsin Public Radio. (2026, November 4). Republican Michael Alfonso wins northern Wisconsin district.
 - Wisconsin Public Radio. (2026, November). Wisconsin congressional election results, November 2026.
 

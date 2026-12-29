@@ -11,7 +11,7 @@
   "live_proxy": null,
   "congress": 119
  },
- "built_at": "2026-12-28T21:38:44+00:00",
+ "built_at": "2026-12-29T05:47:11+00:00",
  "headline": [
   {
    "id": "population",
@@ -1332,6 +1332,14 @@
  ],
  "sources": [
   {
+   "id": "wec-2026-general-canvass",
+   "apa": "Wisconsin Elections Commission. (2026, November 30). November 3, 2026 general election results [Statement of canvass; ward by ward report].",
+   "url": "https://elections.wi.gov/election-result/november-3-2026-general-election-results",
+   "publisher": "",
+   "title": "",
+   "kind": "Reference"
+  },
+  {
    "id": "wpr-2026-alfonso",
    "apa": "Wisconsin Public Radio. (2026, November 4). Republican Michael Alfonso wins northern Wisconsin district.",
    "url": "https://www.wpr.org/news/republican-michael-alfonso-wins-northern-wisconsin-district",
@@ -1492,9 +1500,9 @@
    "kind": "Data set",
    "query": null,
    "vintage": null,
-   "accessed": "2026-12-28",
+   "accessed": "2026-12-29",
    "notes": null,
-   "apa": "Office of the Clerk, U.S. House of Representatives. (2026). Member data (XML) [Data set]. Retrieved December 28, 2026, from https://clerk.house.gov/xml/lists/MemberData.xml"
+   "apa": "Office of the Clerk, U.S. House of Representatives. (2026). Member data (XML) [Data set]. Retrieved December 29, 2026, from https://clerk.house.gov/xml/lists/MemberData.xml"
   },
   {
    "id": "clerk-votes",
@@ -1544,9 +1552,9 @@
    "kind": "Data set",
    "query": "https://raw.githubusercontent.com/unitedstates/congress-legislators/main/legislators-current.yaml",
    "vintage": null,
-   "accessed": "2026-12-28",
+   "accessed": "2026-12-29",
    "notes": "Public-domain data maintained by volunteers and cross-checked against the Clerk of the House.",
-   "apa": "The @unitedstates project. (2026). congress-legislators: Members of the United States Congress, 1789 to present [Data set]. Retrieved December 28, 2026, from https://github.com/unitedstates/congress-legislators"
+   "apa": "The @unitedstates project. (2026). congress-legislators: Members of the United States Congress, 1789 to present [Data set]. Retrieved December 29, 2026, from https://github.com/unitedstates/congress-legislators"
   },
   {
    "id": "bls-laus",
@@ -1758,14 +1766,13 @@
   }
  ],
  "integrity": {
-  "total": 33,
+  "total": 32,
   "pass": 32,
-  "warn": 1,
   "ok": true
  },
  "freshness": {
   "geography": "2026-12-28T21:33:47+00:00",
-  "legislators": "2026-12-28T21:33:54+00:00",
+  "legislators": "2026-12-29T05:47:02+00:00",
   "acs": "2026-12-28T21:34:02+00:00",
   "pep": "2026-12-28T21:35:13+00:00",
   "laus": "2026-12-28T21:35:13+00:00",

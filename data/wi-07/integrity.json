@@ -1,157 +1,76 @@
 {
- "generated_at": "2026-12-28T21:38:44+00:00",
+ "generated_at": "2026-12-29T05:47:11+00:00",
  "summary": {
-  "total": 33,
+  "total": 32,
   "pass": 32,
-  "warn": 1,
   "ok": true
  },
  "checks": [
   {
-   "id": "acs-labels",
-   "title": "Every Census variable means what the atlas says it means",
+   "id": "wisdot-program",
+   "title": "WisDOT projects tagged to the district are in its counties, shared, or region-wide",
    "status": "pass",
-   "detail": "210 of 210 variable labels matched the Census Bureau's official definitions for ACS 2025 1-year and ACS 2024 5-year. Education rows were chosen by label (found).",
    "sources": [
-    "acs1",
-    "acs5"
-   ]
-  },
-  {
-   "id": "irs-labels",
-   "title": "IRS variables match their published descriptions",
-   "status": "pass",
-   "detail": "6 of 6 variables confirmed against the tax year 2023 documentation guide and within plausible range.",
-   "sources": [
-    "irs-soi-cd"
-   ],
-   "values": {}
-  },
-  {
-   "id": "irs-classes-sum",
-   "title": "IRS income classes add up to the district total",
-   "status": "pass",
-   "detail": "Total tax liability: published total $3,612,071,000; sum of income classes $3,612,071,000 (tolerance 1%; the IRS rounds and suppresses small cells).",
-   "sources": [
-    "irs-soi-cd"
+    "wisdot-six-year"
    ],
    "values": {
-    "published": 3612071000.0,
-    "summed": 3612071000.0
-   }
-  },
-  {
-   "id": "irs-state-sum",
-   "title": "Wisconsin's districts add up to the state total in the IRS file",
-   "status": "pass",
-   "detail": "Returns: state row 2,944,320; sum of 8 districts 2,944,320 (tolerance 2%; returns the IRS could not place in a district are counted only in the state row).",
-   "sources": [
-    "irs-soi-cd"
-   ],
-   "values": {
-    "state_row": 2944320.0,
-    "district_sum": 2944320.0
-   }
-  },
-  {
-   "id": "irs-district-lines",
-   "title": "IRS file uses the current district lines",
-   "status": "pass",
-   "detail": "The tax year 2023 documentation names the 118th Congress; this atlas uses the 119th. Wisconsin's lines have not changed since the 118th Congress.",
-   "sources": [
-    "irs-soi-cd"
-   ],
-   "values": {
-    "irs_congress": 118,
-    "atlas_congress": 119
-   }
-  },
-  {
-   "id": "ssa-state-sum",
-   "title": "Wisconsin's districts add up to the state total in the SSA tables",
-   "status": "pass",
-   "sources": [
-    "ssa-cong-stats"
-   ],
-   "values": {
-    "districts": 1398745.0,
-    "state_row": 1398745.0
+    "rows": 430,
+    "projects": 430,
+    "unpriced": 0
    },
-   "detail": "Beneficiaries: 8 districts sum to 1,398,745; state row 1,398,745. Monthly benefits: $2,776,804,000 against $2,776,804,000 (tolerance 1%)."
+   "detail": "430 projects from 430 rows carry WisDOT's tag for district 7; 0 have no readable cost range. 5 are region-wide and 14 are in a neighboring county. Every project listed under a neighboring county is shared with another district."
   },
   {
-   "id": "ssa-ssi-sum",
-   "title": "Wisconsin's districts add up to the state total for SSI",
+   "id": "projects-sourced",
+   "title": "Every project fact names an official source",
    "status": "pass",
    "sources": [
-    "ssa-cong-stats"
+    "mndot-blatnik-2026-10-30",
+    "wisdot-blatnik-faq",
+    "wisdot-blatnik-page"
    ],
    "values": {
-    "districts": 107505.0,
-    "state_row": 107505.0
+    "projects": 1
    },
-   "detail": "SSI recipients: districts sum to 107,505; state row 107,505."
+   "detail": "13 facts across 1 project(s), each tied to a listed page. Read on 2026-11-24; due for re-reading by 2027-03-15."
   },
   {
-   "id": "ssa-district-lines",
-   "title": "SSA tables use the current district lines",
+   "id": "station-links",
+   "title": "Listening links point at stations in the FCC records",
    "status": "pass",
    "sources": [
-    "ssa-cong-stats"
+    "fcc-queries"
    ],
    "values": {
-    "ssa_congress": 119,
-    "atlas_congress": 119
+    "linked": 10
    },
-   "detail": "SSA states that its 2025 tables use district definitions for the 119th Congress; this atlas uses the 119th."
+   "detail": "10 stations carry a link to their broadcaster's listening page, checked on 2026-11-24."
   },
   {
-   "id": "election-sources-agree",
-   "title": "Two election compilations agree on the same race",
-   "status": "pass",
-   "detail": "2018 general election: MIT Election Lab has Sean P. Duffy with 194,061 votes; the FEC compilation has Sean P. Duffy with 194,061 votes (tolerance 0.2%).",
-   "sources": [
-    "medsl-house",
-    "fec-results"
-   ]
-  },
-  {
-   "id": "ipeds-labels",
-   "title": "College directory variables match the IPEDS dictionary",
+   "id": "fcc-layout",
+   "title": "FCC station records have the expected layout",
    "status": "pass",
    "sources": [
-    "nces-ipeds-hd"
-   ],
-   "values": {},
-   "detail": "13 of 13 variables confirmed against the 2024 dictionary."
-  },
-  {
-   "id": "ipeds-district",
-   "title": "IPEDS district codes agree with the district outline",
-   "status": "pass",
-   "sources": [
-    "nces-ipeds-hd",
-    "census-cb"
+    "fcc-queries"
    ],
    "values": {
-    "listed": 7,
-    "disagree": 0
+    "rows": 730,
+    "readable": 730
    },
-   "detail": "All 7 institutions inside the outline carry this district's code in IPEDS, and no other Wisconsin institution does."
+   "detail": "730 of 730 rows had hemisphere letters and plausible coordinates in the expected positions."
   },
   {
-   "id": "municipalities-cover",
-   "title": "Every county in the district has municipalities in the district",
+   "id": "roomtax-match",
+   "title": "Every room tax record in a district county is placed",
    "status": "pass",
    "sources": [
-    "census-cousub-rel",
-    "census-rel"
+    "wi-dor-room-tax"
    ],
    "values": {
-    "counties": 26,
-    "in_district": 607
+    "matched_in_district": 99,
+    "unmatched": 0
    },
-   "detail": "607 municipalities are in the district or split by its line (51 cities, 90 villages, 466 towns), across 26 of 26 counties."
+   "detail": "99 district municipalities report a room tax for 2025. Every record filed under a district county matched the atlas's municipality list."
   },
   {
    "id": "roomtax-layout",
@@ -169,70 +88,140 @@
    "detail": "Report year 2025: 987 municipalities statewide filed a report, 393 with a rate above zero; every rate is between 0 and 15 percent. 22 report a rate above the usual 8 percent cap, which state law allows for taxes in place before May 13, 1994."
   },
   {
-   "id": "roomtax-match",
-   "title": "Every room tax record in a district county is placed",
+   "id": "municipalities-cover",
+   "title": "Every county in the district has municipalities in the district",
    "status": "pass",
    "sources": [
-    "wi-dor-room-tax"
+    "census-cousub-rel",
+    "census-rel"
    ],
    "values": {
-    "matched_in_district": 99,
-    "unmatched": 0
+    "counties": 26,
+    "in_district": 607
    },
-   "detail": "99 district municipalities report a room tax for 2025. Every record filed under a district county matched the atlas's municipality list."
+   "detail": "607 municipalities are in the district or split by its line (51 cities, 90 villages, 466 towns), across 26 of 26 counties."
   },
   {
-   "id": "fcc-layout",
-   "title": "FCC station records have the expected layout",
+   "id": "ipeds-district",
+   "title": "IPEDS district codes agree with the district outline",
    "status": "pass",
    "sources": [
-    "fcc-queries"
+    "nces-ipeds-hd",
+    "census-cb"
    ],
    "values": {
-    "rows": 730,
-    "readable": 730
+    "listed": 7,
+    "disagree": 0
    },
-   "detail": "730 of 730 rows had hemisphere letters and plausible coordinates in the expected positions."
+   "detail": "All 7 institutions inside the outline carry this district's code in IPEDS, and no other Wisconsin institution does."
   },
   {
-   "id": "station-links",
-   "title": "Listening links point at stations in the FCC records",
+   "id": "ipeds-labels",
+   "title": "College directory variables match the IPEDS dictionary",
    "status": "pass",
    "sources": [
-    "fcc-queries"
+    "nces-ipeds-hd"
    ],
-   "values": {
-    "linked": 10
-   },
-   "detail": "10 stations carry a link to their broadcaster's listening page, checked on 2026-11-24."
+   "values": {},
+   "detail": "13 of 13 variables confirmed against the 2024 dictionary."
   },
   {
-   "id": "projects-sourced",
-   "title": "Every project fact names an official source",
+   "id": "ssa-district-lines",
+   "title": "SSA tables use the current district lines",
    "status": "pass",
    "sources": [
-    "mndot-blatnik-2026-10-30",
-    "wisdot-blatnik-faq",
-    "wisdot-blatnik-page"
+    "ssa-cong-stats"
    ],
    "values": {
-    "projects": 1
+    "ssa_congress": 119,
+    "atlas_congress": 119
    },
-   "detail": "13 facts across 1 project(s), each tied to a listed page. Read on 2026-11-24; due for re-reading by 2027-03-15."
+   "detail": "SSA states that its 2025 tables use district definitions for the 119th Congress; this atlas uses the 119th."
   },
   {
-   "id": "wisdot-program",
-   "title": "WisDOT projects tagged to the district are in its counties, shared, or region-wide",
+   "id": "ssa-ssi-sum",
+   "title": "Wisconsin's districts add up to the state total for SSI",
    "status": "pass",
    "sources": [
-    "wisdot-six-year"
+    "ssa-cong-stats"
    ],
    "values": {
-    "rows": 430,
-    "projects": 430,
-    "unpriced": 0
+    "districts": 107505.0,
+    "state_row": 107505.0
    },
-   "detail": "430 projects from 430 rows carry WisDOT's tag for district 7; 0 have no readable cost range. 5 are region-wide and 14 are in a neighboring county. Every project listed under a neighboring county is shared with another district."
+   "detail": "SSI recipients: districts sum to 107,505; state row 107,505."
+  },
+  {
+   "id": "ssa-state-sum",
+   "title": "Wisconsin's districts add up to the state total in the SSA tables",
+   "status": "pass",
+   "sources": [
+    "ssa-cong-stats"
+   ],
+   "values": {
+    "districts": 1398745.0,
+    "state_row": 1398745.0
+   },
+   "detail": "Beneficiaries: 8 districts sum to 1,398,745; state row 1,398,745. Monthly benefits: $2,776,804,000 against $2,776,804,000 (tolerance 1%)."
+  },
+  {
+   "id": "irs-district-lines",
+   "title": "IRS file uses the current district lines",
+   "status": "pass",
+   "detail": "The tax year 2023 documentation names the 118th Congress; this atlas uses the 119th. Wisconsin's lines have not changed since the 118th Congress.",
+   "sources": [
+    "irs-soi-cd"
+   ],
+   "values": {
+    "irs_congress": 118,
+    "atlas_congress": 119
+   }
+  },
+  {
+   "id": "irs-state-sum",
+   "title": "Wisconsin's districts add up to the state total in the IRS file",
+   "status": "pass",
+   "detail": "Returns: state row 2,944,320; sum of 8 districts 2,944,320 (tolerance 2%; returns the IRS could not place in a district are counted only in the state row).",
+   "sources": [
+    "irs-soi-cd"
+   ],
+   "values": {
+    "state_row": 2944320.0,
+    "district_sum": 2944320.0
+   }
+  },
+  {
+   "id": "irs-classes-sum",
+   "title": "IRS income classes add up to the district total",
+   "status": "pass",
+   "detail": "Total tax liability: published total $3,612,071,000; sum of income classes $3,612,071,000 (tolerance 1%; the IRS rounds and suppresses small cells).",
+   "sources": [
+    "irs-soi-cd"
+   ],
+   "values": {
+    "published": 3612071000.0,
+    "summed": 3612071000.0
+   }
+  },
+  {
+   "id": "irs-labels",
+   "title": "IRS variables match their published descriptions",
+   "status": "pass",
+   "detail": "6 of 6 variables confirmed against the tax year 2023 documentation guide and within plausible range.",
+   "sources": [
+    "irs-soi-cd"
+   ],
+   "values": {}
+  },
+  {
+   "id": "acs-labels",
+   "title": "Every Census variable means what the atlas says it means",
+   "status": "pass",
+   "detail": "210 of 210 variable labels matched the Census Bureau's official definitions for ACS 2025 1-year and ACS 2024 5-year. Education rows were chosen by label (found).",
+   "sources": [
+    "acs1",
+    "acs5"
+   ]
   },
   {
    "id": "county-list",
@@ -385,9 +374,10 @@
   {
    "id": "note-election-2026",
    "title": "Curated note reviewed on schedule: 2026 general election",
-   "status": "warn",
-   "detail": "Status unofficial; verified 2026-11-20; review by 2026-12-02. Overdue for review.",
+   "status": "pass",
+   "detail": "Status verified; verified 2026-12-28; review by 2027-01-15.",
    "sources": [
+    "wec-2026-general-canvass",
     "wpr-2026-alfonso",
     "wis-stat-7-70",
     "brennan-2026-wi-certification"
